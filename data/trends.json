@@ -1,7 +1,9 @@
 {
-  "generatedAt": "2026-11-30T16:33:50.618265+07:00",
-  "dateRange": "2026-11-23 to 2026-11-30",
-  "sourceErrors": [],
+  "generatedAt": "2026-12-01T06:10:58.491535+07:00",
+  "dateRange": "2026-11-24 to 2026-12-01",
+  "sourceErrors": [
+    "google_news: HTTP Error 429: Too Many Requests"
+  ],
   "topics": [
     {
       "id": "topic-a1cd436579",
@@ -602,8 +604,122 @@
       "updatedAt": "2026-11-25T19:25:12+07:00"
     },
     {
-      "id": "fluggesellschaft-d2077e01ba",
-      "title": "fluggesellschaft",
+      "id": "topic-b27356350a",
+      "title": "กาลาตาซาราย",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#กาลาตาซาราย"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "Licensable picture: Turkish Super League 2026/27 - Besiktas V Galatasaray",
+          "url": "https://www.reutersconnect.com/item/turkish-super-league-202627-besiktas-v-galatasaray/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDAzRkFNUkY"
+        },
+        {
+          "title": "Besiktas vs Galatasaray Live Stream: How to Watch Turkish Super Lig (Nov. 30, 2026)",
+          "url": "https://www.fubo.tv/news/?p=259542"
+        },
+        {
+          "title": "Striking words from Italiano after the derby: We could have died there",
+          "url": "https://en.haberler.com/striking-words-from-italiano-after-the-derby-we-2348363/"
+        }
+      ],
+      "updatedAt": "2026-12-01T00:50:00+07:00"
+    },
+    {
+      "id": "topic-3d06a49517",
+      "title": "จังหวัด",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#จังหวัด"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "เปิดชื่อ 10 จังหวัดที่มี \"ประชากรมากที่สุด\" ในประเทศไทย ปี 2569",
+          "url": "https://www.sanook.com/news/9913810/"
+        },
+        {
+          "title": "“พิชาย” ซัด “วราวุธ” ใช้คำว่าไร้สาระดูถูกชาวสุพรรณบุรี จี้ตอบปมกากอุตสาหกรรม",
+          "url": "https://mgronline.com/politics/detail/9690000113997"
+        },
+        {
+          "title": "เร่งตรวจสอบถุงบิ๊กแบ็กปริศนา คล้ายกากพิษในเมืองสุพรรณ เก็บตัวอย่างผงเถ้าสีดำ 15 วันรู้ผล",
+          "url": "https://www.thairath.co.th/news/local/2975512"
+        }
+      ],
+      "updatedAt": "2026-12-01T03:10:00+07:00"
+    },
+    {
+      "id": "topic-0d922d6ac1",
+      "title": "ดูดวง",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#ดูดวง"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "ดูดวงรายวัน 1 ธันวาคม 2569 ตามวันเกิด หมอไก่ พ.พาทินี",
+          "url": "https://www.thairath.co.th/horoscope/daily/2975477"
+        },
+        {
+          "title": "ดวงเฮงดวงปัง - ราศีไหนความรักไม่ค่อยชื่นมื่น ราศีใดจะได้สิ่งของเป็นทองรูปพรรณ",
+          "url": "https://www.khaosod.co.th/horoscope/news_10487581"
+        },
+        {
+          "title": "ดวง วันอังคารที่ 1 ธันวาคม 2569",
+          "url": "https://www.banmuang.co.th/horo/4507"
+        }
+      ],
+      "updatedAt": "2026-12-01T02:40:00+07:00"
+    },
+    {
+      "id": "topic-22d0079f54",
+      "title": "ตำรวจ",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -616,7 +732,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#fluggesellschaft"
+        "#ตำรวจ"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -625,23 +741,23 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "Man kann auch ohne Handgreiflichkeiten von einer Fluggesellschaft mit einem Flugverbot belegt werden",
-          "url": "https://www.theflightclub.it/de/2026/11/von-einer-fluggesellschaft-mit-einem-flugverbot-belegt/"
+          "title": "คำสั่งแต่งตั้งโยกย้ายข้าราชการตำรวจ ระดับรอง ผบก. - สว. ประจำปี 2569",
+          "url": "https://www.pptvhd36.com/news/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87/288020"
         },
         {
-          "title": "Billigflug mit teurem Handgepäck: Wizz Air wegen umstrittener Zusatzgebühren vor Gericht",
-          "url": "https://verbraucherschutzforum.berlin/2026-11-30/billigflug-mit-teurem-handgepaeck-wizz-air-wegen-umstrittener-zusatzgebuehren-vor-gericht-450585/"
+          "title": "สตช.ทยอยเผยแพร่คำสั่งแต่งตั้งโยกย้าย \"รอง ผบก.-สว.\" วาระปี 2569 มีผล 7 ธ.ค.นี้",
+          "url": "https://mgronline.com/crime/detail/9690000113976"
         },
         {
-          "title": "Handgepäck: Oberlandesgericht Frankfurt am Main erlaubt nur eine Tasche pro Passagier",
-          "url": "https://www.spiegel.de/wirtschaft/service/handgepaeck-oberlandesgericht-frankfurt-am-main-erlaubt-nur-eine-tasche-pro-passagier-a-1642d5d5-9ff0-4170-a85d-f224a9b9e54d"
+          "title": "สีกากีลุ้น! กองสารนิเทศ ตร. เปิดเช็กคำสั่งแต่งตั้ง 'รองผบก.-สว.' วาระประจำปี 2569",
+          "url": "https://www.thaipost.net/hi-light/1118096/"
         }
       ],
-      "updatedAt": "2026-11-30T11:30:00+07:00"
+      "updatedAt": "2026-12-01T05:30:00+07:00"
     },
     {
-      "id": "tha-lande-acb3f987b9",
-      "title": "thaïlande",
+      "id": "topic-2ace3c2ddd",
+      "title": "นอร์ดเยลลันด์",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -654,7 +770,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#thaïlande"
+        "#นอร์ดเยลลันด์"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -663,133 +779,19 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "Voyage en Thaïlande : pourquoi vous n’avez plus droit à l’erreur",
-          "url": "https://www.thailande-fr.com/expatriation/130599-voyage-en-thailande-pourquoi-vous-navez-plus-droit-a-lerreur"
+          "title": "OB vs Nordsjælland: Danish Superligaen stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/ckx283zjr9jyt"
         },
         {
-          "title": "Touristes israéliens en Thaïlande : Jérusalem lance un plan pour mettre fin aux comportements répréhensibles",
-          "url": "https://www.i24news.tv/fr/actu/israel-tourisme/artc-touristes-israeliens-en-thailande-jerusalem-lance-un-plan-pour-mettre-fin-aux-comportements-reprehensibles"
+          "title": "Egypt’s Adel scores for Nordsjaelland to keep shining in Danish Superliga - Talents Abroad - Sports",
+          "url": "https://english.ahram.org.eg/NewsContentP/6/583761/Sports/Egypt%E2%80%99s-Adel-scores-for-Nordsjaelland-to-keep-shin.aspx"
         },
         {
-          "title": "Lutter contre les comportements inappropriés des touristes en Thaïlande",
-          "url": "https://www.jforum.fr/lutter-contre-les-comportements-inappropries-des-touristes-en-thailande.html"
+          "title": "Odense Boldklub vs Nordsjaelland Superliga Preview",
+          "url": "https://www.football.com/ng/news/160961"
         }
       ],
-      "updatedAt": "2026-11-30T13:50:00+07:00"
-    },
-    {
-      "id": "topic-27bed8db35",
-      "title": "คำพิพากษา",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#คำพิพากษา"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "จับตา 2 ธ.ค. ศาลอุทธรณ์นัดอ่านคำพิพากษา คดี ม.112 และ พ.ร.บ.คอมพิวเตอร์ ‘ทักษิณ ชินวัตร’",
-          "url": "https://thestandard.co/keep-an-eye-on-december-2nd-when-the/"
-        },
-        {
-          "title": "นัดฟังพิพากษาศาลอุทธรณ์\"ทักษิณ\"หมิ่นเบื้องสูงหรือไม่ 2 ธ.ค.นี้",
-          "url": "https://mgronline.com/crime/detail/9690000113811"
-        },
-        {
-          "title": "\"ทักษิณ\" ระทึก ศาลนัดฟังคำพิพากษาอุทธรณ์ คดีหมิ่นเบื้องสูง 2 ธ.ค.นี้",
-          "url": "https://www.ch7.com/news/207132/"
-        }
-      ],
-      "updatedAt": "2026-11-30T14:10:00+07:00"
-    },
-    {
-      "id": "topic-1299d3b875",
-      "title": "ธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#ธนาคารเพื่อการเกษตรและสห"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "ธ.ก.ส. เปิดตัวเงินฝาก“กระออมทอง” รับดอกเบี้ยล่วงหน้า 1.15% ทันทีที่ฝาก",
-          "url": "https://www.facebook.com/thunhoonnews/posts/%E0%B8%98%E0%B8%81%E0%B8%AA-%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B9%80%E0%B8%87%E0%B8%B4%E0%B8%99%E0%B8%9D%E0%B8%B2%E0%B8%81%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%AD%E0%B8%AD%E0%B8%A1%E0%B8%97%E0%B8%AD%E0%B8%87-%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%94%E0%B8%AD%E0%B8%81%E0%B9%80%E0%B8%9A%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%A5%E0%B9%88%E0%B8%A7%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2-115-%E0%B8%97%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%9D%E0%B8%B2%E0%B8%81/122223402452766798/"
-        },
-        {
-          "title": "ธ.ก.ส. เปิดตัวเงินฝาก“กระออมทอง” รับดอกเบี้ยล่วงหน้า 1.15% ทันทีที่ฝาก",
-          "url": "https://news.trueid.net/detail/YqN9jYM4AJmP"
-        },
-        {
-          "title": "ธ.ก.ส. เปิดเงินฝาก “กระออมทอง” จ่ายดอกเบี้ยล่วงหน้า 1.15% ฝาก 8 เดือน เริ่ม 1 ธ.ค. นี้",
-          "url": "https://www.thebetter.co.th/news/news/49358"
-        }
-      ],
-      "updatedAt": "2026-11-30T13:50:00+07:00"
-    },
-    {
-      "id": "topic-d0c3a20c10",
-      "title": "นักเรียน",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#นักเรียน"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "“สส.จูรี” พาผู้ปกครอง ม.6 แจ้ง ตร.ครูลวนลาม | ตลาดข่าว - ข่าวเช้าเวิร์คพอยท์ l 28 พ.ย.69",
-          "url": "https://www.workpointtv.com/news/video/17093"
-        },
-        {
-          "title": "'จูรี' เผย ครูโรงเรียนดัง ลวนลาม นร.หญิง ม.ปลาย ในทริปดูงานชลบุรี",
-          "url": "https://www.naewna.com/n/top-stories/200633/"
-        },
-        {
-          "title": "‘สส.จูรี’ พาแม่เด็กนักเรียนหญิง ม.6 แจ้งความจับครูชายลวนลามตอนทัศนศึกษา",
-          "url": "https://www.dailynews.co.th/news/6394752/"
-        }
-      ],
-      "updatedAt": "2026-11-30T15:10:00+07:00"
+      "updatedAt": "2026-12-01T01:00:00+07:00"
     },
     {
       "id": "prime-minister-s-youth-cup-u15-56ae7e389a",
@@ -844,44 +846,6 @@
       "updatedAt": "2026-11-25T11:16:33+07:00"
     },
     {
-      "id": "topic-39ca89d0a4",
-      "title": "วิน ธา วิน",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 5000+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#วินธาวิน"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "“วิน ธาวิน” แต่งงานแล้ว! ควงแฟนสาวนอกวงการเข้าพิธีวิวาห์ พยานรักตัวน้อยน่ารักมาก",
-          "url": "https://www.sanook.com/news/9913722/"
-        },
-        {
-          "title": "จับตา! ขวัญ อุษามณี คว้าช่อดอกไม้งานแต่ง วิน ธาวิน แฟนคลับแซวจะเป็น อ.เบียร์ หรือ ครูพี่ป๊อบ",
-          "url": "https://www.thairath.co.th/entertain/news/2975371"
-        },
-        {
-          "title": "วิน ธาวิน จูงมือแฟนสาวเข้าพิธีวิวาห์แล้ว",
-          "url": "https://www.ch7.com/th/news/207031/"
-        }
-      ],
-      "updatedAt": "2026-11-30T12:20:00+07:00"
-    },
-    {
       "id": "topic-c37465d238",
       "title": "สี-ทรัมป์-ปูติน และความสัมพันธ์แบบ ‘สามก๊ก’",
       "sourceType": "news",
@@ -908,51 +872,13 @@
       "updatedAt": "2026-11-29T07:05:22+07:00"
     },
     {
-      "id": "topic-32be604d62",
-      "title": "หมู่เกาะอะลูเชียน",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#หมู่เกาะอะลูเชียน"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "ระทึก! แผ่นดินไหว 7.1 หมู่เกาะแรต อะแลสกา ไม่มีผลกระทบต่อไทย | สวพ.FM91",
-          "url": "https://today.line.me/th/v3/article/nXz1r7M"
-        },
-        {
-          "title": "แผ่นดินไหวรุนแรง 7.4 นอกชายฝั่งรัฐอะลาสกา สหรัฐฯ ประกาศเตือนภัยสึนามิ",
-          "url": "https://www.thairath.co.th/news/foreign/2975421"
-        },
-        {
-          "title": "สหรัฐฯ ประกาศเตือนสึนามิ หลังเกิดแผ่นดินไหวขนาด 7.5 ใกล้รัฐอะแลสกา",
-          "url": "https://www.ryt9.com/s/iq/12860182"
-        }
-      ],
-      "updatedAt": "2026-11-30T14:40:00+07:00"
-    },
-    {
       "id": "topic-484269658f",
       "title": "อากาศยาน",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
       "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
       "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
       "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
       "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
@@ -969,23 +895,61 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "ICAO ปักหมุดไทยจัด AAM 2026 ขนอากาศยานยุคใหม่โชว์ศักยภาพ",
-          "url": "https://www.tnnthailand.com/social/253660/"
+          "title": "กองทัพอากาศ ส่ง F-16 บินสกัดกั้นอากาศยานไม่ทราบฝ่าย บริเวณชายแดนอำเภอพบพระ",
+          "url": "https://www.dailynews.co.th/news/6392068/"
         },
         {
-          "title": "ไทยเจาะการบินยุคใหม่ เปิดทางโดรนเชิงพาณิชย์",
-          "url": "https://www.matichon.co.th/economy/eco-report/news_5994328"
+          "title": "F-16 ลาดตระเวนชายแดนพบพระ หลังโชว์ทิ้งระเบิดให้นายกฯ ทอ.แจ้งอย่าตื่นตระหนกเสียงดัง",
+          "url": "https://www.matichon.co.th/politics/news_5990807"
         },
         {
-          "title": "เครื่องบินไร้คนขับ — ท้องฟ้าเมืองไทยพร้อมแค่ไหน? เจาะลึกอนาคตของอากาศยานรูปแบบใหม่ในไทย",
-          "url": "https://spin9.me/2026/11/27/autinomous-helicopter-caat/"
+          "title": "ด่วน! กองทัพอากาศ ส่ง F16 ขึ้นบิน แนวชายแดน (วันที่ 26 พ.ย.2569) | TOJO NEWS",
+          "url": "https://today.line.me/th/v3/article/QwkrRNz"
         }
       ],
-      "updatedAt": "2026-11-30T12:50:00+07:00"
+      "updatedAt": "2026-12-01T04:20:00+07:00"
     },
     {
-      "id": "14-089fa7ccde",
-      "title": "เจริญนคร 14",
+      "id": "topic-7a2c97510b",
+      "title": "อุณหภูมิ",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 5000+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#อุณหภูมิ"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "สภาพอากาศวันนี้ ใต้ฝนถล่มต่อเนื่อง เช็ก 4 จังหวัดระวังน้ำท่วมฉับพลัน",
+          "url": "https://www.thaipbs.or.th/news/content/573494"
+        },
+        {
+          "title": "รัฐบาลเตือนใต้ฝนหนักถึงหนักมากหลายจุด ระวังดินโคลน-น้ำป่า ลำห้วยเพิ่มสูงสีขุ่น ซากไม้ไหลเสียงดังให้อพยพ",
+          "url": "https://mgronline.com/politics/detail/9690000113788"
+        },
+        {
+          "title": "อุตุฯ ฉบับ 13 ภาคใต้ฝนตกหนัก ระวังน้ำท่วมฉับพลัน กทม.-ปริมณฑล มีฝนเล็กน้อย",
+          "url": "https://www.thairath.co.th/news/local/2975360"
+        }
+      ],
+      "updatedAt": "2026-12-01T05:10:00+07:00"
+    },
+    {
+      "id": "topic-27c7e48b23",
+      "title": "เงิน",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -998,7 +962,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#เจริญนคร14"
+        "#เงิน"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -1007,19 +971,57 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "เพลิงไหม้บ้าน ซอยเจริญนคร 14 เขตคลองสาน มีผู้เสียชีวิต 1 ราย",
-          "url": "https://today.line.me/th/v3/article/vXJe9NK?referral=viralnewshub"
+          "title": "\"พชร์\" แจง DSI ปมโอนค่าตัว \"กัน จอมพลัง\" 30,000 บาท เข้าบัญชี \"คณิชา\"",
+          "url": "https://www.thaipbs.or.th/news/content/573545"
         },
         {
-          "title": "ไฟไหม้บ้านไม้ ซอยเจริญนคร 14 พบผู้เสียชีวิต 1 ราย",
-          "url": "https://www.thairath.co.th/news/local/bangkok/2975415"
+          "title": "’ทนายตั้ม’ หอบหลักฐานบัญชีม้าตัวที่ 2 ‘คณิชา’ ให้ DSI ตรวจสอบ อ้างรับเงินต่อจาก ‘พิมพิมล’ | The Reporters",
+          "url": "https://today.line.me/th/v3/article/nXz1D61"
         },
         {
-          "title": "แม่ค้าช่วยสัตว์เลี้ยงในบ้านเพลิงไหม้ เสียชีวิต",
-          "url": "https://www.ch7.com/th/news/207065/"
+          "title": "“วู้ดดี้” วางใจอุเบกขาเรื่อง “กัน จอมพลัง” เข้าพบ DSI เพื่อแสดงความบริสุทธิ์ใจ ให้ทุกอย่างเป็นไปตามกระบวนการยุติธรรม",
+          "url": "https://mgronline.com/entertainment/detail/9690000113867"
         }
       ],
-      "updatedAt": "2026-11-30T12:30:00+07:00"
+      "updatedAt": "2026-12-01T02:50:00+07:00"
+    },
+    {
+      "id": "topic-9366d9838c",
+      "title": "เบนฟิกา พบ ฟามาลิเคา",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#เบนฟิกาพบฟามาลิเคา"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "Preview: Benfica vs Famalicao - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-famalicao-prediction-team-news-lineups_610090.html"
+        },
+        {
+          "title": "Licensable picture: Soccer2026: SL Benfica 4 Vs 0 FC Famalicao.",
+          "url": "https://www.reutersconnect.com/item/soccer2026-sl-benfica-4-vs-0-fc-famalicao/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBKQTlaOEM"
+        },
+        {
+          "title": "Benfica Vs Famalicão: Trubin starts first league game of the season",
+          "url": "https://twaslnews1.twaslnews.com/8566723/"
+        }
+      ],
+      "updatedAt": "2026-12-01T03:50:00+07:00"
     },
     {
       "id": "2027-a93378f1b4",
@@ -1048,44 +1050,6 @@
       "updatedAt": "2026-11-26T11:37:08+07:00"
     },
     {
-      "id": "topic-243917c23e",
-      "title": "เวนิส บ.ข.ส.",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#เวนิสบ.ข.ส."
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "อาลัย “เวนิส บ.ข.ส.” ตำนานซ้ายพญายม แชมป์โลกคนที่ 4 ของไทย สิ้นลมสงบที่บ้านเกิดนครพนม สิริอายุ 76 ปี",
-          "url": "https://mgronline.com/local/detail/9690000113761"
-        },
-        {
-          "title": "สิ้นตำนาน เวนิส บ.ข.ส. อดีตแชมป์โลก WBC ฉายา หมัดซ้ายพญายม",
-          "url": "https://www.naewna.com/n/top-stories/209838/"
-        },
-        {
-          "title": "เปิดใจลูกชาย ‘เวนิส บ.ข.ส.’ แชมป์โลกคนที่ 4 ของไทยเสียชีวิตในวัย 76 ปี ยกพ่อเป็นฮีโร่",
-          "url": "https://www.dailynews.co.th/news/6401985/"
-        }
-      ],
-      "updatedAt": "2026-11-30T14:30:00+07:00"
-    },
-    {
       "id": "topic-80660d09b0",
       "title": "เอกอัครราชทูตนิวซีแลนด์ประจำประเทศไทย เยือน มข. กระชับความสัมพันธ์ ความร่วมมือทางวิชาการ",
       "sourceType": "news",
@@ -1110,6 +1074,44 @@
         }
       ],
       "updatedAt": "2026-11-24T15:00:00+07:00"
+    },
+    {
+      "id": "topic-3283e8500e",
+      "title": "เอซีมิลาน",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#เอซีมิลาน"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "วิเคราะห์บอล กายารี่ vs เอซี มิลาน 30 พ.ย. 69 ปีศาจแดงดำลุ้นเฮ 4 นัดติด",
+          "url": "https://www.siamsport.co.th/football-international/serie-a/112693/"
+        },
+        {
+          "title": "ดูบอลสด กายารี่ VS เอซี มิลาน : พรีวิว กัลโช่ เซเรีย อา 2026/27",
+          "url": "https://sport.trueid.net/detail/aMxbPA0PXXYq"
+        },
+        {
+          "title": "มิลานขาด 8 แข้งก่อนดวล Cagliari เกมเซเรีย อา อาโมริมเรียก 4 ดาวรุ่ง Milan Futuro เสริม",
+          "url": "https://m.dongqiudi.com/th/news/285027"
+        }
+      ],
+      "updatedAt": "2026-12-01T02:10:00+07:00"
     },
     {
       "id": "vnl-2027-12-1c46802c91",
