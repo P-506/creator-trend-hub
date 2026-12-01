@@ -1,36 +1,8 @@
 {
-  "generatedAt": "2026-12-01T06:10:58.491535+07:00",
-  "dateRange": "2026-11-24 to 2026-12-01",
-  "sourceErrors": [
-    "google_news: HTTP Error 429: Too Many Requests"
-  ],
+  "generatedAt": "2026-12-02T00:07:02.868889+07:00",
+  "dateRange": "2026-11-25 to 2026-12-02",
+  "sourceErrors": [],
   "topics": [
-    {
-      "id": "topic-a1cd436579",
-      "title": "'แฟชั่นยั่งยืน' จะเกิดได้ต้องสื่อสารให้คนเชื่อ และเลือกใช้จริง",
-      "sourceType": "news",
-      "category": "beauty",
-      "contentPotential": "high",
-      "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: แฟชั่น / source: springnews - 'แฟชั่นยั่งยืน' จะเกิดได้ต้องสื่อสารให้คนเชื่อ และเลือกใช้จริง    springnews",
-      "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
-      "creatorAngle": "ชวนแชร์สไตล์ ไอเท็ม หรือเทคนิคที่ใช้จริงโดยไม่ขายของแข็งเกินไป",
-      "promptIdea": "สไตล์นี้ถ้าแต่งในชีวิตจริงจะรอดไหม?",
-      "hashtags": [
-        "#BeautyTalk",
-        "#FashionTH",
-        "#ไอเดียแต่งตัว",
-        "#'แฟชั่นยั่งยืน'จะเกิดได้"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "springnews",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52MWNtNkpMa3B5YlRCeGFBT1duZzFCN1drSlNURU5mVktGVk9KclNqek0wVVhMU29ITklILVktaFVaNjFYUXk1aHVaQjI0ek5waC0wRkIzRzAweUwxVUNxVWU3NEd5N0xnWTNDUVM3QQ?oc=5"
-        }
-      ],
-      "updatedAt": "2026-11-24T14:22:39+07:00"
-    },
     {
       "id": "blank-space-coffee-a481e0d8a5",
       "title": "(BLANK)SPACE Coffee คาเฟ่เปิดใหม่ย่านอุดมสุข ที่นั่งทำงานได้ยาวๆ",
@@ -58,30 +30,30 @@
       "updatedAt": "2026-11-26T12:31:54+07:00"
     },
     {
-      "id": "10-bc7e359469",
-      "title": "10 นางเอกซีรีส์จีน รอยยิ้มสดใส จนถูกยกให้เป็น \"รักแรกแห่งวงการซีรีส์วัยรุ่น\"",
+      "id": "9-2569-2570-6dfbf735a9",
+      "title": "9 คาเฟ่ธีมคริสต์มาส-ปีใหม่ 2569-2570 เติมความสุขส่งท้ายปี กับมุมถ่ายรูปสุดน่ารัก",
       "sourceType": "news",
-      "category": "entertainment",
+      "category": "food",
       "contentPotential": "high",
       "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: ซีรีส์ / source: Sanook - 10 นางเอกซีรีส์จีน รอยยิ้มสดใส จนถูกยกให้เป็น \"รักแรกแห่งวงการซีรีส์วัยรุ่น\"    Sanook",
-      "whyItMatters": "ช่วยให้ทีมรู้ว่าประเด็นไหนกำลังถูกพูดถึงก่อนเลือก brief Creator",
-      "creatorAngle": "เล่า reaction ส่วนตัวต่อกระแส แล้วเปิดคำถามให้คนคุยต่อ",
-      "promptIdea": "กระแสนี้ทุกคนอยู่ทีมไหน?",
+      "summary": "ข่าวจาก Google News keyword: คาเฟ่ / source: kapook.com - 9 คาเฟ่ธีมคริสต์มาส-ปีใหม่ 2569-2570 เติมความสุขส่งท้ายปี กับมุมถ่ายรูปสุดน่ารัก    kapook.com",
+      "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
+      "creatorAngle": "ให้ Creator เล่าประสบการณ์ร้าน/เมนูที่อยากลอง แล้วถามคนอื่นว่าคิดเหมือนกันไหม",
+      "promptIdea": "เห็นคนพูดถึงเมนูนี้เยอะมาก มีใครลองแล้วบ้าง?",
       "hashtags": [
-        "#EntertainmentTH",
-        "#คุยเรื่องบันเทิง",
-        "#กระแสวันนี้",
-        "#10นางเอกซีรีส์จีนรอยยิ้ม"
+        "#FoodTrend",
+        "#CafeTH",
+        "#รีวิวของกิน",
+        "#9คาเฟ่ธีมคริสต์มาส-ปีใหม"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
         {
-          "title": "Sanook",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2U3pmeWFYTE9pU0cwVFBMUjdzTVJfQVRqNHg1YjJhTFNyZl9IOFROMmRoYmtybTRQaDgxMGRyRnc0ZllkY1ZveGZsWHM?oc=5"
+          "title": "kapook.com",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9fOEQtcEFLY05zaU5BRVAxM1pvOU1Ielc3dnYxS1RRRVQ4TzREeTBndGk2SlVzYlMxMWFtWF9yeXo0ZzRkcFpKMUNLZUswQQ?oc=5"
         }
       ],
-      "updatedAt": "2026-11-29T13:13:06+07:00"
+      "updatedAt": "2026-11-28T15:00:00+07:00"
     },
     {
       "id": "cmg-musinsa-musinsa-standard-fe3f82637d",
@@ -110,58 +82,6 @@
       "updatedAt": "2026-11-26T16:17:12+07:00"
     },
     {
-      "id": "ditp-11e22b4b15",
-      "title": "DITP ชี้ชาวนอร์เวย์เน้นอาหารสุขภาพ–สินค้าท้องถิ่น คุ้มค่าราคา รับมือค่าครองชีพสูง เปิดโอกาสสินค้าอาหารไทยเจาะตลาด",
-      "sourceType": "news",
-      "category": "food",
-      "contentPotential": "high",
-      "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: อาหาร / source: กระทรวงพาณิชย์ - DITP ชี้ชาวนอร์เวย์เน้นอาหารสุขภาพ–สินค้าท้องถิ่น คุ้มค่าราคา รับมือค่าครองชีพสูง เปิดโอกาสสินค้าอาหารไทยเจาะตลาด    กระทรวงพาณิชย์",
-      "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
-      "creatorAngle": "ให้ Creator เล่าประสบการณ์ร้าน/เมนูที่อยากลอง แล้วถามคนอื่นว่าคิดเหมือนกันไหม",
-      "promptIdea": "เห็นคนพูดถึงเมนูนี้เยอะมาก มีใครลองแล้วบ้าง?",
-      "hashtags": [
-        "#FoodTrend",
-        "#CafeTH",
-        "#รีวิวของกิน",
-        "#DITPชี้ชาวนอร์เวย์เน้นอา"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "กระทรวงพาณิชย์",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBROTdTWlhYS0o0R1J3cTFMdjM1LWplc2tBbTJJQ05tR1ByMHJRV3dGbzZ1aDZadUljOUdYb2o0WEZlRkFIVnBCUjF5VG9uZHh1WEo1OVdiTlVLRzRFSDU5b0VSbWJacjVUZlR1S19Mbm9JLVU?oc=5"
-        }
-      ],
-      "updatedAt": "2026-11-30T10:42:07+07:00"
-    },
-    {
-      "id": "fm91-trafficpro-1-4-25-2569-4-dj-28722febfb",
-      "title": "FM91 Trafficpro. . ไทย อันดับ 1 จุดหมายท่องเที่ยวเชิงอาหาร : 4 โมงเย็นเป็นเรื่อง : 25 พฤศจิกายน 2569 4 โมงเย็นเป็นเรื่อง : DJ วีระยุทธ์ ยิ่งยวด และ หทัยรัตน์ กล่ำกลาง...",
-      "sourceType": "news",
-      "category": "food",
-      "contentPotential": "high",
-      "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: อาหาร / source: Facebook - FM91 Trafficpro. . ไทย อันดับ 1 จุดหมายท่องเที่ยวเชิงอาหาร : 4 โมงเย็นเป็นเรื่อง : 25 พฤศจิกายน 2569 4 โมงเย็นเป็นเรื่อง : DJ วีระยุทธ์ ยิ่งยวด และ หทัยรัตน์ กล่ำกลาง : เวลา 16.40 ",
-      "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
-      "creatorAngle": "ให้ Creator เล่าประสบการณ์ร้าน/เมนูที่อยากลอง แล้วถามคนอื่นว่าคิดเหมือนกันไหม",
-      "promptIdea": "เห็นคนพูดถึงเมนูนี้เยอะมาก มีใครลองแล้วบ้าง?",
-      "hashtags": [
-        "#FoodTrend",
-        "#CafeTH",
-        "#รีวิวของกิน",
-        "#FM91Trafficpro..ไทยอันดั"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi5AZBVV95cUxOZ3B3MHVQQm9hMzNzT29lLV9WQ2hHdjZOb3hFVjdYV1VVc3hraGc0alVYRTVVOHpUT2dLRXpRdlNNZlBhVy1wRXZhTWhvZk9lN01fSzZvbS1fMDVRLUV6YlphY1ZtM0x6bDRzaWxmeXN6bFk0NlBkbkZKMWk5a2pFMXNtUlFzLUFza0ZWRUVJS2dITmtGNjI0Yzd5RlRmeTdDc0dBMnV3Y2VGSmQyd0Naa25uQXYtaTRGV2k5RGFtOHpTZ1QyQWdLMm1DRGNDcWdkb2x1eWtFWDFJNDJ3TmlRRXd2U1AzMHRhb0RnXzNSNWR2TkVhc3lNZVlLMmIxTDgwb25sV2NLVkdYUjZrMENENFBiMThnTDhrdTdUdlp6YkdnNFBCd0lyT2U2MzNwRFhhTW5JQkVrejNDeUh6TUhZYkRnbl9tVEE5cHFNQWlsTnRJd2ZYNnAwTTdHTDV6YTEzOHNDd3k1ai1WUGllS3ZONzdHQVRNZE5rUFlTSHRVNzZ2QS1xa3h2dFdHNW85YWhrbTRORXBtZWFIb1R4QzZYNHMxbjBlQlVSVklHbTNrY3dlUU9hM2RuNFhueEVCUkxMWXIwdndvQnY4SnVvNmNtVFo2cGJwRGVnNzNmQ1o4UXpJLTlESG82SVQwSlVjcXlkUUFiWUdFMldFUUZYX01qOGtZUlcwaFJpMDRqSGlfVG85SHBOLVFNcnZLWWJVWnVJaldYa25iTk82SElhMkdKZXFkcWQtSlZyakRUbi15aTRabEN5LUR0RXJudHRnMGlqQnQ4V25UTWppNVhwTEM0dkJMTl96Zlphek5PeVR6clU1bk9Lc1FwSUtyM21SaFhhbUE0d1dFbGUyZ2Fna0JCdFhaVG12OHdXd3drU1ZzRDJfMF9LSkdTR3J5YnE0WDBsZWtERVZQVnBDQVhsVFpTejZXU2pfTnlwcjZXMk5udVFWa3NrcDdlNXdPZVhqRld5V2hyS056SXpHSF9oQ3NBN1AzdGFwZ19aX0Q3Vkd2YW9CXzhybU41a21saTV4RkNfbkhFcVp0dm9Nb2JuajdncUJZY3J3Q3pfVHhNVlhOblNUbVpBNHJhZkk5VnZvMUY4eEFmam5kVlBuZUxIMkdCdmppSkdUcHFIblAyNTczV2dXcm5W?oc=5"
-        }
-      ],
-      "updatedAt": "2026-11-25T16:49:42+07:00"
-    },
-    {
       "id": "onee-gemm-house-f31ffa3d46",
       "title": "ONEE กูรูส่องราคาน่าช้อป Gemm House คาเฟ่หนุน",
       "sourceType": "news",
@@ -188,6 +108,32 @@
       "updatedAt": "2026-11-30T08:31:58+07:00"
     },
     {
+      "id": "update-28-48-5-d9146be9c3",
+      "title": "UPDATE: 'ตี้ วรรณวลี' อดอาหารวันที่ 28 น้ำหนักลดเหลือ 48 กก.-เข้าไอซียู 5 วัน หมอห่วงเสี่ยงช็อก-ไตวาย เจ้าตัวยังปฏิเสธการรักษาทวงสิทธิประกันตัว-ให้ผู้หลักผู้ใหญ่ตระหนั...",
+      "sourceType": "news",
+      "category": "food",
+      "contentPotential": "high",
+      "riskLevel": "low",
+      "summary": "ข่าวจาก Google News keyword: อาหาร / source: Facebook - UPDATE: 'ตี้ วรรณวลี' อดอาหารวันที่ 28 น้ำหนักลดเหลือ 48 กก.-เข้าไอซียู 5 วัน หมอห่วงเสี่ยงช็อก-ไตวาย เจ้าตัวยังปฏิเสธการรักษาทวงสิทธิประกันตัว-ให้ผู้หลักผู้ใหญ่ตระหนักถึงสิ่งที่กำ",
+      "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
+      "creatorAngle": "ให้ Creator เล่าประสบการณ์ร้าน/เมนูที่อยากลอง แล้วถามคนอื่นว่าคิดเหมือนกันไหม",
+      "promptIdea": "เห็นคนพูดถึงเมนูนี้เยอะมาก มีใครลองแล้วบ้าง?",
+      "hashtags": [
+        "#FoodTrend",
+        "#CafeTH",
+        "#รีวิวของกิน",
+        "#UPDATE:'ตี้วรรณวลี'อดอาห"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMixwZBVV95cUxOT2xkRDVvLWwtdWdxVFlpclZnVDR0YUhXV25HZ00tWk9vOUc0dzFocUdRZXpqR3FPQmVMcEUwOFQ2UGJuWDF2eUVzbWpQMHhMSkxocjdab0hqRmkwWmVkMHZZbTFfSlNkSG1NdWVYMWZNZWpvLWZicVVEaG5DMENTalp4cDF1VEx0TUdyRExWV1hZdWtqWmw0X1d1NzN1MVc2WUZFek5oSmdNeDdIdVA2bWRES3VBSDQ4TWZsRHAtMnlJcDZGQmx3QjRTcnRzbV9ZVUhZYkE4SG5yQXdkUm1oSHhRT1lLVWowcVY0WnNrZFliMTFRTlVZWWREMzRwV2VUcjR4enZfVHlSWW9Kbzh6S2JRRGtfNXVtMVZEcFpZeG1RYmt2dFNBWkZTaUEybzI4MmY1OElmMndBZW1MLU16Z29jOFZaMVlBOTMySVc1YzRRdVUwNldDZVhqdzItTmxQNXRWRVdIbHRHUHV3Rzk3QTVJNUJ0VlhyVGw2dmMwUkh5OXRVb2szZ3NmNzZDTGpZNDV5RDNUallycWlYYkdQQjgwcFVQYnFCcW55UFNsemQzeUpOdTcxTlZVS3lZaDI1QWQ3QTEzNTBwRXdUQk5oZUF2RElJRVVDNVRlVVExOFVrMnJZSUxXTmN4TEFsc1lyei1pbFN4YWdkVGNpY2o4VVNnbHJCN2hDaW1FRW5EaXJrQk5VV2ZlVVd4YmFTX2dpLURZQ2hqRWtzTzdrODZSUVVaVVdJTk11V2UyWXViM0VFN000NzhyYjUyYkxXN3RKRklna3FwZ0VWRGVBSV82STZMYlVGYVRmT09aZjZyS2JKRmU3T0hKdzB6REkwWE9qeDZTNHBCQW1NdE9mOUF3RzZRN0QxdnlYZEJmTGtLMDJUWWFfOUI3RW9QU1JPUEUzcEFxSzJGUVlXX083bWNZUnN6Y1dCbDRvM0dPV1hURUw1YTUzZlpEU2NMSmVtR3NkYktNVnBBeVNBRlBnZENSVmJOTjM1a3pQWUdabHE4Vmx3dVhrOXk5Z3lXbHNOUjFLTkd3aDQ2dUZZSm5HNjFWbV93eW9JRGlNYjVxSmsxa0puQUJzdDYwSHZ0c0psMTZHaS04bWtpRQ?oc=5"
+        }
+      ],
+      "updatedAt": "2026-12-01T08:03:59+07:00"
+    },
+    {
       "id": "topic-416384edf1",
       "title": "คุยอย่างไรให้ได้คบจนแต่งงาน สำรวจวิธีสร้างความสัมพันธ์ระยะยาว จากคนคุยสู่คู่ชีวิต",
       "sourceType": "news",
@@ -212,6 +158,110 @@
         }
       ],
       "updatedAt": "2026-11-30T10:13:41+07:00"
+    },
+    {
+      "id": "topic-26cacca34e",
+      "title": "ชุดไทยไม่เคยตกยุค! เปิดแสตมป์แฟชั่นไทยข้ามกาลเวลา",
+      "sourceType": "news",
+      "category": "beauty",
+      "contentPotential": "high",
+      "riskLevel": "low",
+      "summary": "ข่าวจาก Google News keyword: แฟชั่น / source: ททบ. 5 - ชุดไทยไม่เคยตกยุค! เปิดแสตมป์แฟชั่นไทยข้ามกาลเวลา    ททบ. 5",
+      "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
+      "creatorAngle": "ชวนแชร์สไตล์ ไอเท็ม หรือเทคนิคที่ใช้จริงโดยไม่ขายของแข็งเกินไป",
+      "promptIdea": "สไตล์นี้ถ้าแต่งในชีวิตจริงจะรอดไหม?",
+      "hashtags": [
+        "#BeautyTalk",
+        "#FashionTH",
+        "#ไอเดียแต่งตัว",
+        "#ชุดไทยไม่เคยตกยุค!เปิดแส"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "ททบ. 5",
+          "url": "https://news.google.com/rss/articles/CBMigwVBVV95cUxQVURBVXhtSnh6T2tGd0tJNWNLQk1BcWg2cERxeHNYOEtyaEFkck4zVFRVUldWSGh5SWpiWllfa1BHTUNoWHYzVXVzZ1FTbGlOZVpmYUpZWDdRdjUxQ0d1OGJoMm13QTl5akdaMGU4M0p2LXVuUU1xNDZsLWEwQmhzMnFuQXhKeTVmTVVrMDFib1Z2Q0dRU0x4OWZxZE13dGwyT0VnZ0U5aDVzYnBoeFprNHpsbG9uTXd2SUo0ZUROMEw3eGY2Rzd4aEZnenZ6Q2FLZXFIZkxGck9LSG01d2xidmRJQkJQQnRBajFNdHdjcVZDa00teC1CMzZLX0ZnclE3bGNWSG1Md3U1WTlJbUdNVUhSWGhjZEozNW1hQ3dwTS1Oc3NId0JNWHExQndlZzc0ZzB6b3NWb1FGS1dycF94am5weVo3VGVaSTJBTnZ1Ty0td2d4NjlBYWRGdGItc0U2T3FUMElXeThXQ3hsYWZETzRocUdaV2hwZEp2RFZISVJ0cWNoLW1oaFBMd2F1Nk1OeXZ6V0YyVEJfUGJhc1JQc2g1X0lnaGd5bndGX0l5dWRoUmFnNVNBUi1qZmU5S0dZZ0FhTGFBWHFKdjYxMDR3TVlFNmlMZEp0b0xMaUdPTUd5QXVHcS1rbWNVcGlTZmE5YTFsUy1TTktuVjh1Nng0Sk9QaUlIbG8zV1UydTlLeE00czFyNEdyVjExdm1nWjd0WUNkWnBWSDRVVGIycGFtX3ZTSHJTOURCcUNnYzUtMWlWTVpIdklHbHJvYndHZGd3VEdWTFYzZGEyYUp6cGRwZjhRVDJfTTFsaHduOHNQVHh5bkhyTVVPMmE2cDRqOWlFWTkw?oc=5"
+        }
+      ],
+      "updatedAt": "2026-11-30T16:43:00+07:00"
+    },
+    {
+      "id": "super-sun-0b8f9c64a6",
+      "title": "ซี-พฤกษ์ กับก้าวสำคัญในโลกธุรกิจ ผ่านแบรนด์แฟชั่น SUPER SUN",
+      "sourceType": "news",
+      "category": "beauty",
+      "contentPotential": "high",
+      "riskLevel": "low",
+      "summary": "ข่าวจาก Google News keyword: แฟชั่น / source: GQThailand - ซี-พฤกษ์ กับก้าวสำคัญในโลกธุรกิจ ผ่านแบรนด์แฟชั่น SUPER SUN    GQThailand",
+      "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
+      "creatorAngle": "ชวนแชร์สไตล์ ไอเท็ม หรือเทคนิคที่ใช้จริงโดยไม่ขายของแข็งเกินไป",
+      "promptIdea": "สไตล์นี้ถ้าแต่งในชีวิตจริงจะรอดไหม?",
+      "hashtags": [
+        "#BeautyTalk",
+        "#FashionTH",
+        "#ไอเดียแต่งตัว",
+        "#ซี-พฤกษ์กับก้าวสำคัญในโล"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "GQThailand",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UOFAtY1hoWVNac3NGSGYyOVg4MV9GcENjZ3c3T0t3bi1BMzdabFNNNF9PRjlSX2J6SHhJZXAzT0NGclNpMlJBQTZJdmYwVmE0dHhUckdWLWlodHlDcU9xdjhDVnlydnotaUpQcHVfd3B6R0dXV3ljeHhnR2xpQQ?oc=5"
+        }
+      ],
+      "updatedAt": "2026-11-30T18:20:10+07:00"
+    },
+    {
+      "id": "topic-6d44cb88ee",
+      "title": "ตลาดอาหารสัตว์เลี้ยงในญี่ปุ่นขยายตัวจากกระแสสินค้าพรีเมียม",
+      "sourceType": "news",
+      "category": "food",
+      "contentPotential": "high",
+      "riskLevel": "low",
+      "summary": "ข่าวจาก Google News keyword: อาหาร / source: กรมส่งเสริมการค้าระหว่างประเทศ (DITP) - ตลาดอาหารสัตว์เลี้ยงในญี่ปุ่นขยายตัวจากกระแสสินค้าพรีเมียม    กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
+      "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
+      "creatorAngle": "ให้ Creator เล่าประสบการณ์ร้าน/เมนูที่อยากลอง แล้วถามคนอื่นว่าคิดเหมือนกันไหม",
+      "promptIdea": "เห็นคนพูดถึงเมนูนี้เยอะมาก มีใครลองแล้วบ้าง?",
+      "hashtags": [
+        "#FoodTrend",
+        "#CafeTH",
+        "#รีวิวของกิน",
+        "#ตลาดอาหารสัตว์เลี้ยงในญี"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zZ1hSTHZkMlBWR0I1NUF6ODAzYkRsa01GRmVfZFVfR0VySlNrZ1c4LUU3WTdnaFZfVFprS3hEV2VJUmxzSFpHOEMyQW10TFgtM1ZfVkFnV3Z6b2FqbUFoRmdB?oc=5"
+        }
+      ],
+      "updatedAt": "2026-11-30T16:30:00+07:00"
+    },
+    {
+      "id": "2-769a2b1c78",
+      "title": "ตัวอย่าง | ซีรีส์ เรื่อง ราวัณกัลยา ตอนที่ 2",
+      "sourceType": "news",
+      "category": "entertainment",
+      "contentPotential": "high",
+      "riskLevel": "low",
+      "summary": "ข่าวจาก Google News keyword: ซีรีส์ / source: Thai PBS - ตัวอย่าง | ซีรีส์ เรื่อง ราวัณกัลยา ตอนที่ 2    Thai PBS",
+      "whyItMatters": "ช่วยให้ทีมรู้ว่าประเด็นไหนกำลังถูกพูดถึงก่อนเลือก brief Creator",
+      "creatorAngle": "เล่า reaction ส่วนตัวต่อกระแส แล้วเปิดคำถามให้คนคุยต่อ",
+      "promptIdea": "กระแสนี้ทุกคนอยู่ทีมไหน?",
+      "hashtags": [
+        "#EntertainmentTH",
+        "#คุยเรื่องบันเทิง",
+        "#กระแสวันนี้",
+        "#ตัวอย่าง|ซีรีส์เรื่องราว"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Thai PBS",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GZWV5VGZadlcyalhXSWpOb1lLb3ZWQ3RaQTNVdFJ3Uy1uT3VaSzhYRTNaS0JiQ01vSUZXdzYtN3VlYTJjVG1UR3EyVWdWc2JqM1RIcFVoT3NjeVlJeGtWSl9VOFg0Y2l2S2dwYg?oc=5"
+        }
+      ],
+      "updatedAt": "2026-11-28T21:52:38+07:00"
     },
     {
       "id": "topic-32cca449fd",
@@ -266,13 +316,13 @@
       "updatedAt": "2026-11-29T14:20:26+07:00"
     },
     {
-      "id": "15-279f185406",
-      "title": "ร้านคาเฟ่สัตว์ รวมทุกความน่ารัก รอให้ไปเช็กอิน รูปที่ 15",
+      "id": "2569-5152247647",
+      "title": "รวมพิกัดร้านอาหารวันพ่อ 2569 พร้อมเช็กโปรโมชันช่วงหยุดยาว",
       "sourceType": "news",
       "category": "food",
       "contentPotential": "high",
       "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: คาเฟ่ / source: kapook.com - ร้านคาเฟ่สัตว์ รวมทุกความน่ารัก รอให้ไปเช็กอิน รูปที่ 15    kapook.com",
+      "summary": "ข่าวจาก Google News keyword: อาหาร / source: thairath.co.th - รวมพิกัดร้านอาหารวันพ่อ 2569 พร้อมเช็กโปรโมชันช่วงหยุดยาว    thairath.co.th",
       "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
       "creatorAngle": "ให้ Creator เล่าประสบการณ์ร้าน/เมนูที่อยากลอง แล้วถามคนอื่นว่าคิดเหมือนกันไหม",
       "promptIdea": "เห็นคนพูดถึงเมนูนี้เยอะมาก มีใครลองแล้วบ้าง?",
@@ -280,16 +330,16 @@
         "#FoodTrend",
         "#CafeTH",
         "#รีวิวของกิน",
-        "#ร้านคาเฟ่สัตว์รวมทุกความ"
+        "#รวมพิกัดร้านอาหารวันพ่อ2"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
         {
-          "title": "kapook.com",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YdFF0RFlpWkpoeGVkT05JajlmX0lidWc2bWs5SXROcTJTSDdjSVBVZzhpbTg1VEJfOWg0NmtQak8xdGJ3bkZZRDR6eXZoZjktcWdybmFIUjNscGM?oc=5"
+          "title": "thairath.co.th",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54SF9RbXg1NmpsU3RGUUxtZFpKWEdnUlhDNFNESnVYMGxjcEhnVXNndWZGN1E1WTRWUmRwTlgtSTlvMm1EQk1MRmhxREo1SHNFY3RaR19mRkI4MDBkN0E?oc=5"
         }
       ],
-      "updatedAt": "2026-11-25T15:09:27+07:00"
+      "updatedAt": "2026-11-25T16:46:36+07:00"
     },
     {
       "id": "5-fee2ddc273",
@@ -318,30 +368,30 @@
       "updatedAt": "2026-11-27T16:55:57+07:00"
     },
     {
-      "id": "fash22-graduate-showcase-by-cci-c5a20dd5ee",
-      "title": "เปิดภาพผลงานบางส่วนของแฟชั่นโชว์นิสิต 'FASH22 : Graduate Showcase BY CCI' อนาคตอุตสาหกรรมแฟชั่นไทย!",
+      "id": "carpet-of-flames-netflix-74b49d7672",
+      "title": "เพลิงพระนาง CARPET OF FLAMES งานเปิดตัวซีรีส์สุดยิ่งใหญ่จาก Netflix ณ ไอคอนสยาม",
       "sourceType": "news",
-      "category": "beauty",
+      "category": "entertainment",
       "contentPotential": "high",
       "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: แฟชั่น / source: Vogue Thailand - เปิดภาพผลงานบางส่วนของแฟชั่นโชว์นิสิต 'FASH22 : Graduate Showcase BY CCI' อนาคตอุตสาหกรรมแฟชั่นไทย!    Vogue Thailand",
-      "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
-      "creatorAngle": "ชวนแชร์สไตล์ ไอเท็ม หรือเทคนิคที่ใช้จริงโดยไม่ขายของแข็งเกินไป",
-      "promptIdea": "สไตล์นี้ถ้าแต่งในชีวิตจริงจะรอดไหม?",
+      "summary": "ข่าวจาก Google News keyword: ซีรีส์ / source: thestandard.co - เพลิงพระนาง CARPET OF FLAMES งานเปิดตัวซีรีส์สุดยิ่งใหญ่จาก Netflix ณ ไอคอนสยาม    thestandard.co",
+      "whyItMatters": "ช่วยให้ทีมรู้ว่าประเด็นไหนกำลังถูกพูดถึงก่อนเลือก brief Creator",
+      "creatorAngle": "เล่า reaction ส่วนตัวต่อกระแส แล้วเปิดคำถามให้คนคุยต่อ",
+      "promptIdea": "กระแสนี้ทุกคนอยู่ทีมไหน?",
       "hashtags": [
-        "#BeautyTalk",
-        "#FashionTH",
-        "#ไอเดียแต่งตัว",
-        "#เปิดภาพผลงานบางส่วนของแฟ"
+        "#EntertainmentTH",
+        "#คุยเรื่องบันเทิง",
+        "#กระแสวันนี้",
+        "#เพลิงพระนางCARPETOFFLAME"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
         {
-          "title": "Vogue Thailand",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15Z3g1SzAwT2VwcmtJWWNXLWh3dm1kWks1blREYXBWV0FqVmRCYzdUTGlOZlhLYl9qRzJWS3NLTDJ3dk9LdEt6Z041d1Z5dG5yUERwY2xqSUg1RU5pbS1CdFB3?oc=5"
+          "title": "thestandard.co",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NbmhFemliUkNKWlhhSXZ4SXFiSE03b1I4WWdJRUVheGg1UnB6Vm9oc0hiQ2FVRUFpak95M3ROS3RvM2pQNmdmM09mMzVLdTVDZDFCVl9lUy1pa0xJQl9pZ0t5NGhnbGE3?oc=5"
         }
       ],
-      "updatedAt": "2026-11-27T15:00:00+07:00"
+      "updatedAt": "2026-12-01T16:07:16+07:00"
     },
     {
       "id": "my-life-to-you-2026-bb10fdeac3",
@@ -396,65 +446,39 @@
       "updatedAt": "2026-11-30T03:47:27+07:00"
     },
     {
-      "id": "2026-netflix-disney-hbo-max-prime-video-9683953705",
-      "title": "‘ซีรีส์น่าดู’ เดือนกรกฎาคม 2026 บน Netflix, Disney+, HBO Max, Prime Video มีเรื่องอะไรบ้าง",
+      "id": "topic-8e0e98b151",
+      "title": "‘แฟชั่นไอส์แลนด์’ เดินหน้าปรับลุคครั้งใหม่ ตอบโจทย์ทุกไลฟ์สไตล์ พร้อมขยายเวลาบริการถึงสี่ทุ่ม",
       "sourceType": "news",
-      "category": "entertainment",
+      "category": "beauty",
       "contentPotential": "high",
       "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: ซีรีส์ / source: Lifestyle Asia Hong Kong - ‘ซีรีส์น่าดู’ เดือนกรกฎาคม 2026 บน Netflix, Disney+, HBO Max, Prime Video มีเรื่องอะไรบ้าง    Lifestyle Asia Hong Kong",
-      "whyItMatters": "ช่วยให้ทีมรู้ว่าประเด็นไหนกำลังถูกพูดถึงก่อนเลือก brief Creator",
-      "creatorAngle": "เล่า reaction ส่วนตัวต่อกระแส แล้วเปิดคำถามให้คนคุยต่อ",
-      "promptIdea": "กระแสนี้ทุกคนอยู่ทีมไหน?",
+      "summary": "ข่าวจาก Google News keyword: แฟชั่น / source: ThaiPR.NET - ‘แฟชั่นไอส์แลนด์’ เดินหน้าปรับลุคครั้งใหม่ ตอบโจทย์ทุกไลฟ์สไตล์ พร้อมขยายเวลาบริการถึงสี่ทุ่ม    ThaiPR.NET",
+      "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
+      "creatorAngle": "ชวนแชร์สไตล์ ไอเท็ม หรือเทคนิคที่ใช้จริงโดยไม่ขายของแข็งเกินไป",
+      "promptIdea": "สไตล์นี้ถ้าแต่งในชีวิตจริงจะรอดไหม?",
       "hashtags": [
-        "#EntertainmentTH",
-        "#คุยเรื่องบันเทิง",
-        "#กระแสวันนี้",
-        "#‘ซีรีส์น่าดู’เดือนกรกฎาค"
+        "#BeautyTalk",
+        "#FashionTH",
+        "#ไอเดียแต่งตัว",
+        "#‘แฟชั่นไอส์แลนด์’เดินหน้"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
         {
-          "title": "Lifestyle Asia Hong Kong",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRFdGSFJuNXhYdFVlaElzN0hWcHlKaWpLWnIyODFuZV9DNng4cVMwRDlBVGNKeHJncWg0SnZNQVZJTDNwcmJ4aHhPRVhwWm1yNWRJTjZjYXAwek03VDctdDhvUEZtOUVkNHFMM1lwdENvNldLdm1QVXEwdTdDREVONi1QTUQ3QjQyMHRCdWxsRkFrRGJoa012Q3dPYVVvVzBoU2MwRENCNHFaOUliS3ZBanc1ZVZBdTdxTzFlTUMzbXM4OG80cmVGYTVmMkFRWE1pc3R6dkRPRdIB3AFBVV95cUxPb0NZaUNncmZYZ21hRnI2Y1Z2Y2wySGxNQTgxUW5SaGdkTmk2TmNhWGh5Q0dQVnF3VG9kcjJ0VmJCekFmWFhMNlFicEItd0xBNElROWt5bHpzTFVieXlCUUU3M0E1eFVfalNNVXBfMVZzYjJUTS1rTEF0dXk5R0RWRVRMazdrelJKQmFHUklPT0RRVlBVYUJCaldRVGJ5N1kwWGh5TzY1al9lOUFSRndray0zM09XTHU2aEhlSnZEbWR6SWpHaC1iQnVSV1lVRDJaVE5rbjlEc2RkWmtD?oc=5"
+          "title": "ThaiPR.NET",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50S1czMjlFR0o0NDJGbFYyb1FBcURoNGQ3OHdfUmJNWFdxSXctcUxVdzMyUERhT2h6QS1FcGx5N05jYUREaml0Zi1XOA?oc=5"
         }
       ],
-      "updatedAt": "2026-11-26T12:23:17+07:00"
+      "updatedAt": "2026-11-30T23:39:53+07:00"
     },
     {
-      "id": "topic-ae78ec9db4",
-      "title": "‘บิว ณัฐพล’ ใส่สุดการแสดงในซีรีส์ ‘อันเนื่องมาจาก’ ความรักหวานซัพพอร์ตกันและกัน-ขอทำให้ทุกวันมีแต่ความสุข",
-      "sourceType": "news",
-      "category": "entertainment",
-      "contentPotential": "high",
-      "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: ซีรีส์ / source: เดลินิวส์ - ‘บิว ณัฐพล’ ใส่สุดการแสดงในซีรีส์ ‘อันเนื่องมาจาก’ ความรักหวานซัพพอร์ตกันและกัน-ขอทำให้ทุกวันมีแต่ความสุข    เดลินิวส์",
-      "whyItMatters": "ช่วยให้ทีมรู้ว่าประเด็นไหนกำลังถูกพูดถึงก่อนเลือก brief Creator",
-      "creatorAngle": "เล่า reaction ส่วนตัวต่อกระแส แล้วเปิดคำถามให้คนคุยต่อ",
-      "promptIdea": "กระแสนี้ทุกคนอยู่ทีมไหน?",
-      "hashtags": [
-        "#EntertainmentTH",
-        "#คุยเรื่องบันเทิง",
-        "#กระแสวันนี้",
-        "#‘บิวณัฐพล’ใส่สุดการแสดงใ"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "เดลินิวส์",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Wd0h3NzR3U3NXWkdJampXUEQ1Q18wNldmaGRyX0VMQWpHYjlPUS1OUGhqdWx4alR5Zkl1dGdiWE43U3dXclFkWGF6MzVCblJWVm5WT3lieG4?oc=5"
-        }
-      ],
-      "updatedAt": "2026-11-29T12:01:37+07:00"
-    },
-    {
-      "id": "24-4a3c0fe957",
-      "title": "“ตี้ วรรณวลี” อดอาหารวันที่ 24 ไม่รับน้ำหวาน เหนื่อยล้า หลับยาก เดินเซ ยังรอผลประกันของศาลฎีกา",
+      "id": "29-3fa64ac84c",
+      "title": "“ตี้ วรรณวลี” อดอาหารวันที่ 29 ภาวะเลือดเป็นกรด ยังยืนยันเรียกร้องสิทธิประกันตัวเพื่อออกไปดูแลครอบครัว",
       "sourceType": "news",
       "category": "food",
       "contentPotential": "high",
       "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: อาหาร / source: ศูนย์ทนายความเพื่อสิทธิมนุษยชน - “ตี้ วรรณวลี” อดอาหารวันที่ 24 ไม่รับน้ำหวาน เหนื่อยล้า หลับยาก เดินเซ ยังรอผลประกันของศาลฎีกา    ศูนย์ทนายความเพื่อสิทธิมนุษยชน",
+      "summary": "ข่าวจาก Google News keyword: อาหาร / source: ศูนย์ทนายความเพื่อสิทธิมนุษยชน - “ตี้ วรรณวลี” อดอาหารวันที่ 29 ภาวะเลือดเป็นกรด ยังยืนยันเรียกร้องสิทธิประกันตัวเพื่อออกไปดูแลครอบครัว    ศูนย์ทนายความเพื่อสิทธิมนุษยชน",
       "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
       "creatorAngle": "ให้ Creator เล่าประสบการณ์ร้าน/เมนูที่อยากลอง แล้วถามคนอื่นว่าคิดเหมือนกันไหม",
       "promptIdea": "เห็นคนพูดถึงเมนูนี้เยอะมาก มีใครลองแล้วบ้าง?",
@@ -468,62 +492,10 @@
       "sources": [
         {
           "title": "ศูนย์ทนายความเพื่อสิทธิมนุษยชน",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tYm5oUkF2RmlzcUlKVFFSbWp4Z0VaNkdhQzJ3dlo4YXZ6aFFNYVVtVmRhXzFZWG9reVI1elpoRk5PVDhzV0FmWmlNMA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DRkgwRkpfYkRjMU1uMVZId0RVd2ItOFJSWnFVb3pZdEtaSFE4cFotWkp5ZmlnYlMzMS1NM1NvZVVzRmRvQXhuYmQ4VQ?oc=5"
         }
       ],
-      "updatedAt": "2026-11-26T20:48:18+07:00"
-    },
-    {
-      "id": "thai-select-7-8e7179bd86",
-      "title": "“พาณิชย์” มอบ Thai SELECT ให้ 7 ร้านอาหารไทยในแอลเอ เล็งรุกอีเวนต์ระดับโลก ดันส่งออกอาหารไทย",
-      "sourceType": "news",
-      "category": "food",
-      "contentPotential": "high",
-      "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: อาหาร / source: กรมส่งเสริมการค้าระหว่างประเทศ (DITP) - “พาณิชย์” มอบ Thai SELECT ให้ 7 ร้านอาหารไทยในแอลเอ เล็งรุกอีเวนต์ระดับโลก ดันส่งออกอาหารไทย    กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
-      "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
-      "creatorAngle": "ให้ Creator เล่าประสบการณ์ร้าน/เมนูที่อยากลอง แล้วถามคนอื่นว่าคิดเหมือนกันไหม",
-      "promptIdea": "เห็นคนพูดถึงเมนูนี้เยอะมาก มีใครลองแล้วบ้าง?",
-      "hashtags": [
-        "#FoodTrend",
-        "#CafeTH",
-        "#รีวิวของกิน",
-        "#“พาณิชย์”มอบThaiSELECTให"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XNzJwVE5pYldYX0hSRlBlSEpJRWRhWkxfaWp5ZUVockFuNEpMdG5MN0dTcnBtaW5fMmdfTU91VWx0UEtITmEzcTJyZXkxb1AwWWhsSTVFX1F3eHVxZnYzdzNDbjVybENHS2tvcQ?oc=5"
-        }
-      ],
-      "updatedAt": "2026-11-29T14:17:00+07:00"
-    },
-    {
-      "id": "stylish-wellness-pr-0810c9e452",
-      "title": "“เพอร์ร่า” ต่อยอดแบรนด์แฟชั่นสู่ “Stylish Wellness” เปิดตัว“ หมิว–ณัชชา” แบรนด์แอมฯ คนใหม่ [PR]",
-      "sourceType": "news",
-      "category": "beauty",
-      "contentPotential": "high",
-      "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: แฟชั่น / source: Brand Buffet - “เพอร์ร่า” ต่อยอดแบรนด์แฟชั่นสู่ “Stylish Wellness” เปิดตัว“ หมิว–ณัชชา” แบรนด์แอมฯ คนใหม่ [PR]    Brand Buffet",
-      "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
-      "creatorAngle": "ชวนแชร์สไตล์ ไอเท็ม หรือเทคนิคที่ใช้จริงโดยไม่ขายของแข็งเกินไป",
-      "promptIdea": "สไตล์นี้ถ้าแต่งในชีวิตจริงจะรอดไหม?",
-      "hashtags": [
-        "#BeautyTalk",
-        "#FashionTH",
-        "#ไอเดียแต่งตัว",
-        "#“เพอร์ร่า”ต่อยอดแบรนด์แฟ"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Brand Buffet",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GcExqeXF3S1lzbFNhNkwzRHVoRzZ3YWpLaVR5U2hqYVBlWUEwVWUzX0tBVUhIX2diR2Q0NDkxMlBwcXBINTByVXQzX3dKM203TGxCcDV1UW85dmlSX1lac0FBcEpIS2t4cXBqeGdMTU4ydzFCTjZhaTNuXzZjbVU?oc=5"
-        }
-      ],
-      "updatedAt": "2026-11-26T12:37:44+07:00"
+      "updatedAt": "2026-12-01T17:55:01+07:00"
     },
     {
       "id": "netflix-f8e744213d",
@@ -552,32 +524,6 @@
       "updatedAt": "2026-11-29T08:32:23+07:00"
     },
     {
-      "id": "match-day-est-cola-2027-mcc-hall-3-29-25-e415a6b00e",
-      "title": "Match Day! 🎉โปรแกรมแข่งขัน EST Cola วอลเลย์บอล ไทยแลนด์ ลีก 2027 สัปดาห์ที่สาม ที่ MCC Hall ชั้น 3 เดอะมอลล์โคราช จังหวัดนครราชสีมา 🗓อาทิตย์ที่ 29 พ.ย. 2569 🕛12.00 น....",
-      "sourceType": "news",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: วอลเลย์บอล / source: Facebook - Match Day! 🎉โปรแกรมแข่งขัน EST Cola วอลเลย์บอล ไทยแลนด์ ลีก 2027 สัปดาห์ที่สาม ที่ MCC Hall ชั้น 3 เดอะมอลล์โคราช จังหวัดนครราชสีมา 🗓อาทิตย์ที่ 29 พ.ย. 2569 🕛12.00 น. (หญิง) นครนนท",
-      "whyItMatters": "ช่วยให้ทีมรู้ว่าประเด็นไหนกำลังถูกพูดถึงก่อนเลือก brief Creator",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#MatchDay!🎉โปรแกรมแข่งขัน"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObjVfeXk0SWt2Qk4wWlZ0Z0t2Qno5bXJQb3g0bXltdVFiaEg2S1J1amNXMnVwa3dxU2o2RjVBWGgtYmItZVFMTTBFTXkxRGplMzNMYlQ1LWhZX1ZtM2lTd055b3RCR1JyVzB4T2FwNU8tTzRSUVp4MkgxSDNMcVR0dlRCelIwUQ?oc=5"
-        }
-      ],
-      "updatedAt": "2026-11-29T09:00:07+07:00"
-    },
-    {
       "id": "update-406951f09a",
       "title": "UPDATE: ‘ครูตี๋’ ชี้ ความสัมพันธ์พี่น้องไทย-จีนไม่ช่วยแก้ปัญหาแม่น้ำปนเปื้อน ชี้ อธิปไตย-ศักดิ์ศรีความเท่าเทียมของประเทศต้องมาก่อน เกษตรกรแม่น้ำกกจี้รัฐเร่งแบ่งโซนพื้น...",
       "sourceType": "news",
@@ -604,8 +550,8 @@
       "updatedAt": "2026-11-25T19:25:12+07:00"
     },
     {
-      "id": "topic-b27356350a",
-      "title": "กาลาตาซาราย",
+      "id": "afc-champions-league-61e586d431",
+      "title": "afc champions league",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -618,7 +564,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#กาลาตาซาราย"
+        "#afcchampionsleague"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -627,99 +573,23 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "Licensable picture: Turkish Super League 2026/27 - Besiktas V Galatasaray",
-          "url": "https://www.reutersconnect.com/item/turkish-super-league-202627-besiktas-v-galatasaray/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDAzRkFNUkY"
+          "title": "MD6: Beijing FC (CHN) 0-1 Ratchaburi FC (THA)",
+          "url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-beijing-fc-chn-v-ratchaburi-fc-tha-1"
         },
         {
-          "title": "Besiktas vs Galatasaray Live Stream: How to Watch Turkish Super Lig (Nov. 30, 2026)",
-          "url": "https://www.fubo.tv/news/?p=259542"
+          "title": "Live coverage of Beijing Guoan vs Ratchaburi: Second half begins, Ratchaburi leads 1-0.",
+          "url": "https://baonghean.vn/en/truc-tiep-beijing-guoan-vs-ratchaburi-hiep-2-bat-dau-ratchaburi-dan-1-0-10357003.html"
         },
         {
-          "title": "Striking words from Italiano after the derby: We could have died there",
-          "url": "https://en.haberler.com/striking-words-from-italiano-after-the-derby-we-2348363/"
+          "title": "Preview: Beijing FC (CHN) v Ratchaburi FC (THA)",
+          "url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-beijing-fc-chn-v-ratchaburi-fc-tha"
         }
       ],
-      "updatedAt": "2026-12-01T00:50:00+07:00"
+      "updatedAt": "2026-12-01T18:40:00+07:00"
     },
     {
-      "id": "topic-3d06a49517",
-      "title": "จังหวัด",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#จังหวัด"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "เปิดชื่อ 10 จังหวัดที่มี \"ประชากรมากที่สุด\" ในประเทศไทย ปี 2569",
-          "url": "https://www.sanook.com/news/9913810/"
-        },
-        {
-          "title": "“พิชาย” ซัด “วราวุธ” ใช้คำว่าไร้สาระดูถูกชาวสุพรรณบุรี จี้ตอบปมกากอุตสาหกรรม",
-          "url": "https://mgronline.com/politics/detail/9690000113997"
-        },
-        {
-          "title": "เร่งตรวจสอบถุงบิ๊กแบ็กปริศนา คล้ายกากพิษในเมืองสุพรรณ เก็บตัวอย่างผงเถ้าสีดำ 15 วันรู้ผล",
-          "url": "https://www.thairath.co.th/news/local/2975512"
-        }
-      ],
-      "updatedAt": "2026-12-01T03:10:00+07:00"
-    },
-    {
-      "id": "topic-0d922d6ac1",
-      "title": "ดูดวง",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#ดูดวง"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "ดูดวงรายวัน 1 ธันวาคม 2569 ตามวันเกิด หมอไก่ พ.พาทินี",
-          "url": "https://www.thairath.co.th/horoscope/daily/2975477"
-        },
-        {
-          "title": "ดวงเฮงดวงปัง - ราศีไหนความรักไม่ค่อยชื่นมื่น ราศีใดจะได้สิ่งของเป็นทองรูปพรรณ",
-          "url": "https://www.khaosod.co.th/horoscope/news_10487581"
-        },
-        {
-          "title": "ดวง วันอังคารที่ 1 ธันวาคม 2569",
-          "url": "https://www.banmuang.co.th/horo/4507"
-        }
-      ],
-      "updatedAt": "2026-12-01T02:40:00+07:00"
-    },
-    {
-      "id": "topic-22d0079f54",
-      "title": "ตำรวจ",
+      "id": "jason-wilcox-6c1fe73491",
+      "title": "jason wilcox",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -732,7 +602,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#ตำรวจ"
+        "#jasonwilcox"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -741,28 +611,28 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "คำสั่งแต่งตั้งโยกย้ายข้าราชการตำรวจ ระดับรอง ผบก. - สว. ประจำปี 2569",
-          "url": "https://www.pptvhd36.com/news/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87/288020"
+          "title": "Manchester United director of football Jason Wilcox leaves club - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7622694/2026/12/01/jason-wilcox-manchester-united-leaves/"
         },
         {
-          "title": "สตช.ทยอยเผยแพร่คำสั่งแต่งตั้งโยกย้าย \"รอง ผบก.-สว.\" วาระปี 2569 มีผล 7 ธ.ค.นี้",
-          "url": "https://mgronline.com/crime/detail/9690000113976"
+          "title": "Jason Wilcox leaves Manchester United after heavy criticism from fans",
+          "url": "https://www.theguardian.com/football/2026/dec/01/jason-wilcox-leaves-manchester-united-director-of-football-criticism"
         },
         {
-          "title": "สีกากีลุ้น! กองสารนิเทศ ตร. เปิดเช็กคำสั่งแต่งตั้ง 'รองผบก.-สว.' วาระประจำปี 2569",
-          "url": "https://www.thaipost.net/hi-light/1118096/"
+          "title": "Jason Wilcox sacked as Manchester United director of football with the club in the Premier League relegation zone",
+          "url": "https://www.skysports.com/football/news/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone"
         }
       ],
-      "updatedAt": "2026-12-01T05:30:00+07:00"
+      "updatedAt": "2026-12-01T19:50:00+07:00"
     },
     {
-      "id": "topic-2ace3c2ddd",
-      "title": "นอร์ดเยลลันด์",
+      "id": "topic-5bd28ec700",
+      "title": "กระทรวง",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
       "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
       "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
       "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
       "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
@@ -770,7 +640,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#นอร์ดเยลลันด์"
+        "#กระทรวง"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -779,19 +649,45 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "OB vs Nordsjælland: Danish Superligaen stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/ckx283zjr9jyt"
+          "title": "ครม.ตั้ง ปคร. “สีหศักดิ์” นำทีม “จีรภัทร์” รองเลขาฯ กฤษฎีกา “พัทธ์รีรา” อธิบดีกรมพัฒนาพลังงานทดแทนฯ “ชาญ” อธิบดีกรมคุก",
+          "url": "https://mgronline.com/politics/detail/9690000114237"
         },
         {
-          "title": "Egypt’s Adel scores for Nordsjaelland to keep shining in Danish Superliga - Talents Abroad - Sports",
-          "url": "https://english.ahram.org.eg/NewsContentP/6/583761/Sports/Egypt%E2%80%99s-Adel-scores-for-Nordsjaelland-to-keep-shin.aspx"
+          "title": "ไฟเขียวแต่งตั้ง “ชาญ-สิทธิ-ดวงดาว” ผงาดนั่ง 3 อธิบดีกรมใหญ่ กระทรวงยุติธรรม",
+          "url": "https://www.thairath.co.th/news/politic/2975755"
         },
         {
-          "title": "Odense Boldklub vs Nordsjaelland Superliga Preview",
-          "url": "https://www.football.com/ng/news/160961"
+          "title": "ครม. เคาะตั้ง 7 ผู้บริหาร ก.ยุติธรรม ‘ชาญ’ คุมราชทัณฑ์ ‘สิทธิ’ นั่งกรมประพฤติ",
+          "url": "https://thestandard.co/cabinet-appoints-justice-ministry-executives/"
         }
       ],
-      "updatedAt": "2026-12-01T01:00:00+07:00"
+      "updatedAt": "2026-12-01T21:40:00+07:00"
+    },
+    {
+      "id": "70-7e17e4a972",
+      "title": "กระทรวงแรงงาน ร่วมเฉลิมฉลองครบรอบ 70 ปี ความสัมพันธ์ทางการทูตไทย–นิวซีแลนด์",
+      "sourceType": "news",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "ข่าวจาก Google News keyword: ความสัมพันธ์ / source: กระทรวงแรงงาน - กระทรวงแรงงาน ร่วมเฉลิมฉลองครบรอบ 70 ปี ความสัมพันธ์ทางการทูตไทย–นิวซีแลนด์    กระทรวงแรงงาน",
+      "whyItMatters": "ช่วยให้ทีมรู้ว่าประเด็นไหนกำลังถูกพูดถึงก่อนเลือก brief Creator",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#กระทรวงแรงงานร่วมเฉลิมฉล"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "กระทรวงแรงงาน",
+          "url": "https://news.google.com/rss/articles/CBMi-gZBVV95cUxNOG1FU21aRUJXY3BraVk2SnE1MkpvVlh6d3NIZkN4c1Znakd3TXdMb1JEMGdTdXJWdldwZ2FKeE81LWk4NURPMGY4ZVBGemhMWVVmRGtQdnR0ZUpJazFYMGpHeWc0V09UQnVNaTF3WDBjRkM1NGQ2SDZ3NHJlMG0xdkRaanU1MHpLVVpQb3pHdXd4UUhMejBveGhfRU81cDFManpBZmFRaVEwby1BMVYzUDdnVjlTcllIanZPS1kza2pfX3R0YUpoUnNpa2JzeDFkdWZpZFBNOVFnR3I4Q25ralJWMWN1V19sTGhCeFdkY0V2akhXT0tBbW5ia0RwcV9YdFFkT3dXZ1FIWWVHb3NMUG4yRkIwM3ZzSnhWLWxkS1I5aFhDblRZanJLbGxtWHZFeE9hMS1za3Q5SUlnMFNULUNsS2t6N1FRRWlKMmQteXpEWDRiS0FMcWJXNjZCMDZLSExxeUQ4S21zUHNSdklaaUpXNnNpbFNWMlpQSFc0T2R2T2YwTHZ0bHAwWEJsbWZJTmRiV2ZuMTh0NmFfakFIaEtvcWlqaUdEcGdPT0xlSlpaRHhIdTk4Qkk5algzTDUzWlBUeDFnRk1OcHoyWVNvRFJ1OEpzVEhsSERnZkpfVTZwNTAtZXc1TlpsemRubkFjWnZWWDhDTU1CYUxCVXFSNDZEQnJaM05WeEJZb0ZuUlVFRjNiR1I2QUE0cTY3dlNBRk5uQ29jTDE2bk5RWDZrbHRwV1BzQnFVX3FHanFCZnYzXzNIOVVqQmtnYW5GaXNzMDA1YlR4NllJWFhOTmp4S0FKdjRfdmtibHVqb2U0WFM2dEdjTVZGNzluUDZJVUJuT0t1QWMxYkg3b09Ca0hhWW1xMmUxc0ptSnNwOWRlcDJFX0pFazNGbzhCQzlnX1dER216VnVCbzNlUzJWM3FjRVJqX25kdWoyZEdib2JYTWpIVUUycGxidjFFUHpEVUNaN1hnc2ZhNXZ4bE9zRDQ4Z2ZwSEVXU3RwZ0JMQ0ptOWp1RXVUbERnam9UZnVTNnB2dG52LWRYdFBKWGM3dGw3cE84cjkwMGliSDFzbGdhV0E3WXVsUVBTRnlBeDdVVGdMbDFycndIeUl3U2tvWDhoVWQ0Z2NWUldmYjZyMVZKcmpqQkxZT19naGlwR3MwRFRfMGJHUzczVzlUQQ?oc=5"
+        }
+      ],
+      "updatedAt": "2026-12-01T20:00:38+07:00"
     },
     {
       "id": "prime-minister-s-youth-cup-u15-56ae7e389a",
@@ -820,30 +716,156 @@
       "updatedAt": "2026-11-27T10:18:26+07:00"
     },
     {
-      "id": "topic-2768ba2977",
-      "title": "นายกฯ ฮังการี พบเซเลนสกี ประกาศความสัมพันธ์ ‘บทใหม่’ กับยูเครน",
-      "sourceType": "news",
+      "id": "topic-e0bc26ce70",
+      "title": "บุรีรัมย์ พบ เกียวโต แซงก้า",
+      "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
       "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: ความสัมพันธ์ / source: thaipost.net - นายกฯ ฮังการี พบเซเลนสกี ประกาศความสัมพันธ์ ‘บทใหม่’ กับยูเครน    thaipost.net",
-      "whyItMatters": "ช่วยให้ทีมรู้ว่าประเด็นไหนกำลังถูกพูดถึงก่อนเลือก brief Creator",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 20000+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
       "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
       "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
       "hashtags": [
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#นายกฯฮังการีพบเซเลนสกีปร"
+        "#บุรีรัมย์พบเกียวโตแซงก้า"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
         {
-          "title": "thaipost.net",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zbDhuQ081eWZTLXpCaFR1Slc1TE43YmpmNnJ3VUpoNXJ1V192Nl9keVhrTzNwTnZLa3d6bDAxYjhOYjB3d3hkeTFQYWVVaTBwUnpidmdBZkg?oc=5"
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "\"เนวิน\" เคลื่อนไหวทันที หลังบุรีรัมย์ ชนะเกียวโต ยังมีลุ้นเข้ารอบ ACL Elite 2026-27",
+          "url": "https://www.thairath.co.th/sport/eurofootball/otherleague/2975767"
+        },
+        {
+          "title": "วิเคราะห์บอล บุรีรัมย์ พบ เกียวโต ซังงะ (1 ธ.ค.69) : ทีมเยือนบุกคว้าชัย",
+          "url": "https://www.siamsport.co.th/football-thailand/acl/112715/"
+        },
+        {
+          "title": "กลับสู่เส้นทาง! ‘บุรีรัมย์-ราชบุรี’ คว้าชัยบอลถ้วยใหญ่เอเชีย",
+          "url": "https://www.dailynews.co.th/news/6406491/"
         }
       ],
-      "updatedAt": "2026-11-25T11:16:33+07:00"
+      "updatedAt": "2026-12-01T18:40:00+07:00"
+    },
+    {
+      "id": "topic-dffdd7d867",
+      "title": "ผ่าจ้านรายได้",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#ผ่าจ้านรายได้"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "ผ่าจ้านเปิดวาร์ป 5 นักแสดงเจาะลึกบทบาทและพิธีกรรมหลอน",
+          "url": "https://entertainment.trueid.net/detail/NzEl84B6P2BZ"
+        },
+        {
+          "title": "มาแล้ว! รายได้หนังสยองที่คนไทยส่งใจเชียร์ “ผ่าจ้าน” เปิดตัวได้เท่านี้!? | daradaily",
+          "url": "https://today.line.me/th/v3/article/EXWn6Da"
+        },
+        {
+          "title": "“เผาคนเป็น เซ่นคนตาย” สังเวยกฎครองคู่สุดวิปริตใน \"ผ่าจ้าน\" ทำเอา \"เจนิส\" หลอนติดตา",
+          "url": "https://www.dailynews.co.th/news/6381149/"
+        }
+      ],
+      "updatedAt": "2026-12-01T21:30:00+07:00"
+    },
+    {
+      "id": "topic-4edbf4fda6",
+      "title": "ยะโฮร์ พบ แทจอน ซิติเซน",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#ยะโฮร์พบแทจอนซิติเซน"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "Live coverage of Johor Darul Takzim FC vs Daejeon Citizen: Johor Darul Takzim FC extends their lead to 3-1.",
+          "url": "https://baonghean.vn/en/truc-tiep-johor-darul-takzim-fc-vs-daejeon-citizen-johor-darul-takzim-fc-noi-rong-cach-biet-3-1-10357004.html"
+        },
+        {
+          "title": "JDT banking on Arif against Daejeon in Bergson's absence",
+          "url": "https://www.nst.com.my/sports/football/2026/12/1589655/jdt-banking-arif-against-daejeon-bergsons-absence"
+        },
+        {
+          "title": "Daejeon's Hwang Sun-hong targets three points at 'feared' JDT ground in ACLE",
+          "url": "https://m.dongqiudi.com/en/news/294277"
+        }
+      ],
+      "updatedAt": "2026-12-01T18:40:00+07:00"
+    },
+    {
+      "id": "topic-a820e74075",
+      "title": "รถเก่าแลกรถใหม่",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#รถเก่าแลกรถใหม่"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "คิกออฟ 4 ธ.ค.นี้ เปิดเงื่อนไขรถเก่าแลกใหม่ ลด 8 หมื่นบาท แจกส่วนลดสองล้อ EV อีก 1.7 หมื่น",
+          "url": "https://mgronline.com/stockmarket/detail/9690000114303"
+        },
+        {
+          "title": "เปิดเงื่อนไข \"รถเก่าแลกรถใหม่\" เริ่ม ม.ค.70 พร้อมทบทวนเกณฑ์สินเชื่อเช่าซื้อ",
+          "url": "https://www.thaipbs.or.th/news/content/573623"
+        },
+        {
+          "title": "เปิดตัว 4 ธ.ค.นี้ รถเก่าแลกกระบะใหม่-ส่วนลดซื้อมอเตอร์ไซค์ไฟฟ้า",
+          "url": "https://www.ch7.com/th/news/207438/"
+        }
+      ],
+      "updatedAt": "2026-12-01T19:40:00+07:00"
     },
     {
       "id": "topic-c37465d238",
@@ -869,16 +891,42 @@
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ndW1QekxoRDkzM19qMS0xcTYtYXJ2MmhOZERQY2VlWXVUa2lGQWphWVd0TkVtLWlyRlhJbTh0MENWQ2tSNnVrSDN3U3IxZy01TTc2TlJjTkhrUDktQk1XS0VoSQ?oc=5"
         }
       ],
-      "updatedAt": "2026-11-29T07:05:22+07:00"
+      "updatedAt": "2026-12-01T11:42:36+07:00"
     },
     {
-      "id": "topic-484269658f",
-      "title": "อากาศยาน",
+      "id": "gunshot-30-206fd01d26",
+      "title": "เข้มข้นขึ้นทุกตอน! จับตาความสัมพันธ์และเบาะแสคดีปริศนา ใน Gunshot ผมหลงรักฆาตกร 30 พ.ย.นี้",
+      "sourceType": "news",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "ข่าวจาก Google News keyword: ความสัมพันธ์ / source: ททบ. 5 - เข้มข้นขึ้นทุกตอน! จับตาความสัมพันธ์และเบาะแสคดีปริศนา ใน Gunshot ผมหลงรักฆาตกร 30 พ.ย.นี้    ททบ. 5",
+      "whyItMatters": "ช่วยให้ทีมรู้ว่าประเด็นไหนกำลังถูกพูดถึงก่อนเลือก brief Creator",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#เข้มข้นขึ้นทุกตอน!จับตาค"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "ททบ. 5",
+          "url": "https://news.google.com/rss/articles/CBMixAdBVV95cUxPakQ4TlNFTDhlVzVtV1RDWmVGcm5acE40RjFCRmladEVnanVKajRCb0JXYmtTcXVxbDJNMWJsaExPVkdHUnl1cFQ2RkZSdDBfaFBrQy03WXhIcTIwUmNFdUEwbW0yYWFCOUVZdWc0NkgtZTA5MDZMR0JjWHNJbmFPd293NTVBOTFiVm1UaFBmS19YTmJyRGhoXzBoSlVYUWxhUkQ2NXhoY1dXX0NRV1B0UTV4VVMzdVdjcTR1YzVEYjdURDV6SGdhdUdaemFWTzEweVJhcWs5NTF5UVJHWFc1VDhQNVdFd1VvWlU3U01QU0Zoc2NDYndZWENpQnJJbm9VYWJZMmZHdnhqOXdtWWZCT1lKTmZlVTRvVEJrY1gxZ1Zhekt4bXZWMmR3bTdZWlR5czh2SnpKYl9wRmpPQzdGTUhBSkFVLXp0eHZFYkxqQTFRbS1WbWJwQXNxbUNYTUtDMzJ1Rkg0dTR4bmY0aUxoV05wVlBJdlNoUXBibjhYS0Z6TDg4OFotMmxUcVRza2NhRHlhdHp0Z3NYQkpDMDJTX2xMWDY0UHR2X2xWVHFQUGVPXzFEdWtRMzNJTWpNa3N0SnBoOHZLR0NEUkJuTTI4OHNsMm5SUHZybktrRmN0OXN6eWNabHBaZTZRWl9Qd3FVOUV6OGh6c285SDh6VWQ0WGtiWEVNbHBLTWNLMFNYd3RJdVFpYXB6d2wzUDVRa192eU1fNzlMei16OHZtTkdLWjFLZVFQYm8teUE2VGtpV1p1ZE8wLVZBQzQyVUtiREhxeVYxbmhLdjVwdzR4aUZJZWplZk1WUGw0YmN1cy1senpEMkVWZ0JNb3pGMHNsa2dwVVBZVjhaR01pc2pndFNZQmhMSlhrVU9jQ3RGZm9NV0pHSkhnZ2QtS2VUUS1IMURBSDJUVGNKRHBKWDRpRDNGOUpERkF5VGlfWmJSWV85NDR6T0pKbFFlU19zVF81VFpjR2J6OUNxOXBrQ19OV05ZdHQ2b1NtTmRQWENINTVjbHpvMGZfSFNrT1lnQklrMnJqQ0E2TEF2TWNRVWlLdUdjVUw4MzIyQTZWZnNwZGVzRzF4R0daY2d3akZBMXZVS094S3RVdWlUM1daeVlfRkRuTEFObFFoVHlRU3J5TFhvaVo1ZnZBYW1FN0VZQzJ1MjczcF9KV1pCM1JKcGUzZFhsNE1FNzRORzgwcldad0dGS3ozVjh3UHhNMl9Udlg5aTBTVU52MGRwUXpDaGhMMWQ3VE1GNDFuZzhPa3N1ZTVwTXBsVnpD?oc=5"
+        }
+      ],
+      "updatedAt": "2026-11-30T06:00:00+07:00"
+    },
+    {
+      "id": "topic-2036743e8d",
+      "title": "เจสัน วิลค็อกซ์",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
       "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
       "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
       "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
       "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
@@ -886,7 +934,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#อากาศยาน"
+        "#เจสันวิลค็อกซ์"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -895,28 +943,28 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "กองทัพอากาศ ส่ง F-16 บินสกัดกั้นอากาศยานไม่ทราบฝ่าย บริเวณชายแดนอำเภอพบพระ",
-          "url": "https://www.dailynews.co.th/news/6392068/"
+          "title": "คิดถูกหรือพลาดมหันต์! แมนยู รอรับผลกรรมการบริหารงานของบอร์ดชุดนี้",
+          "url": "https://www.siamsport.co.th/football-international/premierleague/112769/"
         },
         {
-          "title": "F-16 ลาดตระเวนชายแดนพบพระ หลังโชว์ทิ้งระเบิดให้นายกฯ ทอ.แจ้งอย่าตื่นตระหนกเสียงดัง",
-          "url": "https://www.matichon.co.th/politics/news_5990807"
+          "title": "ด่วน \"แมนยู\" สั่งปลด \"คนสำคัญ\" พ้นทีมแล้ว เซ่นจมอันดับ 19 หนีตกชั้นพรีเมียร์ลีก",
+          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2975753"
         },
         {
-          "title": "ด่วน! กองทัพอากาศ ส่ง F16 ขึ้นบิน แนวชายแดน (วันที่ 26 พ.ย.2569) | TOJO NEWS",
-          "url": "https://today.line.me/th/v3/article/QwkrRNz"
+          "title": "เซ่นผลงานวิกฤต! สื่อรายงาน เจสัน วิลค็อกซ์ แยกทางแมนฯ ยูไนเต็ด",
+          "url": "https://thestandard.co/jason-wilcox-leaves-manchester-united/"
         }
       ],
-      "updatedAt": "2026-12-01T04:20:00+07:00"
+      "updatedAt": "2026-12-01T19:40:00+07:00"
     },
     {
-      "id": "topic-7a2c97510b",
-      "title": "อุณหภูมิ",
+      "id": "topic-93fbc5eda5",
+      "title": "เดเอฟเบโพคาล",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
       "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 5000+ searches",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
       "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
       "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
       "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
@@ -924,7 +972,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#อุณหภูมิ"
+        "#เดเอฟเบโพคาล"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -933,95 +981,19 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "สภาพอากาศวันนี้ ใต้ฝนถล่มต่อเนื่อง เช็ก 4 จังหวัดระวังน้ำท่วมฉับพลัน",
-          "url": "https://www.thaipbs.or.th/news/content/573494"
+          "title": "Bayern hope Olise, Díaz can ease injury crisis - Kompany",
+          "url": "https://www.espn.com/soccer/story/_/id/50644406/bayern-munich-michael-olise-luis-diaz-vincent-kompany"
         },
         {
-          "title": "รัฐบาลเตือนใต้ฝนหนักถึงหนักมากหลายจุด ระวังดินโคลน-น้ำป่า ลำห้วยเพิ่มสูงสีขุ่น ซากไม้ไหลเสียงดังให้อพยพ",
-          "url": "https://mgronline.com/politics/detail/9690000113788"
+          "title": "Preview: Bayern vs. Hertha Berlin, DFB Cup round of 16",
+          "url": "https://fcbayern.com/en/news/matchpreviews/2026/11/preview-bayern-hertha-berlin-dfb-cup-round-of-16"
         },
         {
-          "title": "อุตุฯ ฉบับ 13 ภาคใต้ฝนตกหนัก ระวังน้ำท่วมฉับพลัน กทม.-ปริมณฑล มีฝนเล็กน้อย",
-          "url": "https://www.thairath.co.th/news/local/2975360"
+          "title": "Vincent Kompany urges patience with Lennart Karl as Bayern Munich youngster learns what it means to lead",
+          "url": "https://www.bavarianfootballworks.com/bayern-munich-dfb-pokal/288320/vincent-kompany-urges-patience-with-lennart-karl-as-bayern-munich-youngster-learns-what-it-means-to-lead"
         }
       ],
-      "updatedAt": "2026-12-01T05:10:00+07:00"
-    },
-    {
-      "id": "topic-27c7e48b23",
-      "title": "เงิน",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#เงิน"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "\"พชร์\" แจง DSI ปมโอนค่าตัว \"กัน จอมพลัง\" 30,000 บาท เข้าบัญชี \"คณิชา\"",
-          "url": "https://www.thaipbs.or.th/news/content/573545"
-        },
-        {
-          "title": "’ทนายตั้ม’ หอบหลักฐานบัญชีม้าตัวที่ 2 ‘คณิชา’ ให้ DSI ตรวจสอบ อ้างรับเงินต่อจาก ‘พิมพิมล’ | The Reporters",
-          "url": "https://today.line.me/th/v3/article/nXz1D61"
-        },
-        {
-          "title": "“วู้ดดี้” วางใจอุเบกขาเรื่อง “กัน จอมพลัง” เข้าพบ DSI เพื่อแสดงความบริสุทธิ์ใจ ให้ทุกอย่างเป็นไปตามกระบวนการยุติธรรม",
-          "url": "https://mgronline.com/entertainment/detail/9690000113867"
-        }
-      ],
-      "updatedAt": "2026-12-01T02:50:00+07:00"
-    },
-    {
-      "id": "topic-9366d9838c",
-      "title": "เบนฟิกา พบ ฟามาลิเคา",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#เบนฟิกาพบฟามาลิเคา"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "Preview: Benfica vs Famalicao - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-famalicao-prediction-team-news-lineups_610090.html"
-        },
-        {
-          "title": "Licensable picture: Soccer2026: SL Benfica 4 Vs 0 FC Famalicao.",
-          "url": "https://www.reutersconnect.com/item/soccer2026-sl-benfica-4-vs-0-fc-famalicao/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBKQTlaOEM"
-        },
-        {
-          "title": "Benfica Vs Famalicão: Trubin starts first league game of the season",
-          "url": "https://twaslnews1.twaslnews.com/8566723/"
-        }
-      ],
-      "updatedAt": "2026-12-01T03:50:00+07:00"
+      "updatedAt": "2026-12-01T21:10:00+07:00"
     },
     {
       "id": "2027-a93378f1b4",
@@ -1050,39 +1022,13 @@
       "updatedAt": "2026-11-26T11:37:08+07:00"
     },
     {
-      "id": "topic-80660d09b0",
-      "title": "เอกอัครราชทูตนิวซีแลนด์ประจำประเทศไทย เยือน มข. กระชับความสัมพันธ์ ความร่วมมือทางวิชาการ",
-      "sourceType": "news",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: ความสัมพันธ์ / source: มหาวิทยาลัยขอนแก่น (KKU) - เอกอัครราชทูตนิวซีแลนด์ประจำประเทศไทย เยือน มข. กระชับความสัมพันธ์ ความร่วมมือทางวิชาการ    มหาวิทยาลัยขอนแก่น (KKU)",
-      "whyItMatters": "ช่วยให้ทีมรู้ว่าประเด็นไหนกำลังถูกพูดถึงก่อนเลือก brief Creator",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#เอกอัครราชทูตนิวซีแลนด์ป"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "มหาวิทยาลัยขอนแก่น (KKU)",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE40WXZJcjRJOXVPUWN1NVg0RXVCQloydHY5VE9OWVpLU2dGRy0weUFIcDA5ajJCOHZTNVpUc3hTWWQ0QlBlaWRR?oc=5"
-        }
-      ],
-      "updatedAt": "2026-11-24T15:00:00+07:00"
-    },
-    {
-      "id": "topic-3283e8500e",
-      "title": "เอซีมิลาน",
+      "id": "topic-dbf6f1ff06",
+      "title": "โคเวนทรี",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
       "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
       "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
       "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
       "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
@@ -1090,7 +1036,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#เอซีมิลาน"
+        "#โคเวนทรี"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -1099,19 +1045,19 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "วิเคราะห์บอล กายารี่ vs เอซี มิลาน 30 พ.ย. 69 ปีศาจแดงดำลุ้นเฮ 4 นัดติด",
-          "url": "https://www.siamsport.co.th/football-international/serie-a/112693/"
+          "title": "โปรแกรมบอล พรีเมียร์ลีก อังกฤษ 2026-27 นัดที่ 13 บอลวันนี้ วันที่ 2-4 ธ.ค. 69",
+          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2974815"
         },
         {
-          "title": "ดูบอลสด กายารี่ VS เอซี มิลาน : พรีวิว กัลโช่ เซเรีย อา 2026/27",
-          "url": "https://sport.trueid.net/detail/aMxbPA0PXXYq"
+          "title": "ธันวาคมสุดเดือด!! พรีเมียร์ลีกหวดมาราธอน 5 วันเต็ม จัดหนัก 20 แมตซ์ \"เชลซีชนลิเวอร์พูล” พร้อม 2 ศึกดาร์บี้ตลอดสัปดาห์",
+          "url": "https://mgronline.com/sport/detail/9690000114257"
         },
         {
-          "title": "มิลานขาด 8 แข้งก่อนดวล Cagliari เกมเซเรีย อา อาโมริมเรียก 4 ดาวรุ่ง Milan Futuro เสริม",
-          "url": "https://m.dongqiudi.com/th/news/285027"
+          "title": "วิเคราะห์ โคเวนทรี พบ อิปสวิช ศึกหนีตกชั้นเปิดนัดที่ 13",
+          "url": "https://www.monomax.me/articles/detail/premier-league-coventry-vs-ipswich-preview-2026-12-01"
         }
       ],
-      "updatedAt": "2026-12-01T02:10:00+07:00"
+      "updatedAt": "2026-12-01T19:20:00+07:00"
     },
     {
       "id": "vnl-2027-12-1c46802c91",
@@ -1140,13 +1086,13 @@
       "updatedAt": "2026-11-29T19:44:09+07:00"
     },
     {
-      "id": "pmyc-u15-65dac74ae6",
-      "title": "🏆 เปิดโผดาวเด่น! รางวัลยอดเยี่ยม PMYC U15 ประเภททีมหญิง 🏐 ขอแสดงความยินดีกับเหล่านักตบดาวรุ่งที่โชว์ศักยภาพได้อย่างโดดเด่น จนคว้ารางวัลยอดเยี่ยมประจำการแข่งขันวอลเลย์บ...",
+      "id": "pmyc-u15-c470a64688",
+      "title": "“รมว.สุรศักดิ์” ปลื้มศึกวอลเลย์บอล PMYC U15 ประสบความสำเร็จตามเป้าหมาย พร้อมยกระดับการแข่งขันปีหน้า ให้เป็นเวทีสำคัญในการพัฒนานักกีฬารุ่นใหม่อย่างต่อเนื่อง นายสุรศักดิ...",
       "sourceType": "news",
       "category": "social_topic",
       "contentPotential": "medium",
       "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: วอลเลย์บอล / source: Facebook - 🏆 เปิดโผดาวเด่น! รางวัลยอดเยี่ยม PMYC U15 ประเภททีมหญิง 🏐 ขอแสดงความยินดีกับเหล่านักตบดาวรุ่งที่โชว์ศักยภาพได้อย่างโดดเด่น จนคว้ารางวัลยอดเยี่ยมประจำการแข่งขันวอลเลย์บอลเยาวชนถ้วยน",
+      "summary": "ข่าวจาก Google News keyword: วอลเลย์บอล / source: Facebook - “รมว.สุรศักดิ์” ปลื้มศึกวอลเลย์บอล PMYC U15 ประสบความสำเร็จตามเป้าหมาย พร้อมยกระดับการแข่งขันปีหน้า ให้เป็นเวทีสำคัญในการพัฒนานักกีฬารุ่นใหม่อย่างต่อเนื่อง นายสุรศักดิ์ พันธ์เจริญว",
       "whyItMatters": "ช่วยให้ทีมรู้ว่าประเด็นไหนกำลังถูกพูดถึงก่อนเลือก brief Creator",
       "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
       "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
@@ -1154,16 +1100,68 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#🏆เปิดโผดาวเด่น!รางวัลยอด"
+        "#“รมว.สุรศักดิ์”ปลื้มศึกว"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
         {
           "title": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMixgdBVV95cUxOOGNUMDdYOWQ5MUNHOUZZLUt5WGg1cTZidmkwVklGNlFDYTY4bC1HNXRmckRhSHplLU91TGtVWHhXQkZYeldIWFJja2EySUtYa0g5Y3JHUWNrV28wMUtJU0FkWmhGNlBuSFlIYVA3bW5ZVDBUS1Z3QzFiZXBxOFpFWXJsUTdrQTN1TWxkRWtVWUtRVzFYYnR0NkJ2UmhYVDRzSHRxQ0pPOG9QVGNnREs0OWdnOFVLaFRKb1RlQnRUd2ZHMDF6d1BfaVR3Nm5YeGplV2FFdVpYZW9WVlJmUUFRSGNxWkpxTks5cTlZbEs1VWdBM2tQQmZsb2NnbkVwN3d3RFQwajBZOGVvTU04TWhOdEpWYkdvTUZwSlVaVFNOcDBIR2h4X21nb1ROSTVqa0xreWJGTHFWUlctQVhNVHFJaDVtZ2hWbHhDWXVZc0MyUWFKaUVvLUM0eHp6blhRakxJNjdic256cWtpeWMzakhkTDFuVWdXMWhQVDVjQ25GVDRmSWFJSGgxSGxoUmdGYUxqMTRVZU4tcm1ndmpyV1lSUHlWQVpQbjVXSEZtS05lUEs0N0pkTFNGZWRVemJOVFZKem91V2V0SXh6YkNwNjNkdXFOZV9fWTY2SWh0UTNrOG5qanlVOGJwc2VXbElWSUhUdHBUZVRuOTVzelJ6Qk13TzVvU1ItZ2k0RzJTTUVTSFlmUzJpUV9ncVdfRkFvZ1BSNDRscFJSZEFPRmZYYVRscDlyNkVFRVQ4XzNCQzdCMVJ3QkZkQVd1QnBWcVlmUC1MdHRnVVp4MmxKakpTSmIyUXhGQU91eXktWG0xdDJTOVFlbENBeU9fazFBYnFXVF9IVURpUHgtT3VERXlTekpGYU4tUXVFSTEtUlVSdDFDaEhRbk4xeXIwNGxmN0cxZFF5T1JpaC01LV9YT0hiWnB5aU1pNlJBSnJCSG5fOGhVdF9qN1pIbmRSNVVLZC1WUmhsakV3YzZ0ZUtZNC1mUGthSE96UGZpaDdLNktDN2tiR1VQeEVxV2VjRDZxRlJqTnNkUGRUQXBlckZlMlhya0NYZlFGeFl4VEJQekhpVVNkdGNnckRlLWdYTUxjSHVxZ0RzYS1qU3RkWWFsM0pJeHIxMHRtOFFZYU9TN0N2a2xYVXBPVE93SEk1TzF0RWpIZXF3d3ZTeGxDYmlCVDZyWS1vd013d1MyUEEtdjBJSW1DczV3bWVLWWl3UHUwVnpyUENLXzJNOVZBTmI1dGNnajRTaGQtdEdmVE4zb24wYXo3N1dSdnZhZ0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMixgdBVV95cUxOY1R1bF8wZlJYbkpQaTQ2VGZlTzNxblByR3dncEhDV01IZXptajR1R1pDV1RWWW8zQlBSczktd0JycnlLUjBkcW4zZWtvZ1lvQTdVaEJFVHNrbXk1Mzc2T0dDdkJXUFJrY09ON1JCVHZzWGNzcVNSaTJSUTh4VDc4dDJRbk01cmV3cUQxaVRqVUhFaF94LXoyTFBFckhpUkwzVkdSanp2ajdKYTRlQ3lLeXg4RWNHWHBubXJCT1BqUHJWVzYtWnVoYXROR1JEOVdidVJuQm9obDVFR2FKVUZxNlQ1X2JyYVprb3J6R2xjeGVyMzFaYmVFVXUwcng4bzdPRVN3N3IyUFJIb2w2c2ZoWGo5Q0NyUHBtSGxORGdaTThMdTF6VndYOGFlcTYyZTdFcTd4N2s0SktGemZ2eHE0V1lmZ19VR2ZJemhQWml2cy1oaGFzX1VmOXVLZE0wUW1LYlFvYjlWU1E5R2JENzhOSmlRWVdzVElrV0doVk9ZS1VpTlVBTFNkeTBaTEQtZkZ4eGx0ckp0bXF2bXc5NVc3TzduczJfb09HUW5QZjcyNHdyZ1lxRllvalVTWFVBdEVTZXJfN0xsem1aQTU2d0R5Vzh1T1poM3N2SkRaalIyRkNPVXJfQURQX21SLUlibWhCSDdyWEhHM1J0MmNWQ1ppZ2c3cnMzSXliZlRxWnJ1OTFzWlRWUTQ3bXFoNHZmQU5GNElleGd6M2ZHU3RodUhWQVNzbmdjN2FGWTBucVNwYndlaWFkUkRVaVlaOG5oSlhSLXN0MWxYc1lMVGVnUmpRMVFweDJJRF9WSXBnNkhxNjZydHQ2eEJQUklYQzFFbHBYaW5fNTdGNEUxUnRvTzdLMzBIM2tiYVRwMVlRd0k2b1JnblFQalVjekk3TTFkcnNscGYzRlBnMkNNR1VIUHgtcktJMnJ1c1Y5dFBwLVg2V0I2bGlpaXQ1dHVYTGU1Nll3NjRWaHlxckFvZkNTcTJVSHlmaDJfdHZOTVcyVUw5U29Vbi1mS2FSMlFLTnp3LXV5X1VyZW9vTzBWQmRrUXlPcHlKdDFhWExCOE1wMkhoOTRtbE5ucDVUVDFjVEFIVFYtTWxrcGNaTjVlZW8tSkE5RkE0VE9HODJtQVJKOEhCUEtNZlZpU1daM3Vza2otellhR3ZNd1pBczU0a1BTOVFDTDhreDhkSDU0V3ltUDNXcEZ2akxGdEl5bndVallRUm9uQk0tNGxqb2xxblFrZTIzWTMwMGVZX1pKUWtxRVBJUE9JdFF6dkE?oc=5"
         }
       ],
-      "updatedAt": "2026-11-28T05:59:01+07:00"
+      "updatedAt": "2026-11-30T12:50:15+07:00"
+    },
+    {
+      "id": "26-2569-2026-16-18-69f59dfeb7",
+      "title": "👏ผลการแข่งขันวอลเลย์บอลชายหาดวันที่ 26 พ.ย. 2569 🏐การแข่งขันวอลเลย์บอลชายหาด “ยูโร่เค้ก ไทยแลนด์ บีช วอลเลย์บอล 2026” รุ่นอายุ 16 ปีและ 18 ปี รอบคัดเลือก ภาคตะวันออกเฉ...",
+      "sourceType": "news",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "ข่าวจาก Google News keyword: วอลเลย์บอล / source: Facebook - 👏ผลการแข่งขันวอลเลย์บอลชายหาดวันที่ 26 พ.ย. 2569 🏐การแข่งขันวอลเลย์บอลชายหาด “ยูโร่เค้ก ไทยแลนด์ บีช วอลเลย์บอล 2026” รุ่นอายุ 16 ปีและ 18 ปี รอบคัดเลือก ภาคตะวันออกเฉียงเหนือ ณ สน",
+      "whyItMatters": "ช่วยให้ทีมรู้ว่าประเด็นไหนกำลังถูกพูดถึงก่อนเลือก brief Creator",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#👏ผลการแข่งขันวอลเลย์บอลช"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi0AdBVV95cUxQemg4eEZkRXYzeDRFVlp2Vkk3LVdrMzlIX05zRndTaEhDVURpRnBkUjlHazRqdGd6VWRWc2VVZzZYVDhRSnF5Wjh5bzVPdDVPSmtGWVBmZmlaLV9LN1NFSkhCeHlUdVZfN0p2dmV2T0l4XzVXdHphUW5SY1F4ckRQbWVfNXlpZlRvNXc0eXFQdFN6TTFpa1BkZ1lJSlFkb1hHMkw4cTRpNVNXLTBKa3VOdlpXMUx0QUtRS1JhRVNIV2ZJX2trb1hYcTRqTzdTNml4c2l2Y2VwSDBPMElKZU1JR2ZiMk12bEhQdzdDeGllekk2RjF4OWxfNzVycHVzTUhGVEozXzJBRHpBdGx1cnNadTlDYkVmX2xJekM1RmlLekR1NEZaNjExR0hTTEpiMkdOei1semhiMkJUbW5YRE1MdWVISWppVHR5MUc1bUhyRk5JTGFRMC0yYmpVYi0yal9xXy1OOHROU2xzRjd3MFRFS2JLMUtzbzV2ZjJxRmRvU05pb3RWSlhmQ25wU1NhNWxaNWNyd2t1Zi1INHZPekk4MENXdlBBeEdlSkZ5QVI5VzJXTmtJUjk2Y2RzQVJ0TE1PRHhLc3JrclgzWHhjMkRoU2tyUjlFc3VUUGNNOTB5ZVNVTHlCdkJDVE9QWXdEY05CRXdydm5Pb1EtYlRQV0g4NFM5S1dsVlJQdkZjZFYwekx0WUtJYzZjU20zbW9MUm1ENmg4RFlCclRHYXZpOEhWZTB5di04aHY3dzlRSWVOUlAydWZQeEwzUHVMbi1sbFcyZXlCVUwwREFWd016MmxKZzF3QndLNDEtcFg0cXJmZ1hNX29saE5Vekt6WnhzNTNfREdRblF5QzNZdDAxNWctb1EzTEc2VUlQX21Va1J6UmJpTU51NmMwWExUUmJuSlpyTGVqTjh3ZXR2azcyZ0pJcjVvU25HZms4aURtY1VCbkt1bk5rZF9nTXlOVGxwLWFqVGw1TE1DSnlrX0lkeWRCUzhXX1hWR1F1OHpfN3k5aEJVT1BHbllpTTZ2X0ZnZjJnYWNSLXViSUZFa0N5NnpwcGs2VmZHNkk4V3phNEVnZy0wNFJudGNjTHlzeEpLT2lscG5BTmNlM29Lblhtd0pGVXFIcjBYd2IyNjBfNFNWTFlaYUthM2tzTjZtTkF0NWY1bUtnLUFYaE8ybnFIUUdUb1FGemRJa0FQaHd1SFpTT2lmbnhVQTVFUVRhUHlFT1haNVV1UFI4MmZya2RqU1d6SmUtSndYb1JMRVA4TS01czZhR2xGSUdpREZ6QlJPQ1hs?oc=5"
+        }
+      ],
+      "updatedAt": "2026-11-26T21:00:23+07:00"
+    },
+    {
+      "id": "100-days-of-deception-tvn-63e3fe8d44",
+      "title": "100 Days of Deception ซีรีส์แนวย้อนยุค-โรแมนติกดราม่าสุดเข้มข้น จากช่อง tvN นำแสดงโดย คิมยูจอง - พัคจินยอง ร่วมด้วย คิมฮยอนจู อีมูแซง และ จินซอนกยู ปิดฉากเรื่องราวได้อ...",
+      "sourceType": "news",
+      "category": "entertainment",
+      "contentPotential": "high",
+      "riskLevel": "medium",
+      "summary": "ข่าวจาก Google News keyword: ซีรีส์ / source: Facebook - 100 Days of Deception ซีรีส์แนวย้อนยุค-โรแมนติกดราม่าสุดเข้มข้น จากช่อง tvN นำแสดงโดย คิมยูจอง - พัคจินยอง ร่วมด้วย คิมฮยอนจู อีมูแซง และ จินซอนกยู ปิดฉากเรื่องราวได้อย่างทรงพลัง ท",
+      "whyItMatters": "ช่วยให้ทีมรู้ว่าประเด็นไหนกำลังถูกพูดถึงก่อนเลือก brief Creator",
+      "creatorAngle": "เล่า reaction ส่วนตัวต่อกระแส แล้วเปิดคำถามให้คนคุยต่อ",
+      "promptIdea": "กระแสนี้ทุกคนอยู่ทีมไหน?",
+      "hashtags": [
+        "#EntertainmentTH",
+        "#คุยเรื่องบันเทิง",
+        "#กระแสวันนี้",
+        "#100DaysofDeceptionซีรีส์"
+      ],
+      "riskNote": "Medium risk ควรเลี่ยงการพาดพิงบุคคลจริงและใช้คำถามเชิงสร้างสรรค์",
+      "sources": [
+        {
+          "title": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi9gVBVV95cUxQYzZjRDhLSi1ZZFBFcHZNM1pFc0tvMEdGcEQ0eHhZSTRaUXF6LW92amFzczRsRUtKeENCSXppcjFCNW5ESXVmWjN4VXBsUTJaNWtnNnBLelpfSm9MSEFMY2RhbU1yUkREazk4S2ktTWFkVUhUQUF1ZTZoWTR0S2p3ZDY1U01yX1pOYUVBd2wzbWwtR2RhVnJWWTAxMTAwdXhkVWN1Tkp5NEt1bEgzYnVYUmdXTmUwWHo2c0lCcHFObVVUNExSWFR4QVJEMUdBd0t3ZUxsMGZWajhNMmxKODBRV1lvWHVseHRNcC1mSExGWHMzVTlqTmY3ZVBjTXoyeW1GRVgyVHlYZk9IMC1uSUxUNDB1VEoyYmM3cTItVnIyVHp0V28wWHBJa2F3UWVQX2FnRHVYRDViMFFNSERaVnJobkY3cHBRb1ZOd1FRcG82ZHlaWWFUYTVJRjhKR1dMT1g5ZXZqbWJDeV9xMS1NQ25ISnY0aDZmWmxxOVlLRXBzT1VvZl9qRWQ4LWY0NjBsWkJTb2thcmxQZ010V2haOEI2UlVncmJHRnZ4YzZuNTJIUF9MZ2RPSkVFeVZkUUlaNmNjb0pXM2Z5ZTJUa0VCaTZMQXRER3VkRFpOb3J5cjlIZEY1UFpnaHk2TjJEV0J0ZFlBU1JPX2dSMGlCQVJWSS1hUHBQaDNoZ0U0dHdkUFE2Ym51NnNtMExHUVRkMGJ0T3poeUU2bDdJMTRkMlpIbm43Nk9XTkpjanh4S28wQTBIOHloaDJWYkJObHFfOEJFY3VKd2o0YkJyUHQtNW9TT0ItT1hncjBtQTlZa004allVTzVTd2dIUFZyWnA5UWhvWTVtSXYzR19jOVNjMFp6LVVMak1EZmN6aVgtMUZUOXM2RmlhX3Jyd2k4Q0oxR0pfRXU0WUJTcTlvTkhoSDVIa2xSWUJsd1dFdHFudWRGYTR5UHhtNW5fN25HYWRaSjdTN2o5S3A0RjZvQVVJZ1Byb0I1R2RxV2lSZw?oc=5"
+        }
+      ],
+      "updatedAt": "2026-11-30T09:58:15+07:00"
     },
     {
       "id": "topic-5c12cc2e23",
@@ -1215,7 +1213,33 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wV3dRRVZHbzFPX2JkenBJenc1SU8wUzY5WEExTW4zTW5WUjBvWnhZVmpHaUxmanJvXzBJQzUzcXplQWpPOUtURXdzbWo4amdiRWVCSlJn?oc=5"
         }
       ],
-      "updatedAt": "2026-11-28T20:19:48+07:00"
+      "updatedAt": "2026-11-30T22:02:37+07:00"
+    },
+    {
+      "id": "lululemon-bf31b818c0",
+      "title": "ถอดบทเรียน lululemon อาณาจักรหมื่นล้านที่สร้างตัวตนจากความเข้าใจผู้หญิง แต่ผู้ก่อตั้งกลับพาดพิงผู้หญิง จนเกิดดราม่าหนัก",
+      "sourceType": "news",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "medium",
+      "summary": "ข่าวจาก Google News keyword: ดราม่า / source: Positioningmag - ถอดบทเรียน lululemon อาณาจักรหมื่นล้านที่สร้างตัวตนจากความเข้าใจผู้หญิง แต่ผู้ก่อตั้งกลับพาดพิงผู้หญิง จนเกิดดราม่าหนัก    Positioningmag",
+      "whyItMatters": "ช่วยให้ทีมรู้ว่าประเด็นไหนกำลังถูกพูดถึงก่อนเลือก brief Creator",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#ถอดบทเรียนlululemonอาณาจ"
+      ],
+      "riskNote": "Medium risk ควรเลี่ยงการพาดพิงบุคคลจริงและใช้คำถามเชิงสร้างสรรค์",
+      "sources": [
+        {
+          "title": "Positioningmag",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2RWZ0ZVR4bGY0MGdDS0J3ZTdwaHdFN0ZWdk5Pa2RuVHRQUGpZT2VLZkF6LXZRbVU1X2RmbndtbDY5TVRTX2hNRUw1QjBEMGJaMTM5TUxFdUtOTV9I?oc=5"
+        }
+      ],
+      "updatedAt": "2026-11-29T14:36:32+07:00"
     },
     {
       "id": "lululemon-76320de31e",
@@ -1290,52 +1314,26 @@
       "sources": [
         {
           "title": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMixgdBVV95cUxOcVZiSlVVV1ducXdRcmotV3lJRUxUcDRmWGFQSU84Y2hPV3JNRXU5dEhDZjdyNmtVcGRlemN4b1BTbW5pVmFfLWlnNlVOc2RyYTEyLTZpYmJNeGctSmJuZ0N0VzBnSTVKb0NRM1hNeHVZZzJ1TEc0UTltb0dGYmlRWFNsdWdOVkROUnpZdGtoVFNYWXRqVFk2bGFWNjliSzFaOElSSmRHcTFqSFUtMXFmQ0EzZnJTTmE3X0c5MDZkWlFVT0ZiWV9QbzhBRVNXQ2Y2UDhDWWNZeEpXclJ3SVpkQi1iSXlFTHdEeDlXdEljQVFRZEhyV0FNamFNT2paMjNmWEdVQWdweEM5WEU0VTFSQkJwSUtXT2k0UGF0cUVnTzV0cDJYZ1J1MmJkY05wekpGeEYxTE1OM1lveDdOM3M2Q3ZPRFp0OVV5VXlGSFU5LXBfc0wxdV9tWThuV0V5NWZPdDVXYldLX0RzV3dna0Znak1xcjRMSHQtYVlXNmJuLVNFYl8zajNQelJ5dGdNLXlDOXk0cEtjLWl6eHRkQkQzMkJuVmlCeUd1eXk3cmU4MGYxYTVYVGNvOFNfNTNwYmlGeEJKbC0xRloySHlfbndjRVlvNlRsLVY5b2dHTF9idGxYdEtsMW96XzhXZThFenBDQWdzTmdCT3dScndDd0RQV3lNbjkwVnZYX1NvUDlRUjJoc25IbmhhWTIwYm8ySTU2THNNY2M3NnI5WnV4ZlNpOVJ2TVdCYlNhdDdSYVNVWXlobHBpUW80RFUzX2pjVVFGZDNRcHRWR0ZhWEJWM25rczBsSFR0eHpsV2hiVGxkZy1zVFhaRTZXTE5JejBFdGxSZmx2TlFFTmY2ekNOSngtQWpiZDhIdGpsbXVzMDJOZzFlQlBuMEFMSFlFUkdkR1dDejZiN2xmb2x4cTBBQzBFYzBsM2M4Mm93MzdEYkpfVFFoR2FqRlhMVjIxTE9BMHFjb2pfUjJacnluTFNxalI1MWhSQnJNM2I1WWVkWmptODVSdnRpM184RXJUcllVUXhFVkliZHJCeDFoeS1uQ1Y2N2ZzN3VWRVRTeFp2b1pMMGhkdFFNTWhDRUdCOUI2STNGOTh6aDdKeHdxTTF1dWFCV3JGX3FrUjVTM2diRjlzRlRILTBIQkl5TFdHNWwxcVNTYTJRRmFhWEUzVnJnLUlBRFQtZ3laX2dLS3BmMkxmTEhCU0J6QmhUOGV1QnBoT3NpTlNpZHU5NG1qV3ozZ0VfVWgzMXZjd29EVW9ib3VPaXlUWHZFSnc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwZBVV95cUxOWlRCbjJvNEE4cHc3UG5LNGF6akYwMEhnd1ZNRnRacWJiTmk1QmNFUXlIWmR1bzhyNThVbnZTZllESnFSU0tMb3FzMEhJTkt4Z0I3b1hsSzg0MWdMbFpEbUJ0Zk9QbWM0U1VYRTM2SW9qYkNPTWRROXJTR3IzVV9LVXBROFQ3dDgyNm52aThsSGFIdVJldFZwVzBLTDc0eVgwSW1EZ0ZfY3NsZ2R3NFVxemp0Z1Z1bTFjT2oxazNfZmNXVndleFlKa1VPV1c4NENOYVFpU1hibDBDNjJ3ZGZjM2JYTkpwRmdweUpHMVlmSmNOc3NhcVZlbDVqcHN1blZDdkE4UlZQOEhmQlJOaGp2NmRUMmJqeWdtN3pjOFZHeVY1TEhMYWt2Y1gyck1QMkllM0pESHBBb2c4OXltel9iT05OQkFha204eGI1eU1qY2dMcmhrN01KTlJRd0RTSHh0OXlzNV91eF9NVm96N19wczhSQ2tQSkVNdnEyNEV4YUI0cEJwM2dlU3B6QlFkZnhjVHl4QWVLNFVHOVpfLXdOeDI5a3UxM2lhOFh6TzhCTWh2TXdBbklaN1k4VWkzLW9XWDZ3RFVTY213aGV0UVNrTEpkNGp5SUt3LTFqUGNIQWxtNnptTDNGNlBNQ0xKc3dYNDdRb2ZrZVo5cDlXWkV6YTZoZnNaTmtRU0Rub2ZPd18yVzRhaVlzem5DbjJ4cmlQa1RralZTQ2lrRDJmS2h5UlZCelliZm0yc0xwTVhVUE5ma3JVM3JJdmdtQjFpRTRvZHdCZ1N2UERtUXJ6b0F2bjFEY2J2UHFmVUNNR2JMSi1sTk5HSmdXcGxlempaczhPbzNOSGdnLUp0YXNINnk5TFNHakpwTEVvN3Z4QndYTExfUGpIYXdXMzVZYUVHaXl3ZGNyTTI0MGFhdlpSS3NGMl9nR2FhbV9HT0xWeE1mYkF2cjREeDFINzkzZS1hY1BUeUgyOF9kWlBEdnUyUHozVzRmQXVoX3RhQlQ0aG9HTTl1bVJqWktZ?oc=5"
         },
         {
           "title": "เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkS0NfbllMVHdWWTBvSC1GcmtDNC1RSWhBSktrdUhSMjAtUWpyMnNpQl94TzJvUUhPY2dsVm1kMzBYblFIX3c3Ty1LT21QcnVucTZoSg?oc=5"
         },
         {
+          "title": "ภูมิใจ ไทย",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jWXA2UnB5S1hMMWFVM0VEdjR6SmdVemxXaWpQTGVYaC1SSm5xYnpGY082TUg0Qmx3S0JrVlBpNnVEVzJrbk5GMm1OVQ?oc=5"
+        },
+        {
           "title": "thairath.co.th",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zTDVvUkV5Y2tuMmwxTUc1NTk3TU1xNUdzc3J0MVNkTkF6T0VpdUhxNDdMNUU0eUZaS0RpRm96bnpTcmRzVDNtQUNHXzJJVUM3ajFxZ3dqdWFSc2M?oc=5"
         },
         {
-          "title": "สยามรัฐ",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BeklaVDdpY0VMbUxIOW9kNVplOWczRVlPYjlsdXlUQ0JzQUxULXU2aXgzR2gta3UwcV9SdTNFWDQzeEM0SHk0Q2VjNUNZQQ?oc=5"
-        },
-        {
-          "title": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMipAVBVV95cUxPdDFDeTQ1dTRmZHYtUl93QlN6bjlOdm1jeUhWOFFoM1Y3dXhVRjFlR2hZR0gxRVNGZlRWTDlQZzhlc0xkdnpxaDNrR2JDU0daX0dSb2ZXaFF6R1BmTWRUODdfejBQQ3l3cWZIU1V6ZVdQYS0yWTAycjVRWE1MYlJ5Q1FQOF9CQUJORXAtNWpBcnN2Sk5KY3dNZGhSMlpGWHZIYzJ4WjFRRUYyRUUzMENFSUZJVnRSRGFYb0NWZW5iNXlDX0ZiaHJjckQxb3FhZl9leV94cWR1OThYNE93NWt3REpwWVhLSk04bWQ4NXRWMTBVS3ZVWlNFdUduaW9kZm56LTlRWl9uRlc0Y3Bkd25qd0ZkQUsxcDgxektCX0VBM0RvNExhTC1iZGhhcTVBZGdsczlaVmtXYkFjMDdIT0Jna1U0bDlxMF8yaW9mNWNmTUc2bjk0NXdBMU5KUERNSHlleGZKZTNTeWJ2bExBUG41WnAyQ2JpSVQzcEYyYjR1RFZVaktJc0FiVGo5N2R4U0VGLWVob3NBczFqYTduMmdxVldGUWZUQl80aUlGSUxsZlRrdDNoRDBIODY2VXBURHYzdTVUWk50Z3JOSm95aFpjUUVMaEh4bnZoS3Q2Q0pmYnE5XzY4X2V2c1dzWS01UmsxU1dLWlctc2FGbUFtSGEyT0tIeC1NclI1Q3M3VDVmZV8yMGRwQU9EcEI5VFJJVnJBdnVNVWJMS3dDTVhZUWZBaWtjWmI1M01BVnN6amRZcnd0VjFIOW03ODRDRGRNQmRTTUN3eEEyMEFzbnhBYW85czBEcEJ6aW5ua3ZkQmxLX2VKV2J2Q2ppdVIxRlluMnl5ejQ5V0dGSDZ2Z3RyOTJyV3JWTEZvUFNnTWswbUFtdXJsMzZt?oc=5"
+          "title": "LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBYjg5Q3JWMFR4bS1xaV8tMU5ndnhNX2Z3RkxNY2RiVEFTcHBvTW9fRjdTQl9ZMUpYSkxmeVhfRWVHVjNGenZQQWJKdm5naVpxRnRNR21B?oc=5"
         }
       ],
-      "updatedAt": "2026-11-30T13:55:06+07:00"
-    },
-    {
-      "id": "topic-48b77c5e10",
-      "title": "“อิงฟ้า วราหะ” เปิดใจรับมือดราม่า ยอมรับทำใจหากแฟนคลับเลิกติดตาม ขอหันกลับมาใช้ชีวิตในแบบของตัวเองมากขึ้น",
-      "sourceType": "news",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "medium",
-      "summary": "ข่าวจาก Google News keyword: ดราม่า / source: daradaily.com - “อิงฟ้า วราหะ” เปิดใจรับมือดราม่า ยอมรับทำใจหากแฟนคลับเลิกติดตาม ขอหันกลับมาใช้ชีวิตในแบบของตัวเองมากขึ้น    daradaily.com",
-      "whyItMatters": "ช่วยให้ทีมรู้ว่าประเด็นไหนกำลังถูกพูดถึงก่อนเลือก brief Creator",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#“อิงฟ้าวราหะ”เปิดใจรับมื"
-      ],
-      "riskNote": "Medium risk ควรเลี่ยงการพาดพิงบุคคลจริงและใช้คำถามเชิงสร้างสรรค์",
-      "sources": [
-        {
-          "title": "daradaily.com",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPS196bEc4QnZNbDFvZFBmZEdlSV9EVlA0b1dhdmlHaXhmUmdmYUM4LV8xenlPbW5tS2x2TlE1b0gyZ0Y0RHhDSDYxcmdhbmJfNWxIZ2dOOG5YdUhOcWY4Y0VRVHphRnF0bF8wdWdvYWNuMlQ2c01jcnA5LUFmeEc5WXNQN3pOUU02Y2hNejhQejhkMms3aHVIdFJNdUFoVUJCanRYQU5tTm5QOU1sRWRIRk1mM1FqcnNnUkpVUzRBb1dKMUZ6aGdFNnhweXhmYWZjNnJwZ01VRmx3UFczcUhPOHczQ2ZWeFJScVFrbQ?oc=5"
-        }
-      ],
-      "updatedAt": "2026-11-29T05:43:41+07:00"
+      "updatedAt": "2026-11-30T17:00:38+07:00"
     }
   ]
 }
