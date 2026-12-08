@@ -1,7 +1,9 @@
 {
-  "generatedAt": "2026-12-08T18:42:35.696302+07:00",
-  "dateRange": "2026-12-01 to 2026-12-08",
-  "sourceErrors": [],
+  "generatedAt": "2026-12-09T06:57:08.078373+07:00",
+  "dateRange": "2026-12-02 to 2026-12-09",
+  "sourceErrors": [
+    "google_news: HTTP Error 429: Too Many Requests"
+  ],
   "topics": [
     {
       "id": "blank-space-coffee-a481e0d8a5",
@@ -576,8 +578,8 @@
       "updatedAt": "2026-12-04T10:29:04+07:00"
     },
     {
-      "id": "maeda-jun-f0b8308639",
-      "title": "maeda jun",
+      "id": "fc-barcelona-vs-man-city-standings-538ddaed2a",
+      "title": "fc barcelona vs man city standings",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -590,7 +592,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#maedajun"
+        "#fcbarcelonavsmancitystan"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -599,23 +601,23 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "Kanon, Air, Clannad, Heaven Burns Red's Jun Maeda Dies at 51",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-08/kanon-air-clannad-heaven-burns-red-jun-maeda-dies-at-51/.244586"
+          "title": "Barcelona vs Man City LIVE! Champions League lineups, match updates, news, score and analysis",
+          "url": "https://www.skysports.com/football/live-blog/13621484/barcelona-vs-man-city-live-champions-league-lineups-match-updates-news-score-and-analysis"
         },
         {
-          "title": "Clannad and Angel Beats! writer Jun Maeda dies at 51, Visual Arts announces",
-          "url": "https://digg.com/entertainment/7nc13zrp"
+          "title": "Barcelona 2-1 Manchester City: Champions League – as it happened",
+          "url": "https://www.theguardian.com/football/live/2026/dec/08/barcelona-v-manchester-city-champions-league-live"
         },
         {
-          "title": "Jun Maeda Completed Six Heaven Burns Red Chapters Before Death",
-          "url": "https://www.limapagi.id/en/jun-maeda-heaven-burns-red"
+          "title": "Man City player ratings vs Barcelona: Erling Haaland strikes in vain as Maresca's side slip out of top eight",
+          "url": "https://twaslnews1.twaslnews.com/9151390/"
         }
       ],
-      "updatedAt": "2026-12-08T15:10:00+07:00"
+      "updatedAt": "2026-12-09T05:20:00+07:00"
     },
     {
-      "id": "police-raid-ad30d4cebf",
-      "title": "police raid",
+      "id": "manchester-united-3aebf3a811",
+      "title": "manchester united",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -628,7 +630,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#policeraid"
+        "#manchesterunited"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -637,28 +639,28 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "Drug dealer caught after police raid on two properties in Nottinghamshire town",
-          "url": "https://uk.news.yahoo.com/drug-dealer-caught-police-raid-085931485.html"
+          "title": "Man Utd 1-1 RB Leipzig: Mauricio Pochettino's side held in Champions League despite Mason Mount goal",
+          "url": "https://www.bbc.com/sport/football/live/cm36g8z0reg1t"
         },
         {
-          "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
-          "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/"
+          "title": "Man Utd 1-1 RB Leipzig: Mason Mount scores in battling Champions League draw as Mauricio Pochettino's side show fight in wake of protests",
+          "url": "https://www.skysports.com/football/news/13621472/man-utd-1-1-rb-leipzig-mason-mount-scores-in-battling-champions-league-draw-as-mauricio-pochettinos-side-show-fight-in-wake-of-protests"
         },
         {
-          "title": "Police raid South Korean man's home over threat to Claude AI chatbot",
-          "url": "https://www.euronews.com/2026/12/03/police-raid-south-korean-mans-home-over-threats-against-anthropic-made-to-ai-chatbot"
+          "title": "Manchester United v RB Leipzig, Aston Villa v PSG, and more: Champions League – as it happened",
+          "url": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live"
         }
       ],
-      "updatedAt": "2026-12-08T16:30:00+07:00"
+      "updatedAt": "2026-12-09T04:50:00+07:00"
     },
     {
-      "id": "rt-fd01c0d791",
-      "title": "rt",
+      "id": "manchester-united-f-c-vs-rb-leipzig-stan-68cb3ef17a",
+      "title": "manchester united f.c. vs rb leipzig standings",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
       "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
       "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
       "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
       "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
@@ -666,7 +668,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#rt"
+        "#manchesterunitedf.c.vsrb"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -675,95 +677,19 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "France posts €7.7B trade deficit in October",
-          "url": "https://www.tradingview.com/news/seekingalpha:bcf10723c094b:0-france-posts-7-7b-trade-deficit-in-october/"
+          "title": "Manchester United / RB Leipzig - UEFA Champions League - Old Trafford, Manchester",
+          "url": "https://www.manutd.com/en/matches/mens-team/manchester-united-v-rb-leipzig-uefa-champions-league-20261208"
         },
         {
-          "title": "American Water Works Sets $0.895 Quarterly Dividend for Shareholders",
-          "url": "https://www.tokenpost.com/news/business/68620"
+          "title": "Preview: PSV Eindhoven vs Atletico Madrid - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/atletico-madrid/champions-league/preview/psv-vs-atletico-prediction-team-news-lineups_610691.html"
         },
         {
-          "title": "American Water Works (AWK) Declares $0.8950 Quarterly Dividend; 2.3% Yield",
-          "url": "https://www.streetinsider.com/Dividends/American+Water+Works+%28AWK%29+Declares+%240.8950+Quarterly+Dividend%3B+2.3%25+Yield/27438265.html"
+          "title": "Koke eager to put 5-6 Betis defeat behind him: \"The past is in the past\"",
+          "url": "https://www.besoccer.com/new/koke-eager-to-put-5-6-betis-defeat-behind-him-the-past-is-in-the-past-1446335"
         }
       ],
-      "updatedAt": "2026-12-08T10:20:00+07:00"
-    },
-    {
-      "id": "ryan-cornelius-dubai-105f681d04",
-      "title": "ryan cornelius dubai",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#ryancorneliusdubai"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "UK businessmen Ryan Cornelius and Charles Ridley freed after 18 year in Dubai prison",
-          "url": "https://www.bbc.com/news/articles/c6x208vg39yvo"
-        },
-        {
-          "title": "A British businessman arrested in Dubai in 2008 over a bank loan has returned to the UK at 72 after spend",
-          "url": "https://timesofindia.indiatimes.com/world/uk/a-british-businessman-arrested-in-dubai-in-2008-over-a-bank-loan-has-returned-to-the-uk-at-72-after-spending-18-years-behind-bars-following-a-campaign-by-his-family-and-intervention-by-british-officials/articleshow/136524297.cms"
-        },
-        {
-          "title": "2 British men detained in the UAE for 18 years released and returned home",
-          "url": "https://www.bdtonline.com/region/2-british-men-detained-in-the-uae-for-18-years-released-and-returned-home/article_8ed61f6b-0fe6-52bc-bed8-927211362f3b.html"
-        }
-      ],
-      "updatedAt": "2026-12-08T12:00:00+07:00"
-    },
-    {
-      "id": "topic-1de08771cc",
-      "title": "ดอยสอยมาลัย",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#ดอยสอยมาลัย"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "ออฟโรดตกเหวลึก ใกล้ดอยสอยมาลัย จ.ตาก ดับ 1 เจ็บ 1",
-          "url": "https://www.thairath.co.th/news/local/north/2976950"
-        },
-        {
-          "title": "“รมว.สุชาติ” สั่งการด่วน!​ ทีมอุทยานฯผนึกกำลังกู้ภัย",
-          "url": "https://www.amarintv.com/news/social/564694"
-        },
-        {
-          "title": "สลด! รถนักท่องเที่ยวจากจันทบุรีตกเหวลึก 100 เมตร ที่บ้านตาก เสียชีวิต 1 เจ็บ 1",
-          "url": "https://www.dailynews.co.th/news/6421576/"
-        }
-      ],
-      "updatedAt": "2026-12-08T12:00:00+07:00"
+      "updatedAt": "2026-12-09T05:10:00+07:00"
     },
     {
       "id": "topic-bcf93dbfcb",
@@ -844,13 +770,13 @@
       "updatedAt": "2026-12-05T12:52:58+07:00"
     },
     {
-      "id": "motor-expo-2026-07dc02e54c",
-      "title": "ยอดจอง motor expo 2026",
+      "id": "topic-5390ef8396",
+      "title": "ผลบอลสด",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
       "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
       "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
       "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
       "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
@@ -858,7 +784,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#ยอดจองmotorexpo2026"
+        "#ผลบอลสด"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -867,28 +793,28 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "10 อันดับแบรนด์รถยนต์ยอดจองสูงสุด Motor Expo 2026 ครึ่งทาง 6 วันแรก",
-          "url": "https://mgronline.com/motoring/detail/9690000116039"
+          "title": "สถิติประตูอัลวัศล์ 2026/27 (เอเอฟซี แชมเปี้ยนส์ลีก อีลิท): ประตูรวมเกิน 2.5 ยิงได้ทั้งสองทีม และคลีนชีต | All Football",
+          "url": "https://m.dongqiudi.com/th/stats/goals/50004158-27462"
         },
         {
-          "title": "ราคานี้ต้องจัดแล้ว Hyundai นำราคาเปิดตัว 1.399 ล้านบาทของ IONIQ 5 N Line กลับมาอีกครั้ง",
-          "url": "https://www.thairath.co.th/news/auto/news/2977033"
+          "title": "ผลบอล Portimonense พบ Felgueiras (0-0) – ลีกโปรตุเกส 2: รายชื่อตัวจริงและสถิติ | All Football",
+          "url": "https://m.dongqiudi.com/th/match/54506552"
         },
         {
-          "title": "ส่องสเปก BYD SEALION 7 2026-2027 รุ่นย่อยใหม่",
-          "url": "https://www.autospinn.com/2026/12/byd-sealion-7-2026-2027-new-cars-153940"
+          "title": "ดูบอลสด América de Cali vs Atlético Bucaramanga – ลิงก์ถ่ายทอดสด ลีกโคลอมเบีย ฟรีแบบ HD | All Football",
+          "url": "https://m.dongqiudi.com/th/live/4675885"
         }
       ],
-      "updatedAt": "2026-12-08T13:40:00+07:00"
+      "updatedAt": "2026-12-09T04:20:00+07:00"
     },
     {
-      "id": "topic-ef81428ee7",
-      "title": "วิศรุต รังษีสิงห์พิพัฒน์",
+      "id": "topic-8edad26cc8",
+      "title": "ฝน",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
       "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 20000+ searches",
       "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
       "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
       "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
@@ -896,7 +822,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#วิศรุตรังษีสิงห์พิพัฒน์"
+        "#ฝน"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -905,19 +831,133 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "\"ชมพู่ อารยา\" เข้าโรงพยาบาลส่งท้ายปี แฟนๆ แห่เป็นห่วงกันยกใหญ่",
-          "url": "https://www.sanook.com/news/9914686/"
+          "title": "เตือน 44 จังหวัด-กทม. เฝ้าระวังฝนฟ้าคะนอง-ลมแรง 9-11 ธ.ค.",
+          "url": "https://www.thaipbs.or.th/news/content/573942"
         },
         {
-          "title": "แฟนๆ แห่เป็นห่วงและส่งกำลังใจ หลัง \"ชมพู่ อารยา\" เจ็บตัวส่งท้ายปีม้าแต่ยังยิ้มได้",
-          "url": "https://www.thairath.co.th/entertain/celeb/2976964"
+          "title": "พยากรณ์อากาศ 7-13 ธ.ค. 69 เตือนอากาศแปรปรวน ฝนฟ้าคะนอง ลมกระโชกแรง",
+          "url": "https://www.sanook.com/news/9914650/"
         },
         {
-          "title": "เกิดอะไรขึ้น? ‘ชมพู่ อารยา’ โพสต์ภาพมือพันผ้าก๊อซ พร้อมแคปชั่น ‘ส่งท้ายปี’ | The Bangkok Insight",
-          "url": "https://today.line.me/th/v3/article/GgP2R5Y"
+          "title": "อัปเดตเทรนด์ wetter ทั่วไทยวันนี้ เช็กอุณหภูมิต่ำสุด-สูงสุด",
+          "url": "https://news.trueid.net/detail/ZBRxe12vx1KP"
         }
       ],
-      "updatedAt": "2026-12-08T15:40:00+07:00"
+      "updatedAt": "2026-12-09T05:20:00+07:00"
+    },
+    {
+      "id": "topic-a7fd440d63",
+      "title": "ลำดับของ แมนยู พบ แอร์เบ ไลพ์ซิช",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 50000+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#ลำดับของแมนยูพบแอร์เบไลพ"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "อาถรรพ์ 'เมาท์' ยิง!แมนยู เจ๊า ไลป์ซิก 1-1 โดนยิง 28 ครั้งแต่รอดตัว",
+          "url": "https://www.siamsport.co.th/football-international/ucl/113085/"
+        },
+        {
+          "title": "LIVE ดูบอลสด แมนยู พบ ไลป์ซิก บอลวันนี้ (9 ธ.ค. 69) ถ่ายทอดสด 03.00 น. ยูฟ่า แชมเปียนส์ลีก 2026-27",
+          "url": "https://www.thairath.co.th/sport/eurofootball/uefa/2976264"
+        },
+        {
+          "title": "\"ผีแดง\" เปิดบ้านแบ่งแต้ม \"ไลป์ซิก\"",
+          "url": "https://www.dailynews.co.th/news/6424387/"
+        }
+      ],
+      "updatedAt": "2026-12-09T05:00:00+07:00"
+    },
+    {
+      "id": "topic-a327fa7f8d",
+      "title": "สโมสรฟุตบอลปารีแซ็ง-แฌร์แม็ง",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#สโมสรฟุตบอลปารีแซ็ง-แฌร์"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "McGinn urges Aston Villa to take PSG performance into Premier League",
+          "url": "https://sports.yahoo.com/soccer/articles/mcginn-urges-aston-villa-psg-230400857.html"
+        },
+        {
+          "title": "McGinn urges Aston Villa to take PSG performance into Premier League",
+          "url": "https://onefootball.com/en/news/mcginn-urges-aston-villa-to-take-psg-performance-into-premier-league-43925077"
+        },
+        {
+          "title": "McGinn urges Aston Villa to take PSG performance into Premier League",
+          "url": "https://hayters.com/mcginn-urges-aston-villa-to-take-psg-performance-into-premier-league/"
+        }
+      ],
+      "updatedAt": "2026-12-09T05:40:00+07:00"
+    },
+    {
+      "id": "topic-e6dc527294",
+      "title": "สโมสรฟุตบอลแมนเชสเตอร์ยูไนเต็ด",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#สโมสรฟุตบอลแมนเชสเตอร์ยู"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "CHEER TO THE MAX TRIP VOL.4 | 10 ผู้โชคดี บินฟรีดูบิ๊กแมตช์ถึงอังกฤษ",
+          "url": "https://www.monomax.me/cheer-to-the-max-trip-4"
+        },
+        {
+          "title": "สรุปตารางคะแนนพรีเมียร์ลีก 2026 วันที่ 6 ธ.ค. 69 แมนยู ลิเวอร์พูล มีทีมขยับ",
+          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2976607"
+        },
+        {
+          "title": "แมนยู เซ็งอีก สรุปตารางคะแนนพรีเมียร์ลีก 2026 ล่าสุด วันที่ 7 ธ.ค. 69",
+          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2976803"
+        }
+      ],
+      "updatedAt": "2026-12-09T04:50:00+07:00"
     },
     {
       "id": "topic-60bb846068",
@@ -946,46 +986,8 @@
       "updatedAt": "2026-12-07T10:57:00+07:00"
     },
     {
-      "id": "topic-9240e9b1cf",
-      "title": "อุตุนิยมวิทยา",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 20000+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#อุตุนิยมวิทยา"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "พยากรณ์อากาศประจำวันที่ 8 ธันวาคม 2569 กรุงเทพและปริมณฑล เมฆเป็นส่วนมาก โดยมีฝน/ฝนฟ้าคะนอง ร้อยละ 10 ของพื้นที่",
-          "url": "https://today.line.me/th/v3/article/aG7wXPp?referral=Newscentral"
-        },
-        {
-          "title": "อุตุฯ ฉบับ 2 ไทยตอนบนอากาศแปรปรวน ฝนฟ้าคะนอง ลมกระโชกแรง 9-11 ธ.ค.",
-          "url": "https://www.thaipbs.or.th/news/content/573880"
-        },
-        {
-          "title": "\"กรมอุตุนิยมวิทยา\" ประกาศฉบับ 2 เตือน \"อากาศแปรปรวน\" ช่วงวันที่ 9-11 ธ.ค.นี้",
-          "url": "https://www.thairath.co.th/news/local/2976900"
-        }
-      ],
-      "updatedAt": "2026-12-08T16:10:00+07:00"
-    },
-    {
-      "id": "topic-adbd2e341f",
-      "title": "เครื่องราชอิสริยาภรณ์จุลจอมเกล้า",
+      "id": "topic-94e19c7a8a",
+      "title": "เมสัน เมานต์",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -998,7 +1000,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#เครื่องราชอิสริยาภรณ์จุล"
+        "#เมสันเมานต์"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -1007,19 +1009,57 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "โปรดเกล้าฯ พระราชทานเครื่องราชฯ เหรียญจักรมาลา เหรียญรัตนาภรณ์ เหรียญราชรุจิ รวม 21,649 ราย",
-          "url": "https://www.thairath.co.th/fast/content/2976554"
+          "title": "Mason Mount: Pochettino has found his new midfield starter, but Mbeumo playing himself out of the starting XI",
+          "url": "https://thepeoplesperson.com/2026/12/08/mason-mount-shines-as-bryan-mbeumo-struggles-for-man-united-324637/"
         },
         {
-          "title": "เครื่องราชอิสริยาภรณ์ 2569 เปิดเรื่องต้องรู้ เช็กรายชื่อ!",
-          "url": "https://news.trueid.net/detail/264EJrgKmBBj"
+          "title": "Man United fans convinced £36m star has unlocked new position in genius Mauricio Pochettino move",
+          "url": "https://www.sportbible.com/football/football-news/man-utd/man-united-fans-player-new-position-mauricio-pochettino-148850-20261208"
         },
         {
-          "title": "“อรรถวิชช์” สำนึกในพระมหากรุณาธิคุณ ได้รับพระราชทานเครื่องราชอิสริยาภรณ์ชั้นสูงสุด “มหาปรมาภรณ์ช้างเผือก”",
-          "url": "https://mgronline.com/politics/detail/9690000114791"
+          "title": "‘He was amazing’ – Pochettino delighted with Mount’s recent impact for Man Utd",
+          "url": "https://hayters.com/he-was-amazing-pochettino-delighted-with-mounts-recent-impact-for-man-utd/"
         }
       ],
-      "updatedAt": "2026-12-08T12:10:00+07:00"
+      "updatedAt": "2026-12-09T03:50:00+07:00"
+    },
+    {
+      "id": "topic-b597a64e9d",
+      "title": "แมนยูล่าสุด",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#แมนยูล่าสุด"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "แมนยูโวยพรีเมียร์ลีก! เลื่อนเวลาแข่งไม่พอจนโยโร่เจ็บพักหลายสัปดาห์",
+          "url": "https://www.siamsport.co.th/football-international/premierleague/113037/"
+        },
+        {
+          "title": "จากปากนักเตะ \"คุนญ่า\" เล่าย้อนเหตุการณ์ประท้วง ของแฟนบอล \"แมนยู\" เผยสิ่งที่รับมือได้ดีที่สุด",
+          "url": "https://www.thairath.co.th/sport/eurofootball/uefa/2976896"
+        },
+        {
+          "title": "\"โปเช็ตติโน\" ลั่นยึดแผนเตรียมทีมเดิม-ไม่หวั่นแฟนประท้วง",
+          "url": "https://www.dailynews.co.th/news/6422226/"
+        }
+      ],
+      "updatedAt": "2026-12-09T03:50:00+07:00"
     },
     {
       "id": "4-6-8a018bdd79",
@@ -1270,44 +1310,6 @@
         }
       ],
       "updatedAt": "2026-12-02T09:50:00+07:00"
-    },
-    {
-      "id": "pelicans-vs-warriors-94d9770981",
-      "title": "pelicans vs warriors",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "low",
-      "riskLevel": "high",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "ใช้เป็นข้อมูลเฝ้าระวังมากกว่าบรีฟโพสต์ หากต้องใช้ควรให้ทีม review ก่อน",
-      "promptIdea": "เรื่องนี้ควรเช็กข้อมูลก่อนแชร์ ทุกคนคิดว่าเราควรระวังอะไรบ้าง?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#pelicansvswarriors"
-      ],
-      "riskNote": "High risk ควรให้ทีม review ก่อนนำไป brief Creator และไม่ควรชวนดราม่า",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "Warriors coach uses 2-word truth bomb to sum up Steph Curry’s greatness",
-          "url": "https://nypost.com/2026/12/08/sports/steph-curry-cant-be-stopped-in-return-from-injury-lifts-warriors-over-pelicans/"
-        },
-        {
-          "title": "Now, it's about doing everything I can to stay on the …",
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/08/now-its-about-doing-everything-i-can-to-stay-on-the/93140358007/"
-        },
-        {
-          "title": "Stephen Curry on pace for the most efficient season in NBA history",
-          "url": "https://basketnews.com/news-260886-stephen-curry-on-pace-for-the-most-efficient-season-in-nba-history.html"
-        }
-      ],
-      "updatedAt": "2026-12-08T08:40:00+07:00"
     },
     {
       "id": "topic-cbb59edd84",
