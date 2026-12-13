@@ -1,7 +1,9 @@
 {
-  "generatedAt": "2026-12-13T13:16:29.618400+07:00",
-  "dateRange": "2026-12-06 to 2026-12-13",
-  "sourceErrors": [],
+  "generatedAt": "2026-12-14T05:40:49.271202+07:00",
+  "dateRange": "2026-12-07 to 2026-12-14",
+  "sourceErrors": [
+    "google_news: HTTP Error 503: Service Unavailable"
+  ],
   "topics": [
     {
       "id": "10-2027-0cfc75a00f",
@@ -550,198 +552,8 @@
       "updatedAt": "2026-12-10T12:45:08+07:00"
     },
     {
-      "id": "australia-vs-new-zealand-87c848d4ac",
-      "title": "australia vs new zealand",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#australiavsnewzealand"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "Australia v New Zealand: first men’s Test, day five – live",
-          "url": "https://www.theguardian.com/sport/live/2026/dec/13/australia-v-new-zealand-first-test-day-five-cricket-optus-stadium-perth-live-updates"
-        },
-        {
-          "title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 1st Test",
-          "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary"
-        },
-        {
-          "title": "An easy-listening Perth Test looks set for a dramatic crescendo",
-          "url": "https://www.abc.net.au/news/2026-12-12/australia-new-zealand-first-test-day-four-analysis/107492888"
-        }
-      ],
-      "updatedAt": "2026-12-13T10:10:00+07:00"
-    },
-    {
-      "id": "avengers-doomsday-449deda291",
-      "title": "avengers doomsday",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#avengersdoomsday"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "Robert Downey Jr. takes Avengers: Doomsday to 'a darker realm'",
-          "url": "https://www.bangkokpost.com/life/social-and-lifestyle/3371565/robert-downey-jr-takes-avengers-doomsday-to-a-darker-realm"
-        },
-        {
-          "title": "CAST AND FILMMAKERS OF MARVEL STUDIOS’ “AVENGERS: DOOMSDAY” ASSEMBLE IN LONDON FOR EPIC UK FAN EVENT",
-          "url": "https://press.disney.co.uk/news/cast-and-filmmakers-of-marvel-studios-avengers-doomsday-assemble-in-london-for-epic-uk-fan-event"
-        },
-        {
-          "title": "Florence Pugh’s Incredible Lace-Look Avengers Dress Looked Intricate, But Watching It Get Made Is Crazy",
-          "url": "https://www.cinemablend.com/movies/florence-pugh-incredible-lace-avengers-dress-intricate-watching-get-made-crazy"
-        }
-      ],
-      "updatedAt": "2026-12-13T10:20:00+07:00"
-    },
-    {
-      "id": "kelsey-grammer-9038482714",
-      "title": "kelsey grammer",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#kelseygrammer"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "Kelsey Grammer: The American Dream is not over",
-          "url": "https://www.foxnews.com/video/6409495048112"
-        },
-        {
-          "title": "Kelsey Grammer American Dream — Hollywood Actor Slams Socialism and Youth Hardship",
-          "url": "https://en.koreadaily.com/kelsey-grammer-american-dream/"
-        },
-        {
-          "title": "Kelsey Grammer Doubles Down on Affordability Comments, Says He Hasn't Heard Backlash",
-          "url": "https://www.thewrap.com/culture-lifestyle/culture/kelsey-grammer-doubles-down-on-affordability-comments/"
-        }
-      ],
-      "updatedAt": "2026-12-13T09:10:00+07:00"
-    },
-    {
-      "id": "m-t-o-fbbd2a52f3",
-      "title": "météo",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#météo"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "Une journée pluvieuse, mais des températures en hausse: la météo de ce dimanche 13 décembre",
-          "url": "https://www.bfmtv.com/meteo/video-une-journee-pluvieuse-mais-des-temperatures-en-hausse-la-meteo-de-ce-dimanche-13-decembre_VN-202612130062.html"
-        },
-        {
-          "title": "Météo. Quel temps est-il prévu à Saint-Quentin et ses environs le dimanche 13 décembre 2026 ?",
-          "url": "https://www.ouest-france.fr/meteo/hauts-de-france/saint-quentin-02100/la-meteo-du-jour-a-saint-quentin-177636f7-70cc-4263-81da-4ca0d471e1d8"
-        },
-        {
-          "title": "Météo aujourd'hui : un dimanche sous le parapluie dans la douceur",
-          "url": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-12/meteo-aujourd-hui-un-dimanche-sous-le-parapluie-dans-la-douceur-95130"
-        }
-      ],
-      "updatedAt": "2026-12-13T08:50:00+07:00"
-    },
-    {
-      "id": "time-is-b71f9f5a29",
-      "title": "time is",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#timeis"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "Ohio State WR Jeremiah Smith adds Heisman Trophy to résumé",
-          "url": "https://www.espn.com/college-football/story/_/id/50765428/ohio-state-wr-jeremiah-smith-adds-heisman-trophy-resume"
-        },
-        {
-          "title": "Devon Dampier finishes second in Heisman voting; three Big 12 players land in top 10",
-          "url": "https://sports.yahoo.com/college-football/articles/devon-dampier-finishes-second-heisman-060101112.html"
-        },
-        {
-          "title": "Where to watch Heisman Trophy ceremony 2026: TV channel, odds, stream, start time, list of finalists",
-          "url": "https://www.cbssports.com/college-football/news/where-to-watch-heisman-trophy-ceremony-2026-finalists-odds/"
-        }
-      ],
-      "updatedAt": "2026-12-13T11:50:00+07:00"
-    },
-    {
-      "id": "ufc-35e9bf634d",
-      "title": "ufc",
+      "id": "crystal-palace-f-c-vs-manchester-united-e6cc493068",
+      "title": "crystal palace f.c. vs manchester united f.c. standings",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -754,7 +566,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#ufc"
+        "#crystalpalacef.c.vsmanch"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -763,19 +575,57 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "Main Card Results | UFC 335: Oliveira vs Lopes",
-          "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-results"
+          "title": "Crystal Palace 2-1 Man Utd: Eagles win battle between bottom two clubs",
+          "url": "https://www.bbc.com/sport/football/live/cj5y1rqxl027t"
         },
         {
-          "title": "UFC 335 'Embedded,' No. 6: Alex Pereira gets 'ready for war' before weigh-ins, faceoffs",
-          "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/12/ufc-335-embedded-no-6-alex-pereira-gets-ready-for-war-before-weigh-ins-faceoffs/93210958007/"
+          "title": "Crystal Palace 2-1 Man Utd: Jean-Philippe Mateta double condemns Mauricio Pochettino's side to defeat as Palace claim vital win",
+          "url": "https://www.skysports.com/football/news/13622350/crystal-palace-2-1-man-utd-jean-philippe-mateta-double-condemns-pochettinos-side-to-defeat-as-palace-claim-vital-win"
         },
         {
-          "title": "Oliveira Vs. Lopes Odds, Full Fight Preview & Prediction",
-          "url": "https://www.mmamania.com/ufc-events-ppv/491387/charles-oliveira-vs-diego-lopes-odds-full-fight-preview-and-prediction-ufc-335"
+          "title": "Ghosts of 1972 are knocking as spooked United face a Palace side showing signs of life | Jonathan Wilson",
+          "url": "https://www.theguardian.com/football/2026/dec/12/ghosts-of-1972-are-knocking-as-spooked-united-face-a-palace-side-showing-signs-of-life"
         }
       ],
-      "updatedAt": "2026-12-13T09:20:00+07:00"
+      "updatedAt": "2026-12-14T04:10:00+07:00"
+    },
+    {
+      "id": "topic-5c49f56ef4",
+      "title": "กีฬา",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#กีฬา"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "“เสธ.หมึก” ทุ่มวิทยาศาสตร์การกีฬาเต็มรูปแบบ ปั้นทีมลู่ระยะสั้นไทยล่าโควตาโอลิมปิกเกมส์ 2028",
+          "url": "https://www.thairath.co.th/sport/others/2978073"
+        },
+        {
+          "title": "\"เสธ.หมึก\" ทุ่มวิทยาศาสตร์การกีฬาเต็มรูปแบบ ปั้นทีมลู่ระยะสั้นไทย ล่าโควตาโอลิมปิกเกมส์ 2028",
+          "url": "https://www.dailynews.co.th/news/6435259/"
+        },
+        {
+          "title": "ทองผาภูมิจัดศึกเสือภูเขานานาชาติ เปิดปี 2570",
+          "url": "https://thaitv5hd.com/content/205058/%E0%B8%97%E0%B8%AD%E0%B8%87%E0%B8%9C%E0%B8%B2%E0%B8%A0%E0%B8%B9%E0%B8%A1%E0%B8%B4%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B8%A0%E0%B8%B9%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%99%E0%B8%B2%E0%B8%99%E0%B8%B2%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4-%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%9B%E0%B8%B5-2570"
+        }
+      ],
+      "updatedAt": "2026-12-14T05:00:00+07:00"
     },
     {
       "id": "tinder-53b3b48186",
@@ -802,6 +652,120 @@
         }
       ],
       "updatedAt": "2026-12-11T16:30:00+07:00"
+    },
+    {
+      "id": "topic-6e156dbda8",
+      "title": "ตารางคะแนนพรีเมียร์ลีก",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 5000+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#ตารางคะแนนพรีเมียร์ลีก"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "โปรแกรมบอลวันนี้ 13 ธ.ค. 69 ดูบอลสด ดูพรีเมียร์ลีก อาร์เซน่อล พบ บอร์นมัธ, พาเลซ พบ แมนยู พร้อมช่องถ่ายทอดสด",
+          "url": "https://www.siamsport.co.th/football-international/premierleague/113257/"
+        },
+        {
+          "title": "สรุปตารางคะแนนพรีเมียร์ลีก 2026 ล่าสุดหลัง อาร์เซน่อล ถล่ม บอร์นมัธ 13 ธ.ค. 69",
+          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2978121"
+        },
+        {
+          "title": "\"ปืนใหญ่\" ถลุง \"เชอร์รีส์\" ปลดล็อกเฮนัดแรกรอบ 7 เกม",
+          "url": "https://www.dailynews.co.th/news/6436074/"
+        }
+      ],
+      "updatedAt": "2026-12-14T03:50:00+07:00"
+    },
+    {
+      "id": "topic-b2fd83e8ef",
+      "title": "ตารางพรีเมียร์ลีก",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#ตารางพรีเมียร์ลีก"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "รวมทุกประตู | พรีเมียร์ลีก 2026/27 - สัปดาห์ที่ 13",
+          "url": "https://www.monomax.me/sports/vod/12654"
+        },
+        {
+          "title": "Enzo Maresca ชี้หัวตารางพรีเมียร์ลีกเหมือนรถไฟเหาะ แต้มสูสี",
+          "url": "https://m.dongqiudi.com/th/news/407910"
+        },
+        {
+          "title": "ตารางคะแนนพรีเมียร์ลีกอังกฤษ ฤดูกาล 2026/27 - นัดที่ 15 (ล่าสุด)",
+          "url": "https://www.vietnam.vn/th/bxh-ngoai-hang-anh-2026-27-vong-15-moi-nhat"
+        }
+      ],
+      "updatedAt": "2026-12-14T04:00:00+07:00"
+    },
+    {
+      "id": "topic-e7fd9dae12",
+      "title": "ตารางแข่งพรีเมียร์ลีก",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#ตารางแข่งพรีเมียร์ลีก"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "ผลบอล แมนซิตี้ ไล่เจ๊า เชลซี สุดมัน ยิงกันกระจาย ศึกพรีเมียร์ลีก",
+          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2978001"
+        },
+        {
+          "title": "ผลบอล แมนซิตี้ 3-3 เชลซี: VAR ทำงานหนัก-เจ๊าระทึกดราม่า! เรือตามปืน 3 แต้ม",
+          "url": "https://www.siamsport.co.th/football-international/premierleague/113241/"
+        },
+        {
+          "title": "ดูบอลสด แมนซิตี้ พบ เชลซี ฟุตบอลพรีเมียร์ลีก อังกฤษ คืนนี้ เวลา 00.30 น.",
+          "url": "https://www.sanook.com/sport/1674375/"
+        }
+      ],
+      "updatedAt": "2026-12-14T04:10:00+07:00"
     },
     {
       "id": "topic-bcf93dbfcb",
@@ -856,8 +820,8 @@
       "updatedAt": "2026-12-10T22:20:03+07:00"
     },
     {
-      "id": "topic-237acb928d",
-      "title": "ผลฟุตบอลพรีเมียร์ลีก",
+      "id": "topic-769396117c",
+      "title": "ปอร์โต้",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -870,7 +834,45 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#ผลฟุตบอลพรีเมียร์ลีก"
+        "#ปอร์โต้"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "การทำนายผลการแข่งขันระหว่าง FC Porto กับ Estrela: FC Porto ได้เปรียบจากสถิติการพบกันก่อนหน้านี้",
+          "url": "https://www.vietnam.vn/th/nhan-dinh-fc-porto-vs-estrela-diem-tua-tu-thanh-tich-doi-dau"
+        },
+        {
+          "title": "Jalen Blesa ซัดช่วงทดเจ็บพา Rio Ave บุกชนะ Maritimo 2-1",
+          "url": "https://m.dongqiudi.com/th/news/411061"
+        },
+        {
+          "title": "ปอร์โต้ยิงประตูในลีก 39 นัดติด ใกล้ครบ 40 นัด",
+          "url": "https://m.dongqiudi.com/th/article/100088573"
+        }
+      ],
+      "updatedAt": "2026-12-14T03:50:00+07:00"
+    },
+    {
+      "id": "topic-9dfb45807e",
+      "title": "ผลพรีเมียร์ลีก",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#ผลพรีเมียร์ลีก"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -883,15 +885,15 @@
           "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2978009"
         },
         {
-          "title": "ชี้ 4 ตัวเต็งบอลน่าเชียร์ 12 ธ.ค. 69 ทีเด็ดบอลวันนี้ เวสต์แฮม, อ็อกซ์ฟอร์ด ต่อยอดคว้าชัย!",
-          "url": "https://www.siamsport.co.th/football-international/championship/113209/"
+          "title": "ผลการแข่งขันและตารางฟุตบอลประจำวันที่ 13 ธันวาคม: บาร์เซโลนาชนะอย่างขาดลอย, HAGL ไปเยือน CAHN",
+          "url": "https://www.vietnam.vn/th/ket-qua-lich-thi-dau-bong-da-ngay-13-12-barcelona-thang-dam-hagl-lam-khach-tren-san-cahn"
         },
         {
-          "title": "\"เต้ยเป๋าตุง\" ฟันธง (12 ธ.ค.69) ชี้ 7 คู่เด่น ทีมลุ้นเข้าวิน เน้นๆ 3 บอลเต็ง",
-          "url": "https://siamrath.co.th/sports/341340"
+          "title": "แมนเชสเตอร์ ซิตี้ และลิเวอร์พูล สะดุดพร้อมกัน ศึกพรีเมียร์ลีกเปิดทางอาร์เซนอล",
+          "url": "https://m.dongqiudi.com/th/news/413896"
         }
       ],
-      "updatedAt": "2026-12-13T09:30:00+07:00"
+      "updatedAt": "2026-12-14T04:20:00+07:00"
     },
     {
       "id": "3-0-2026-2-24128ac8f7",
@@ -920,8 +922,46 @@
       "updatedAt": "2026-12-09T09:45:00+07:00"
     },
     {
-      "id": "topic-a0e70e86b0",
-      "title": "ฮุน เซน",
+      "id": "topic-6826e123f3",
+      "title": "ลาลีกา",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#ลาลีกา"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "ผลบอล บาร์เซโลน่า บุกถล่ม มาลาก้า นำโด่งจ่าฝูง ลาลีกา สเปน 2026-27",
+          "url": "https://www.thairath.co.th/sport/eurofootball/laliga/2977998"
+        },
+        {
+          "title": "\"บาร์ซา\" บุกยำ \"มาลากา\" ครึ่งโหลทิ้งชุดขาว 11 คะแนน",
+          "url": "https://www.dailynews.co.th/news/6434400/"
+        },
+        {
+          "title": "ผลฟุตบอล 12 ธ.ค. 2569 บาร์เซโลนา ถล่ม มาลากา ครึ่งโหล - ดอร์ตมุนด์ ชนะ เอาส์บวร์ก ไม่ยาก | Khaosod",
+          "url": "https://today.line.me/th/v3/article/oqG8lYj"
+        }
+      ],
+      "updatedAt": "2026-12-14T04:40:00+07:00"
+    },
+    {
+      "id": "topic-c61c16079a",
+      "title": "ลียง",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -934,7 +974,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#ฮุนเซน"
+        "#ลียง"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -943,28 +983,28 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "มีคนหัวร้อน!ฮุนเซนเดือดโวย'อนุทิน'พูดจาดูหมิ่น ย้ำปิดด่าน500ปีเขมรก็ไม่ล่มสลาย",
-          "url": "https://mgronline.com/around/detail/9690000117509"
+          "title": "Giovanna Waksman วัย 17 ปี ลงประเดิมสนามอาชีพให้ Lyon หญิง ในเกมถล่ม Nantes 6-0",
+          "url": "https://m.dongqiudi.com/th/news/412382"
         },
         {
-          "title": "ฮุน เซน ประณามคลิปเสียงขู่โจมตีตนเอง-ฮุน มาเนต ชี้เป็นสงครามสกปรก",
-          "url": "https://www.thairath.co.th/news/foreign/2976454"
+          "title": "ราคาบอลน็องต์ vs OL Lyonnes: 1X2 (33.00 / 11.92 / 1.03), แฮนดิแคป & สูง/ต่ำ | ลีกหญิงฝรั่งเศส",
+          "url": "https://m.dongqiudi.com/th/odds/54509867"
         },
         {
-          "title": "ปุ๋ยเขมรล็อตใหม่ ทหารกัมพูชา ขนกำลังพลไปประจำการที่ไหนกัน หลังมีคำสั่งจาก\"ฮุน เซน\"",
-          "url": "https://www.topnews.co.th/news-clip/1771732"
+          "title": "OL Lyonnes ชนะน็องต์เป็นนัดที่ 11 ติดต่อกันในลีก โดย Joseph, Dumornay และ Hegerberg ยิงคนละประตู",
+          "url": "https://m.dongqiudi.com/th/news/412780"
         }
       ],
-      "updatedAt": "2026-12-13T09:40:00+07:00"
+      "updatedAt": "2026-12-14T04:00:00+07:00"
     },
     {
-      "id": "topic-7d7c63c5eb",
-      "title": "โชค",
+      "id": "topic-092549ce28",
+      "title": "โปร์ตู พบ เอสเตรลาอมาดอรา",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
       "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
       "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
       "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
       "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
@@ -972,7 +1012,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#โชค"
+        "#โปร์ตูพบเอสเตรลาอมาดอรา"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -981,19 +1021,19 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "‘หมอบอย เคลียร์ชัด’ จัดอันดับ 5 อันดับราศี ดวงดีที่สุดตลอดปี 2570 | The Bangkok Insight",
-          "url": "https://today.line.me/th/v3/article/j79B1Dg?view=topic&referral=horozodiac"
+          "title": "Estrela without four players for the FC Porto clash",
+          "url": "https://www.tufutbolero.com/en/news/estrela-without-four-players-for-the-fc-porto-clash-ec6213"
         },
         {
-          "title": "หมอช้าง เปิด 5 อันดับ ราศีดวงดีปี70 เรื่องงานเผยราศีเด่นทั้งงานโชคลาภ ดวงเปลี่ยนใหญ่ มีจังหวะรับทรัพย์",
-          "url": "https://www.khaosod.co.th/horoscope/news_10500736"
+          "title": "Licensable picture: Primeira Liga - FC Porto v Estrela",
+          "url": "https://www.reutersconnect.com/item/primeira-liga-fc-porto-v-estrela/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0QxTkhKM1k"
         },
         {
-          "title": "ใครได้ไปต่อแบบปัง ๆ หมอช้าง เผย 5 อันดับราศี ดวงดีเรื่องการงาน ปี 2570",
-          "url": "https://www.naewna.com/n/top-stories/254084/"
+          "title": "Live FC Porto vs Estrela: FC Porto takes the lead.",
+          "url": "https://baonghean.vn/en/truc-tiep-fc-porto-vs-estrela-fc-porto-vuot-len-dan-truoc-10357919.html"
         }
       ],
-      "updatedAt": "2026-12-13T08:50:00+07:00"
+      "updatedAt": "2026-12-14T04:10:00+07:00"
     },
     {
       "id": "topic-2fcbac48ff",
@@ -1270,44 +1310,6 @@
         }
       ],
       "updatedAt": "2026-12-08T23:06:05+07:00"
-    },
-    {
-      "id": "cavaliers-vs-warriors-bc58265eee",
-      "title": "cavaliers vs warriors",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "low",
-      "riskLevel": "high",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "ใช้เป็นข้อมูลเฝ้าระวังมากกว่าบรีฟโพสต์ หากต้องใช้ควรให้ทีม review ก่อน",
-      "promptIdea": "เรื่องนี้ควรเช็กข้อมูลก่อนแชร์ ทุกคนคิดว่าเราควรระวังอะไรบ้าง?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#cavaliersvswarriors"
-      ],
-      "riskNote": "High risk ควรให้ทีม review ก่อนนำไป brief Creator และไม่ควรชวนดราม่า",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "Warriors 116-106 Cavaliers (Dec 12, 2026) Game Recap",
-          "url": "https://www.espn.com/nba/recap?gameId=401910093"
-        },
-        {
-          "title": "‘Sometimes it has to get worse before it gets better,’ Atkinson says after Cavs lose again | Jeff Schudel",
-          "url": "https://www.news-herald.com/2026/12/12/sometimes-it-has-to-get-worse-before-it-gets-better-atkinson-says-after-cavs-lose-again-jeff-schudel/"
-        },
-        {
-          "title": "CAVS POSTCAST: Cavaliers Surrender Another Game DESPITE Donovan Mitchell and Evan Mobley Efforts",
-          "url": "https://www.kare11.com/video/sports/locked-on/lo-cleveland/cavs-postcast/cavs-postcast-cavaliers-surrender-another-game-despite-donovan-mitchell-and-evan-mobley-efforts/535-01d90d34-fb2f-40f0-b1be-beeaccd5d61a"
-        }
-      ],
-      "updatedAt": "2026-12-13T09:50:00+07:00"
     },
     {
       "id": "style-31b6629b22",
