@@ -1,7 +1,9 @@
 {
-  "generatedAt": "2026-12-18T03:22:44.325883+07:00",
+  "generatedAt": "2026-12-18T13:19:59.828725+07:00",
   "dateRange": "2026-12-11 to 2026-12-18",
-  "sourceErrors": [],
+  "sourceErrors": [
+    "google_news: HTTP Error 503: Service Unavailable"
+  ],
   "topics": [
     {
       "id": "blank-space-coffee-a481e0d8a5",
@@ -576,8 +578,8 @@
       "updatedAt": "2026-12-16T15:27:02+07:00"
     },
     {
-      "id": "dune-2-c801df3f3d",
-      "title": "dune 2",
+      "id": "chargers-vs-49ers-5413b6190c",
+      "title": "chargers vs 49ers",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -590,7 +592,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#dune2"
+        "#chargersvs49ers"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -599,175 +601,23 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "Big swings, a risky text and no AI: Anya Taylor-Joy, Denis Villeneuve on spicing up ‘Dune’",
-          "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-16/anya-taylor-joy-denis-villeneuve-making-dune-part-three"
+          "title": "Brock Purdy boosts MVP resume as 49ers beat Chargers, maintain NFC’s top seed - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7871723/2026/12/17/49ers-chargers-score-results-thursday-night-football/"
         },
         {
-          "title": "ENTER-MOVIE-DUNE-TAYLOR-JOY-VILLENEUVE-FILEPIC-GET",
-          "url": "https://www.thedailynewsonline.com/enter-movie-dune-taylor-joy-villeneuve-filepic-get/image_e6484a52-7d9a-403a-96f6-d46795114333.html"
+          "title": "What 49ers win over Chargers means for playoff picture",
+          "url": "https://www.sbnation.com/nfl/1140130/nfl-playoff-picture-49ers-win-nfc-standings-number-one-seed"
         },
         {
-          "title": "Jason Momoa, Anya Taylor-Joy talk 'Dune: Part Three'",
-          "url": "https://www.yahoo.com/news/videos/jason-momoa-anya-taylor-joy-092039557.html"
+          "title": "Nick Canepa’s Report Card: Chargers flunk late-season test against one of NFL’s best",
+          "url": "https://www.sandiegouniontribune.com/2026/12/17/nick-canepas-report-card-chargers-flunk-late-season-test-against-one-of-nfls-best/"
         }
       ],
-      "updatedAt": "2026-12-17T22:40:00+07:00"
+      "updatedAt": "2026-12-18T09:10:00+07:00"
     },
     {
-      "id": "epic-31fe23de06",
-      "title": "epic",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#epic"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "Babylonian Erra Epic: 120 previously unknown lines discovered",
-          "url": "https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html"
-        },
-        {
-          "title": "Scientists decipher 3,000-year-old Babylonian tablet — and find god’s terrifying apocalyptic plan",
-          "url": "https://nypost.com/2026/12/17/science/ai-restoration-of-the-3000-year-old-erra-epic-reveals-divine-plan-of-destruction/"
-        },
-        {
-          "title": "AI Helps Scholars Recover 120 Lost Lines of a Babylonian Epic Tablet",
-          "url": "https://www.yahoo.com/news/science/articles/ai-helps-scholars-recover-120-181038446.html"
-        }
-      ],
-      "updatedAt": "2026-12-17T23:20:00+07:00"
-    },
-    {
-      "id": "epic-game-16a717febc",
-      "title": "epic game",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#epicgame"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "คริสต์มาสเอาใจคอเกม: Epic Games Store แจกเกมฟรี 16 เกมจนถึงสิ้นปี",
-          "url": "https://www.sortiraparis.com/th/snuk/kar-len-kem/articles/249208-khristmas-xeaci-khx-kem-epic-games-store-caek-kem-fri-16-kem-cnthung-sin-pi"
-        },
-        {
-          "title": "Epic Games Store ประกาศแจกเกมอินดี้ประจำ วันที่ 17 ธันวาคม 2026 อย่าง My Time at Sandrock ให้รับกันแบบฟรี ๆ",
-          "url": "https://www.4gamers.co.th/news/detail/16455/epic-games-store-holiday-sale-my-time-at-sandrock-get-for-free-on-december-17-2026"
-        },
-        {
-          "title": "Skull and Bones เกมแอ็คชั่นผจญภัยสู่การเป็นราชาโจรสลัด แจกฟรีบน Epic Games Store รีบโหลดด่วน!",
-          "url": "https://www.online-station.net/pc-console-game/1004462"
-        }
-      ],
-      "updatedAt": "2026-12-17T23:10:00+07:00"
-    },
-    {
-      "id": "real-vila-vs-real-madrid-2c48f46d46",
-      "title": "real ávila vs real madrid",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#realávilavsrealmadrid"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "Real Ávila - Real Madrid, en directo, el partido de la Copa del Rey en vivo",
-          "url": "https://elpais.com/deportes/futbol/2026-12-17/real-avila-real-madrid-en-directo-el-partido-de-la-copa-del-rey-en-vivo.html"
-        },
-        {
-          "title": "¿Qué pasó con Arda Güler? Por qué no es titular hoy con Real Madrid",
-          "url": "https://www.365scores.com/es/news/por-que-no-juega-arda-guler-real-avila/"
-        },
-        {
-          "title": "Mbappé, Bellingham, Courtois, Valverde, Cucurella y Konaté no viajan a Ávila para el estreno en Copa",
-          "url": "https://www.infobae.com/america/agencias/2026/12/17/mbappe-bellingham-courtois-valverde-cucurella-y-konate-no-viajan-a-avila-para-el-estreno-en-copa/"
-        }
-      ],
-      "updatedAt": "2026-12-18T02:50:00+07:00"
-    },
-    {
-      "id": "real-vila-f9d2ebb655",
-      "title": "real ávila พบ เรอัลมาดริด",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 2000+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#realávilaพบเรอัลมาดริด"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "มูลค่าตลาดลาลีกาดิ่ง! วินิซิอุส จูเนียร์ ร่วง 20 ล้านยูโร ขณะที่นักเตะเรอัล มาดริดครองอันดับ",
-          "url": "https://m.dongqiudi.com/th/article/100091711"
-        },
-        {
-          "title": "วินิซิอุส จูเนียร์ มูลค่าตลาดลดเหลือ 110 ล้านยูโร หลังลดลงติดต่อกันเป็นครั้งที่ 5 จากจุดสูงสุด 200 ล้านยูโร",
-          "url": "https://twaslnews1.twaslnews.com/9742695/"
-        },
-        {
-          "title": "มูลค่าตลาดลาลีกาดิ่ง! วินิซิอุส จูเนียร์ ร่วง 20 ล้านยูโร ขณะที่นักเตะเรอัล มาดริดครองอันดับ",
-          "url": "https://twaslnews1.twaslnews.com/9742862/"
-        }
-      ],
-      "updatedAt": "2026-12-18T02:30:00+07:00"
-    },
-    {
-      "id": "redmi-note-18-pro-max-7f6af042ad",
-      "title": "redmi note 18 pro max",
+      "id": "harry-potter-c98d1d341c",
+      "title": "harry potter",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -780,7 +630,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#redminote18promax"
+        "#harrypotter"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -789,19 +639,57 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "Redmi Note 18 series to debut next week, will include a Pro Max variant - GSMArena.com news",
-          "url": "https://www.gsmarena.com/redmi_note_18_series_to_debut_next_week_will_include_a_pro_max_variant-news-75925.php"
+          "title": "‘Harry Potter’ Flies Again: Inside HBO’s Biggest Gamble Yet on a 10-Year Series Starring J.K. Rowling’s Boy Wizard as Controversy Swirls",
+          "url": "https://variety.com/2026/tv/features/harry-potter-series-hbo-10-year-plan-jk-rowling-controversy-1236974336/"
         },
         {
-          "title": "This budget phone lineup gets a launch date, with an 8,888 mAh battery tipped for the base model",
-          "url": "https://www.notebookcheck.net/This-budget-phone-lineup-gets-a-launch-date-with-an-8-888-mAh-battery-tipped-for-the-base-model.1480308.0.html"
+          "title": "Full cast of the new Harry Potter HBO series - and when it releases in the UK",
+          "url": "https://www.becclesandbungayjournal.co.uk/news/national/uk-today/26818558.full-cast-harry-potter-hbo-series-watch-uk/"
         },
         {
-          "title": "Xiaomi unveils REDMI Note 17 Series, built for years with REDMI Titan Quality",
-          "url": "https://www.brecorder.com/news/40453737"
+          "title": "First Reactions To HBO's Harry Potter TV Series Have Critics And Fans United",
+          "url": "https://www.slashfilm.com/2349065/harry-potter-hbo-tv-series-first-reactions/"
         }
       ],
-      "updatedAt": "2026-12-17T22:50:00+07:00"
+      "updatedAt": "2026-12-18T09:50:00+07:00"
+    },
+    {
+      "id": "infinix-note-70-pro-5081511bb1",
+      "title": "infinix note 70 pro",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#infinixnote70pro"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "Infinix HOT 70 Pro 5G vs Galaxy A37 5G: Philippine Buyer’s Guide",
+          "url": "https://www.techrepublic.com/article/news-infinix-hot-70-pro-5g-vs-galaxy-a37-philippines-apac/"
+        },
+        {
+          "title": "Infinix Hot 70 Pro review: More sensible than it looks",
+          "url": "https://timesofindia.indiatimes.com/technology/reviews/infinix-hot-70-pro-review-more-sensible-than-it-looks/articleshow/136760583.cms"
+        },
+        {
+          "title": "Best Infinix Phones Philippines 2026: Budget to Flagship",
+          "url": "https://unbox.ph/featured/best-infinix-phones-philippines-2026/"
+        }
+      ],
+      "updatedAt": "2026-12-18T08:00:00+07:00"
     },
     {
       "id": "2569-3e27496583",
@@ -828,6 +716,40 @@
         }
       ],
       "updatedAt": "2026-12-15T10:15:21+07:00"
+    },
+    {
+      "id": "topic-fd5b0c2d88",
+      "title": "คณะ กรรมการ จริยธรรม",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#คณะกรรมการจริยธรรม"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "จับตาจริยธรรม สส.! ราชกิจจาฯ เปิดชื่อ 10 อรหันต์ มีอำนาจเรียกสอบ",
+          "url": "https://www.thaipost.net/general-news/1130464/"
+        },
+        {
+          "title": "ราชกิจจาฯ เผยแพร่ประกาศ แต่งตั้งอนุฯ จริยธรรมสภาฯ 'พล.อ.นิพัทธ์' นั่งประธาน",
+          "url": "https://www.naewna.com/n/politics/273231/"
+        }
+      ],
+      "updatedAt": "2026-12-18T11:40:00+07:00"
     },
     {
       "id": "g20-ai-89c803ea6d",
@@ -882,8 +804,8 @@
       "updatedAt": "2026-12-13T15:00:00+07:00"
     },
     {
-      "id": "topic-769396117c",
-      "title": "ปอร์โต้",
+      "id": "topic-39e40b7823",
+      "title": "พีเค",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -896,7 +818,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#ปอร์โต้"
+        "#พีเค"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -905,23 +827,23 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "Uniao de Leiria vs FC Porto prediction and betting tips 17 December 2026",
-          "url": "https://dailysports.net/predictions/porto-remain-unbeaten-but-uniao-de-leiria-are-plotting-a-shock-uniao-de-leiria-vs-porto-prediction/"
+          "title": "เกิดอะไรขึ้น? 'พีเค ปิยะวัฒน์' ตัดพ้อสุดท้ายเหลือตัวคนเดียว ประกาศกลับมาโสดอีกครั้ง",
+          "url": "https://www.naewna.com/n/top-stories/263886/"
         },
         {
-          "title": "Uniao Leiria vs Porto preview: Porto unbeaten in last 4 meetings",
-          "url": "https://m.dongqiudi.com/en/news/430233"
+          "title": "\"พีเค ปิยะวัฒน์\" โพสต์กลับมาโสดอีกครั้ง จับตาความสัมพันธ์ \"มีเรียน อัคเซลการ์ด\"",
+          "url": "https://www.tnnthailand.com/entertainment/255340/"
         },
         {
-          "title": "Farioli names a surprise FC Porto XI for Leiria trip",
-          "url": "https://www.tufutbolero.com/en/news/farioli-names-a-surprise-fc-porto-xi-for-leiria-trip-ec9ec1"
+          "title": "“พีเค ปิยะวัฒน์” เผยกลับมาโสดอีกครั้ง สุดท้ายก็เหลือตัวคนเดียว ก่อนลบทิ้ง! ชาวเน็ตแคปทัน",
+          "url": "https://mgronline.com/entertainment/detail/9690000118142"
         }
       ],
-      "updatedAt": "2026-12-18T02:10:00+07:00"
+      "updatedAt": "2026-12-18T11:00:00+07:00"
     },
     {
-      "id": "topic-52111fd0a0",
-      "title": "พยากรณ์อากาศกรมอุตุนิยมวิทยา",
+      "id": "topic-ed3d98d747",
+      "title": "รักษ์วนีย์ คำสิงห์",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -934,7 +856,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#พยากรณ์อากาศกรมอุตุนิยมว"
+        "#รักษ์วนีย์คำสิงห์"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -943,28 +865,28 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "สภาพอากาศวันนี้ ไทยตอนบนเตรียมรับลมหนาว อีสานอุณหภูมิลด 4-6 องศาฯ",
-          "url": "https://www.thaipbs.or.th/news/content/574365"
+          "title": "หมดผลประโยชน์ = เขี่ยทิ้ง!? ที่มาที่ไปดรามา “เบส คำสิงห์ - บิ๊ก ผู้ใหญ่บ้านฟินแลนด์” ลาม “จันจิ” กร้าว กูฟ้องหมด!",
+          "url": "https://mgronline.com/entertainment/detail/9690000118908"
         },
         {
-          "title": "อุตุฯ ฉบับ 2 เตรียมรับลมหนาว 20-24 ธ.ค. ภาคเหนือ ภาคกลาง กทม. เย็นลง 2-5 องศาฯ",
-          "url": "https://www.thairath.co.th/news/local/2978713"
+          "title": "เปิดประวัติ จินเจียหยู พระเอกซีรีส์แนวตั้งชาวจีน คู่จิ้น เบส คำสิงห์ มีผลงานแสดงหลายเรื่อง",
+          "url": "https://www.thairath.co.th/entertain/news/2978783"
         },
         {
-          "title": "กรมอุตุนิยมวิทยา เตือน อากาศหนาวเย็นบริเวณไทยตอนบน ฉบับที่ 3",
-          "url": "https://www.amarintv.com/news/social/565489"
+          "title": "เบสท์ คำสิงห์ กลั้นน้ำตาไม่อยู่ เมื่อ นุ้ย สุจิรา มาหาถึงบ้าน หลังประกาศหยุดจิ้น จินเจียหยู",
+          "url": "https://women.kapook.com/view/501246"
         }
       ],
-      "updatedAt": "2026-12-17T22:40:00+07:00"
+      "updatedAt": "2026-12-18T08:30:00+07:00"
     },
     {
-      "id": "topic-fad99d25dd",
-      "title": "ฟลีตวู้ด พบ เอฟเวอร์ตัน",
+      "id": "topic-ace80530e3",
+      "title": "ราศี",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
       "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 2000+ searches",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
       "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
       "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
       "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
@@ -972,7 +894,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#ฟลีตวู้ดพบเอฟเวอร์ตัน"
+        "#ราศี"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -981,19 +903,19 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "วิเคราะห์บอล ฟลีตวู้ด พบ เอฟเวอร์ตัน 17 ธ.ค. 69 ทอฟฟี่ระวังม้ามืดแย่งตั๋วคาราบาวคัพ",
-          "url": "https://www.siamsport.co.th/football-international/league-cup/113410/"
+          "title": "เปิด 5 อันดับราศี ดาวอาทิตย์ย้าย เปลี่ยนร้ายเป็นดี ทุกข์หมดไป เงินเข้า โชคชุดใหญ่ไฟกระพริบ",
+          "url": "https://www.khaosod.co.th/horoscope/news_10505749"
         },
         {
-          "title": "การทำนายผลการแข่งขันระหว่างฟลีตวูดทาวน์กับเอฟเวอร์ตัน: ชนะเพื่อผ่านเข้ารอบ",
-          "url": "https://www.vietnam.vn/th/nhan-dinh-fleetwood-town-vs-everton-thang-de-di-tiep"
+          "title": "‘หมอบอย เคลียร์ชัด’ เผยดาวอาทิตย์ย้าย 5 ราศีรวยเฉียบ ยิ้มรับทรัพย์ ปัง ๆ",
+          "url": "https://www.thebangkokinsight.com/news/lifestyle/horoscope/1731863/"
         },
         {
-          "title": "ราคาตลาดคาดการณ์ ฟลีตวุด ทาวน์ vs เอฟเวอร์ตัน – มูลค่าเหมาะสมสัญญา Yes/No & สถิติ | All Football",
-          "url": "https://m.dongqiudi.com/th/prediction-markets/match/54639048"
+          "title": "ดูดวงรายปักษ์ ราศีธนู",
+          "url": "https://www.sanook.com/horoscope/340206/"
         }
       ],
-      "updatedAt": "2026-12-18T02:10:00+07:00"
+      "updatedAt": "2026-12-18T08:00:00+07:00"
     },
     {
       "id": "topic-edc3906a60",
@@ -1022,8 +944,8 @@
       "updatedAt": "2026-12-17T18:03:53+07:00"
     },
     {
-      "id": "topic-a99555c435",
-      "title": "อัล ฮิลาล พบ อับฮา",
+      "id": "topic-ad13797ac7",
+      "title": "อีเอฟแอลคัพ",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -1036,7 +958,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#อัลฮิลาลพบอับฮา"
+        "#อีเอฟแอลคัพ"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -1045,19 +967,57 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "การทำนายผลการแข่งขันระหว่าง อัล-ฮิลาล ซาอุดิอาระเบีย กับ อับฮา: โอกาสในการไล่ล่าตำแหน่งสูงสุด",
-          "url": "https://www.vietnam.vn/th/nhan-dinh-al-hilal-saudi-fc-vs-abha-co-hoi-bam-duoi-ngoi-dau"
+          "title": "เก่งเกินวัย! อิราโอล่า ชม ไนโอนี่ ฟอร์มเด่น ยากที่จะดร็อปจากชุดใหญ่",
+          "url": "https://www.siamsport.co.th/football-international/premierleague/113438/"
         },
         {
-          "title": "Al Hilal โดน Al Kholood ตีเสมอ 90+2 ทำแต้มหลุดมือ Al Nassr กับ Al Qadsiah ได้ลุ้นจี้",
-          "url": "https://m.dongqiudi.com/th/news/410011"
+          "title": "\"แมนฯ ซิตี\" รีแมตช์รอบรองฯ ลีก คัพ 2016 \"ลิเวอร์พูล\" ปะทะพาเลซ",
+          "url": "https://mgronline.com/sport/detail/9690000118982"
         },
         {
-          "title": "Al-Hilal ถูก Al-Kholood ตีเสมอ 2-2 ศึกแชมป์ Saudi Pro League เปิดทาง Al-Nassr กับ Al-Qadsiah",
-          "url": "https://m.dongqiudi.com/th/news/409471"
+          "title": "เปิดทำเนียบแชมป์ คาราบาว คัพ 2026-27 ทั้ง 4 ทีมที่เหลืออยู่",
+          "url": "https://www.thairath.co.th/sport/eurofootball/carabao-cup/2978955"
         }
       ],
-      "updatedAt": "2026-12-17T22:40:00+07:00"
+      "updatedAt": "2026-12-18T08:30:00+07:00"
+    },
+    {
+      "id": "topic-492b360ae9",
+      "title": "เนวิน ชิดชอบ",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#เนวินชิดชอบ"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "5 ธุรกิจ ‘ประมูลชัย’ บ.รับเหมา 4.8 พัน ล. ถือหุ้น ‘ตนัยศิริ-ชิดชอบ’",
+          "url": "https://www.bangkokbiznews.com/politics/1265069"
+        },
+        {
+          "title": "ขุดกรุทรัพย์สิน‘เนวิน’-เมีย ปี 40 แจ้ง 1,145.2 ล. หนี้ 21.5 ล. ตอนนี้ธุรกิจ 20 บริษัท",
+          "url": "https://www.isranews.org/article/isranews/150858-isra-newin-chidchob.html"
+        },
+        {
+          "title": "INFO: 3 บริษัท ตั้งใน'เขากระโดง' ตระกูล'ชิดชอบ' หุ้นใหญ่-'เนวิน'นั่งกรรมการ",
+          "url": "https://www.isranews.org/article/infographic/150852-newin-chidchob.html"
+        }
+      ],
+      "updatedAt": "2026-12-18T12:00:00+07:00"
     },
     {
       "id": "11-2569-63f86997ef",
@@ -1282,6 +1242,44 @@
         }
       ],
       "updatedAt": "2026-12-14T14:04:58+07:00"
+    },
+    {
+      "id": "topic-9c2c1b5fdc",
+      "title": "การเมือง",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "low",
+      "riskLevel": "high",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "ใช้เป็นข้อมูลเฝ้าระวังมากกว่าบรีฟโพสต์ หากต้องใช้ควรให้ทีม review ก่อน",
+      "promptIdea": "เรื่องนี้ควรเช็กข้อมูลก่อนแชร์ ทุกคนคิดว่าเราควรระวังอะไรบ้าง?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#การเมือง"
+      ],
+      "riskNote": "High risk ควรให้ทีม review ก่อนนำไป brief Creator และไม่ควรชวนดราม่า",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "วิเคราะห์การเมือง : แผน “เบ็ดเสร็จ” สะดุด",
+          "url": "https://www.thairath.co.th/newspaper/2978922"
+        },
+        {
+          "title": "'นริศ' เปิดความทรงจำถึง 'ดร.อาทิตย์' สุภาพบุรุษการเมือง เจ้าของโอวาทที่กินใจคนทุกวัย",
+          "url": "https://www.thaipost.net/x-cite-news/1130597/"
+        },
+        {
+          "title": "ซารา ดูแตร์เต ถูก สว. ถอดถอนพ้นรองประธานาธิบดีฟิลิปปินส์-ตัดสิทธิ์ตำแหน่งทางการเมืองตลอดชีพ",
+          "url": "https://www.bbc.com/thai/articles/crd9115x5plpo"
+        }
+      ],
+      "updatedAt": "2026-12-18T08:20:00+07:00"
     },
     {
       "id": "26-87c330f496",
