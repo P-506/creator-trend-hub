@@ -1,7 +1,9 @@
 {
-  "generatedAt": "2026-12-19T19:59:21.847051+07:00",
-  "dateRange": "2026-12-12 to 2026-12-19",
-  "sourceErrors": [],
+  "generatedAt": "2026-12-20T00:31:41.556312+07:00",
+  "dateRange": "2026-12-13 to 2026-12-20",
+  "sourceErrors": [
+    "google_news: HTTP Error 429: Too Many Requests"
+  ],
   "topics": [
     {
       "id": "10-49b74817cc",
@@ -210,44 +212,6 @@
         }
       ],
       "updatedAt": "2026-12-16T14:12:52+07:00"
-    },
-    {
-      "id": "topic-54ac367127",
-      "title": "ตรวจหวยผลสลากกินแบ่งรัฐบาล",
-      "sourceType": "trends",
-      "category": "food",
-      "contentPotential": "high",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "ให้ Creator เล่าประสบการณ์ร้าน/เมนูที่อยากลอง แล้วถามคนอื่นว่าคิดเหมือนกันไหม",
-      "promptIdea": "เห็นคนพูดถึงเมนูนี้เยอะมาก มีใครลองแล้วบ้าง?",
-      "hashtags": [
-        "#FoodTrend",
-        "#CafeTH",
-        "#รีวิวของกิน",
-        "#ตรวจหวยผลสลากกินแบ่งรัฐบ"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "กรอกตัวเลขตรวจหวย 17/12/69 ผลสลากกินแบ่งรัฐบาล กรอกหมายเลขตรวจได้เลย",
-          "url": "https://www.sanook.com/news/9915826/"
-        },
-        {
-          "title": "ตำรวจโรงพักบ้านแฮด ถูกรางวัลที่ 1 ถึง 2 คน คนแรกรับโชค 18 ล้าน อีกคนรับอีก 6 ล้าน รวม 24 ล้าน",
-          "url": "https://www.khaosod.co.th/special-stories/news_10505806"
-        },
-        {
-          "title": "ขนลุก! เลขหมวก 'หมวดตุ๊ดตู่' ให้โชคเต็มๆ ตร.บ้านแฮด รวยเละ 18 ล้าน | 18 ธ.ค. 69 | ห้องข่าวหัวเขียว",
-          "url": "https://www.thairath.co.th/video/channel/thairath_news/greenhead-news-studio/1203729"
-        }
-      ],
-      "updatedAt": "2026-12-19T17:40:00+07:00"
     },
     {
       "id": "25-1e0fbf3e87",
@@ -640,84 +604,8 @@
       "updatedAt": "2026-12-14T15:34:16+07:00"
     },
     {
-      "id": "brentford-vs-newcastle-9c944a3776",
-      "title": "brentford vs newcastle",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#brentfordvsnewcastle"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "Brentford vs Newcastle United: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c6174j4jk12jt"
-        },
-        {
-          "title": "Premier League live: score, updates and analysis",
-          "url": "https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-manchester-city-leeds-united-liverpool-tottenham-spurs-latest-news-qdnglc7nx"
-        },
-        {
-          "title": "Brentford v Newcastle team news: Schuster, Ajer, Yarmoliuk and Wilson latest",
-          "url": "https://www.brentfordfc.com/en/news/first-team-brentford-v-newcastle-united-team-news-injury-update"
-        }
-      ],
-      "updatedAt": "2026-12-19T18:40:00+07:00"
-    },
-    {
-      "id": "sri-lanka-vs-india-123c9878a6",
-      "title": "sri lanka vs india",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#srilankavsindia"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "History beckons! Rohit Sharma eyes record no Indian has ever achieved",
-          "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/history-beckons-rohit-sharma-eyes-record-no-indian-has-ever-achieved/articleshow/136869153.cms"
-        },
-        {
-          "title": "Rohit eyes double ton | Can India breach 400?",
-          "url": "https://m.cricbuzz.com/cricket-videos/224322/cricbuzz-comm-box-india-vs-sri-lanka-1st-innings-35th-over"
-        },
-        {
-          "title": "Rohit Sharma Chases 21000 Runs in Ahmedabad ODI",
-          "url": "https://cwibc.co.id/en/rohit-sharma-21000-runs"
-        }
-      ],
-      "updatedAt": "2026-12-19T15:50:00+07:00"
-    },
-    {
-      "id": "topic-e5d57d3993",
-      "title": "คาวาซากิ ฟรอนตาเล่",
+      "id": "black-clover-season-2-938f603d58",
+      "title": "black clover season 2",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -730,7 +618,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#คาวาซากิฟรอนตาเล่"
+        "#blackcloverseason2"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -739,15 +627,171 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "Kawasaki Frontale vs Kashiwa Reysol Prediction: Kashiwa Outscore Leaky Kawasaki Once More",
-          "url": "https://www.telecomasia.net/sports-betting/tips/football/japan-j1-league/kawasaki-frontale-vs-kashiwa-reysol-match-prediction-19-december-2026/"
+          "title": "Black Clover Season 2 Reveals First Look Preview for Its Final Fight Climax",
+          "url": "https://comicbook.com/anime/news/black-clover-season-2-reveals-first-look-preview-for-its-final-fight-climax/"
         },
         {
-          "title": "Match Highlights Kawasaki - Kashiwa Reysol | J1 League | Yalla Shoot",
-          "url": "https://www.ysscores.com/en/video/410610"
+          "title": "Black Clover Season 2 Episode 12 Preview: Asta Vs Lucifero",
+          "url": "https://www.imdb.com/news/ni66158679/?ref_=ttnw_art_perm"
+        },
+        {
+          "title": "'Black Clover' Down to Its Final 2 Episodes After Long-Awaited Comeback: When Will Season 2 Part 2 Be Released?",
+          "url": "https://www.ibtimes.co.uk/black-clover-season-2-part-2-release-date-1839018"
         }
       ],
-      "updatedAt": "2026-12-19T15:40:00+07:00"
+      "updatedAt": "2026-12-19T22:30:00+07:00"
+    },
+    {
+      "id": "honor-489c8fd4b6",
+      "title": "honor",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#honor"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "U.S. Senate unanimously passes resolution to honor Valkyries for WNBA title",
+          "url": "https://www.espn.com/wnba/story/_/id/50822046/golden-state-valkyries-visit-california-state-capitol"
+        },
+        {
+          "title": "Sen. Ted Cruz blocks WNBA championship resolution for ‘advancing DEI’",
+          "url": "https://www.nbcnews.com/sports/wnba/ted-cruz-blocks-wnba-championship-resolution-advancing-dei-rcna615323"
+        },
+        {
+          "title": "Opinion | Ted Cruz’s hypocritical objection to honoring the WNBA champs",
+          "url": "https://www.ms.now/opinion/ted-cruz-adam-schiff-wnba-golden-state-valkyries-resolution"
+        }
+      ],
+      "updatedAt": "2026-12-19T22:40:00+07:00"
+    },
+    {
+      "id": "liverpool-vs-spurs-4c97b4893c",
+      "title": "liverpool vs spurs",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 2000+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#liverpoolvsspurs"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "Liverpool vs Tottenham Hotspur: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c6174j4jk17xt"
+        },
+        {
+          "title": "Liverpool v Spurs buildup as festive season kicks off; Mourinho closes door on Endrick exit – as it happened",
+          "url": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl"
+        },
+        {
+          "title": "Liverpool vs. Tottenham Preview: Team news, lineups & TV info",
+          "url": "https://www.thisisanfield.com/2026/12/liverpool-vs-tottenham-team-news-lineups-tv-info/"
+        }
+      ],
+      "updatedAt": "2026-12-19T23:40:00+07:00"
+    },
+    {
+      "id": "thunderbolts-6396739bef",
+      "title": "thunderbolts",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#thunderbolts"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "Avengers: Doomsday Co-Director Joe Russo Visits Bahrain to Mark Release of the Film Featuring Scenes Shot in the Kingdom",
+          "url": "https://www.morningstar.com/news/pr-newswire/20261219ln24542/avengers-doomsday-co-director-joe-russo-visits-bahrain-to-mark-release-of-the-film-featuring-scenes-shot-in-the-kingdom"
+        },
+        {
+          "title": "14 Behind-The-Scenes Avengers Facts That Change How You See The MCU (Including Doomsday)",
+          "url": "https://screenrant.com/avengers-movies-facts-behind-the-scenes-doomsday/"
+        },
+        {
+          "title": "UK Soundstages to Gulf Deserts: Tracing the Real Filming Locations of ‘Avengers: Doomsday’",
+          "url": "https://www.yardbarker.com/entertainment/articles/uk_soundstages_to_gulf_deserts_tracing_the_real_filming_locations_of_avengers_doomsday/s1_17785_44712630"
+        }
+      ],
+      "updatedAt": "2026-12-19T22:50:00+07:00"
+    },
+    {
+      "id": "vanessa-kirby-3208db43cc",
+      "title": "vanessa kirby",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#vanessakirby"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "How Motherhood Changed Vanessa Kirby’s Beauty Routine",
+          "url": "https://www.yahoo.com/entertainment/slideshows/motherhood-changed-vanessa-kirby-beauty-053300155.html"
+        },
+        {
+          "title": "Vanessa Kirby’s Asymmetrical Giorgio Armani Dress Takes Cutouts to the Extreme",
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/vanessa-kirby-asymmetrical-giorgio-armani-071743498.html"
+        },
+        {
+          "title": "Vanessa Kirby Explains How Sue Storm Has Changed From Fantastic Four: First Steps To Avengers: Doomsday",
+          "url": "https://www.slashfilm.com/2340269/vanessa-kirby-sue-storm-changes-fantastic-four-avengers-doomsday/"
+        }
+      ],
+      "updatedAt": "2026-12-19T23:20:00+07:00"
     },
     {
       "id": "g20-ai-89c803ea6d",
@@ -802,8 +846,8 @@
       "updatedAt": "2026-12-13T15:00:00+07:00"
     },
     {
-      "id": "topic-017189aa17",
-      "title": "ประจวบ พบ อุทัยธานี",
+      "id": "topic-cc7b57d4b2",
+      "title": "บาเลนเซีย",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -816,7 +860,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#ประจวบพบอุทัยธานี"
+        "#บาเลนเซีย"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -825,28 +869,20 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "ใครจะต้านอยู่! พีที ประจวบ ไร้พ่าย 10 นัดติด ลุ้นจารึกจบแชมป์เลกแรกเต็มตัว",
-          "url": "https://www.siamsport.co.th/football-thailand/thaileague-1/113454/"
-        },
-        {
-          "title": "โค้ชเตี้ย จ่อพาต่อพิฆาตสร้างประวัติศาสตร์สโมสรคว้าแชมป์เลกแรกไทยลีกซีซั่นนี้",
-          "url": "https://www.khaosod.co.th/sports/news_10506157"
-        },
-        {
-          "title": "ไทยลีกสัปดาห์นี้ วัดฝีเท้าจ่าฝูง ‘ประจวบ’ เปิดบ้านเจอ ‘อุทัยธานี’",
-          "url": "https://www.dailynews.co.th/news/6445005/"
+          "title": "ดูบอลสด วิเคราะห์บอลลาลีกา บาเลนเซีย พบ เอสปันญ่อล 19 ธ.ค.69",
+          "url": "https://www.pptvhd36.com/sport/news/288995"
         }
       ],
-      "updatedAt": "2026-12-19T19:20:00+07:00"
+      "updatedAt": "2026-12-19T23:00:00+07:00"
     },
     {
-      "id": "topic-b0cf0dabd6",
-      "title": "ราชมังคลากีฬาสถาน",
+      "id": "topic-96fcc7394d",
+      "title": "มิลาน พบ โกโม",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
       "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
       "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
       "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
       "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
@@ -854,7 +890,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#ราชมังคลากีฬาสถาน"
+        "#มิลานพบโกโม"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -863,19 +899,57 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "\"เวียดนาม\" ปักธงใช้ \"กีฬา\" พัฒนาประเทศ-ไทยอยู่ตรงไหน/ทำอะไรอยู่?",
-          "url": "https://www.dailynews.co.th/articles/6444798/"
+          "title": "Preview: AC Milan vs Como - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/ac-milan/preview/ac-milan-vs-como-prediction-team-news-lineups_611313.html"
         },
         {
-          "title": "เปิดเหตุผล \"แมนยูฯ\" จ่อดวล \"เปแอสเช\" ที่เวียดนาม",
-          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2977695"
+          "title": "Two football visions collide as Amorim faces Como's Catalan coach",
+          "url": "https://www.flashscore.com/news/soccer-serie-a-fabregas-enters-amorim-s-den-italy-s-two-most-dynamic-coaches-face-the-ultimate-test/CCBvkOKE/"
         },
         {
-          "title": "ทัวร์เอเชีย! แมนยู เตรียมบุกสนามใหม่เวียดนาม ปรีซีซั่นดวล PSG",
-          "url": "https://www.pptvhd36.com/sport/news/288550"
+          "title": "THE 44TH STEP",
+          "url": "https://onefootball.com/en/news/the-44th-step-43990247"
         }
       ],
-      "updatedAt": "2026-12-19T16:20:00+07:00"
+      "updatedAt": "2026-12-19T23:30:00+07:00"
+    },
+    {
+      "id": "topic-b4b4ef82be",
+      "title": "ลิเวอร์พูล พบ สเปอร์ส",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 20000+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#ลิเวอร์พูลพบสเปอร์ส"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "โปรแกรมบอลวันนี้ 19 ธ.ค. 69 ดูบอลสด ดูบอลไทย ดูพรีเมียร์ลีก ลิเวอร์พูล พบ สเปอร์ส พร้อมช่องถ่ายทอดสด",
+          "url": "https://www.siamsport.co.th/football-international/premierleague/113483/"
+        },
+        {
+          "title": "ลิเวอร์พูล ฟังไว้ เด แซร์บี้ พูดตรงๆก่อนพา สเปอร์ส ดวลหงส์แดง คืนนี้",
+          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2979232"
+        },
+        {
+          "title": "พรีเมียร์ลีกเสิร์ฟสองบิ๊กแมตซ์!! คู่เอก อาร์เซนอลปะทะแมนฯยู ต่อด้วย ลิเวอร์พูลฟัดสเปอร์ส ชมสดทาง Monomax",
+          "url": "https://mgronline.com/sport/detail/9690000119209"
+        }
+      ],
+      "updatedAt": "2026-12-19T23:30:00+07:00"
     },
     {
       "id": "topic-edc3906a60",
@@ -930,122 +1004,8 @@
       "updatedAt": "2026-12-12T20:42:00+07:00"
     },
     {
-      "id": "topic-72fa650470",
-      "title": "ฮานอยวันนี้",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#ฮานอยวันนี้"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "\"ผลหวยฮานอยวันนี้\" 19/12/69 ตรวจหวยฮานอยสด ฮานอยวันนี้ แม่น ครบ",
-          "url": "https://www.tnews.co.th/lotto-horo-belief/665978"
-        },
-        {
-          "title": "\"สถิติหวยฮานอย\" 18 ธ.ค. 2569 หวยฮานอยวันนี้ ฮานอยย้อนหลัง 18/12/69",
-          "url": "https://www.komchadluek.net/lottery/lottery-statistics/626866"
-        },
-        {
-          "title": "หวยฮานอย ประจำวันที่ 18/12/69",
-          "url": "https://siamrath.co.th/lottery/342614"
-        }
-      ],
-      "updatedAt": "2026-12-19T18:40:00+07:00"
-    },
-    {
-      "id": "topic-15c9fd28b6",
-      "title": "เบรนต์ฟอร์ด พบ นิวคาสเซิล",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 10000+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#เบรนต์ฟอร์ดพบนิวคาสเซิล"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "เบรนท์ฟอร์ด vs นิวคาสเซิล – 11 ตัวจริงทางการ | All Football",
-          "url": "https://m.dongqiudi.com/th/live/4558664"
-        },
-        {
-          "title": "ถ่ายทอดสด เบรนท์ฟอร์ด พบ นิวคาสเซิ่ล พรีเมียร์ลีก วันนี้ 19 ธ.ค.69",
-          "url": "https://www.posttoday.com/lifestyle/753540"
-        },
-        {
-          "title": "LIVE : ดูบอลสด เบรนท์ฟอร์ด พบ นิวคาสเซิล ฟุตบอลพรีเมียร์ลีก เวลา 19.30 น.",
-          "url": "https://www.sportingnews.com/th/football/news/live-watch-brentford-vs-newcastle-united-premier-league-2026-27/58973212ecfe89d87d7ac3df"
-        }
-      ],
-      "updatedAt": "2026-12-19T18:40:00+07:00"
-    },
-    {
-      "id": "topic-0ef307d58b",
-      "title": "เบอร์มิงแฮม พบ เวสต์แฮม",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#เบอร์มิงแฮมพบเวสต์แฮม"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "Everton, a search for success and a staggering stat among England’s 92 league clubs - The Athletic",
-          "url": "https://www.nytimes.com/athletic/7867680/2026/12/17/everton-trophy-stat-carabao-cup-fleetwood/"
-        },
-        {
-          "title": "Fleetwood 0-4 Everton: Carabao Cup semi-final draw after Toffees reach last four",
-          "url": "https://www.bbc.com/sport/football/live/c6g7lmm95dx5t"
-        },
-        {
-          "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
-          "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report"
-        }
-      ],
-      "updatedAt": "2026-12-19T18:50:00+07:00"
-    },
-    {
-      "id": "topic-716042bd14",
-      "title": "เพชร โพธาราม",
+      "id": "topic-fd41e38742",
+      "title": "เบิร์นลีย์ พบ สโตก",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -1058,7 +1018,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#เพชรโพธาราม"
+        "#เบิร์นลีย์พบสโตก"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -1067,19 +1027,19 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "อาลัย เพชร โพธาราม นักร้องลูกทุ่งระดับตำนาน เปิดประวัติจากสูงสุดสู่จุดเปลี่ยน",
-          "url": "https://www.sanook.com/news/9916038/"
+          "title": "Burnley 3-3 Stoke City: Clarets fight back to earn point",
+          "url": "https://www.bbc.com/sport/football/live/cq3dg7g7jry3t"
         },
         {
-          "title": "สิ้นนักร้องลูกทุ่ง ‘เพชร โพธาราม’ เจ้าของบทเพลง ‘ต.ช.ด.ขอร้อง-รักคนชื่อน้อย’ ในวัย 71 ปี",
-          "url": "https://www.matichon.co.th/entertainment/thai-entertainment/news_6018463"
+          "title": "25 photos of Burnley fans arriving at Turf Moor for Championship fixture against Stoke City",
+          "url": "https://www.burnleyexpress.net/sport/football/burnley-fc/25-photos-of-burnley-fans-arriving-at-turf-moor-for-championship-fixture-against-stoke-city-9514229"
         },
         {
-          "title": "อาลัย “เพชร โพธาราม” นักร้องลูกทุ่งชื่อดัง เสียชีวิตแล้ว หลังป่วยโรคไตเรื้อรังกว่า 4 ปี",
-          "url": "https://mgronline.com/entertainment/detail/9690000119190"
+          "title": "Largie Ramazani strike rescues draw for Burnley in Turf Moor thriller",
+          "url": "https://www.irishnews.com/sport/soccer/largie-ramazani-strike-rescues-draw-for-burnley-in-turf-moor-thriller-UH4YTVE4DRJ3XK7H2Z6YJWPYCE/"
         }
       ],
-      "updatedAt": "2026-12-19T18:40:00+07:00"
+      "updatedAt": "2026-12-19T22:30:00+07:00"
     },
     {
       "id": "11-2569-63f86997ef",
@@ -1106,6 +1066,44 @@
         }
       ],
       "updatedAt": "2026-12-13T11:18:51+07:00"
+    },
+    {
+      "id": "topic-f19d0932e4",
+      "title": "เอซี มิลาน",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#เอซีมิลาน"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "พรีวิวฟุตบอล กัลโช่ เซเรีย อา อิตาลี 2026-27 : เอซี มิลาน พบ โคโม่",
+          "url": "https://www.tnnthailand.com/sports/255381/"
+        },
+        {
+          "title": "LIVE ดูบอลสด เอซี มิลาน vs โคโม วิเคราะห์บอล กัลโช่ เซเรียอา",
+          "url": "https://sport.trueid.net/detail/45wBLkadpgy2"
+        },
+        {
+          "title": "ดูบอลสด เอซี มิลาน พบ โคโม่ ถ่ายทอดสด กัลโช่ เซเรีย อา 2026",
+          "url": "https://sport.trueid.net/detail/WPxJ2a2V4Gj7"
+        }
+      ],
+      "updatedAt": "2026-12-20T00:10:00+07:00"
     },
     {
       "id": "2027-70c0cf9b6a",
