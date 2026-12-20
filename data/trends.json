@@ -1,7 +1,9 @@
 {
-  "generatedAt": "2026-12-20T12:57:06.509680+07:00",
+  "generatedAt": "2026-12-20T20:05:52.606753+07:00",
   "dateRange": "2026-12-13 to 2026-12-20",
-  "sourceErrors": [],
+  "sourceErrors": [
+    "gdelt: HTTP Error 429: Too Many Requests"
+  ],
   "topics": [
     {
       "id": "10-49b74817cc",
@@ -82,13 +84,13 @@
       "updatedAt": "2026-12-17T09:46:56+07:00"
     },
     {
-      "id": "chanel-takes-over-rome-blazymania-m-tier-a739067bcc",
-      "title": "CHANEL TAKES OVER ROME การต่อยอดปรากฏการณ์ “Blazymania” กับแฟชั่นโชว์ Métiers d'art 2027 ที่ประเทศอิตาลี",
+      "id": "dior-fall-2027-jonathan-anderson-0601fc13ad",
+      "title": "DIOR FALL 2027 แฟชั่นโชว์รากเหง้าไอริชโดย Jonathan Anderson",
       "sourceType": "news",
       "category": "beauty",
       "contentPotential": "high",
       "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: แฟชั่น / source: thestandard.co - CHANEL TAKES OVER ROME การต่อยอดปรากฏการณ์ “Blazymania” กับแฟชั่นโชว์ Métiers d'art 2027 ที่ประเทศอิตาลี    thestandard.co",
+      "summary": "ข่าวจาก Google News keyword: แฟชั่น / source: thestandard.co - DIOR FALL 2027 แฟชั่นโชว์รากเหง้าไอริชโดย Jonathan Anderson    thestandard.co",
       "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
       "creatorAngle": "ชวนแชร์สไตล์ ไอเท็ม หรือเทคนิคที่ใช้จริงโดยไม่ขายของแข็งเกินไป",
       "promptIdea": "สไตล์นี้ถ้าแต่งในชีวิตจริงจะรอดไหม?",
@@ -96,16 +98,16 @@
         "#BeautyTalk",
         "#FashionTH",
         "#ไอเดียแต่งตัว",
-        "#CHANELTAKESOVERROMEการต่"
+        "#DIORFALL2027แฟชั่นโชว์รา"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
         {
           "title": "thestandard.co",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NNzVCenBLb0Q5cGRIUlRRc1lzZVNSUWZ5UFY0UU80UDVYNWIyMG9neVBYRzVZOHZqaWxqZjNJZ0dmQmliZDQ0ZlpSZzVoM0J1aTBBUldlRUc5R1otUDYwZ2Q3cnpTcTJmWmFFMVdDNA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zdzRNUVhRWjBfRjlyZVhCLS1fSHB4Q25vbU1ENjhPeHFRemM0T3JRMDhkYWxfUW9Calpfa19vX0NMblpaZ01FUXZPWnhMa0dxUm05anlNRjJuMHhIVk1WdGFfdHkzWTV2SVdUeVlHMHZpZw?oc=5"
         }
       ],
-      "updatedAt": "2026-12-17T12:03:08+07:00"
+      "updatedAt": "2026-12-17T22:06:06+07:00"
     },
     {
       "id": "honda-hub-e69bbc1ce7",
@@ -132,6 +134,32 @@
         }
       ],
       "updatedAt": "2026-12-18T11:12:56+07:00"
+    },
+    {
+      "id": "melissa-e369c49ef3",
+      "title": "Melissa ผสานศิลปะของสะสมเข้ากับแฟชั่น",
+      "sourceType": "news",
+      "category": "beauty",
+      "contentPotential": "high",
+      "riskLevel": "low",
+      "summary": "ข่าวจาก Google News keyword: แฟชั่น / source: ผู้จัดการออนไลน์ - Melissa ผสานศิลปะของสะสมเข้ากับแฟชั่น    ผู้จัดการออนไลน์",
+      "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
+      "creatorAngle": "ชวนแชร์สไตล์ ไอเท็ม หรือเทคนิคที่ใช้จริงโดยไม่ขายของแข็งเกินไป",
+      "promptIdea": "สไตล์นี้ถ้าแต่งในชีวิตจริงจะรอดไหม?",
+      "hashtags": [
+        "#BeautyTalk",
+        "#FashionTH",
+        "#ไอเดียแต่งตัว",
+        "#Melissaผสานศิลปะของสะสมเ"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "ผู้จัดการออนไลน์",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OMjlUa1lOVDBXbkhsYUdnRjdQVmZDTlBXUEktN3hlMGFvdEJLYV9UWTZsM2dMNkFOLXNoSS1uV3F1VE5FY1VVUWdoX1c5eEJQU0tRcUFGQ0JnTG44LXVZbWZIVm8?oc=5"
+        }
+      ],
+      "updatedAt": "2026-12-15T16:35:00+07:00"
     },
     {
       "id": "moye-cliff-coffee-b2b45c2bec",
@@ -420,13 +448,13 @@
       "updatedAt": "2026-12-18T16:38:02+07:00"
     },
     {
-      "id": "topic-53dcdd2dd7",
-      "title": "สายวิปครีมต้องลอง คาเฟ่อเมซอน วิปครีมนุ่มละมุน",
+      "id": "6-luk6-cafe-44d7bfb3e7",
+      "title": "ลักษณ์6 คาเฟ่อุบล (Luk6 Cafe) มัจฉะเข้มข้น ขนมและอาหารอร่อย",
       "sourceType": "news",
       "category": "food",
       "contentPotential": "high",
       "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: คาเฟ่ / source: TrueID Food - สายวิปครีมต้องลอง คาเฟ่อเมซอน วิปครีมนุ่มละมุน    TrueID Food",
+      "summary": "ข่าวจาก Google News keyword: คาเฟ่ / source: TrueID Food - ลักษณ์6 คาเฟ่อุบล (Luk6 Cafe) มัจฉะเข้มข้น ขนมและอาหารอร่อย    TrueID Food",
       "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
       "creatorAngle": "ให้ Creator เล่าประสบการณ์ร้าน/เมนูที่อยากลอง แล้วถามคนอื่นว่าคิดเหมือนกันไหม",
       "promptIdea": "เห็นคนพูดถึงเมนูนี้เยอะมาก มีใครลองแล้วบ้าง?",
@@ -434,42 +462,16 @@
         "#FoodTrend",
         "#CafeTH",
         "#รีวิวของกิน",
-        "#สายวิปครีมต้องลองคาเฟ่อเ"
+        "#ลักษณ์6คาเฟ่อุบล(Luk6Caf"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
         {
           "title": "TrueID Food",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DaXA4dWVkNGx6T2UtOHdIaTlQd1dtb2lHVnhZTDRiVUxzWUdUWEsySDhHSFAxRnlwT0g2ZUhueVF3cTJXMDRKbnE4MDdOZUE0SjJvMXVn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrbVNwbU90VDlwR0VQb0ZMQTYxNHNoOTdpdXdYbVIwa2EweGY1S1dQUUFTaVFYWjVpVmZuNHNQVUpURElGdS1tNFpIa3VkSFJCRXRaVzZB?oc=5"
         }
       ],
-      "updatedAt": "2026-12-19T16:20:25+07:00"
-    },
-    {
-      "id": "friend-of-lenskart-73e42e5207",
-      "title": "เติมความพิเศษให้คอลเลกชันไปกับ “ภูวินทร์” Friend of Lenskart",
-      "sourceType": "news",
-      "category": "beauty",
-      "contentPotential": "high",
-      "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: แฟชั่น / source: workpointTODAY - เติมความพิเศษให้คอลเลกชันไปกับ “ภูวินทร์” Friend of Lenskart    workpointTODAY",
-      "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
-      "creatorAngle": "ชวนแชร์สไตล์ ไอเท็ม หรือเทคนิคที่ใช้จริงโดยไม่ขายของแข็งเกินไป",
-      "promptIdea": "สไตล์นี้ถ้าแต่งในชีวิตจริงจะรอดไหม?",
-      "hashtags": [
-        "#BeautyTalk",
-        "#FashionTH",
-        "#ไอเดียแต่งตัว",
-        "#เติมความพิเศษให้คอลเลกชั"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "workpointTODAY",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tRmhvRDBIS2t4RDR2R1Z4Zk10ZnZUdGp2cGliQVJhX2RlSXRseU9oMklRb2NQaG5YTlR6SnhMTEVnalJObTg1a3Y2Y1V5TS0xTE1mVkZUMjRRbms?oc=5"
-        }
-      ],
-      "updatedAt": "2026-12-14T20:19:28+07:00"
+      "updatedAt": "2026-12-17T10:49:39+07:00"
     },
     {
       "id": "vogue-s-night-out-holiday-edition-2026-fd35db41f3",
@@ -684,236 +686,8 @@
       "updatedAt": "2026-12-14T15:34:16+07:00"
     },
     {
-      "id": "bills-vs-bears-1fbb3fd5fd",
-      "title": "bills vs bears",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#billsvsbears"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "Bills DL Landon Jackson exits vs. Bears due to concussion",
-          "url": "https://www.espn.com/nfl/story/_/id/50833543/bills-dl-landon-jackson-exits-vs-bears-due-concussion"
-        },
-        {
-          "title": "Landon Jackson injury update: Latest on Bills DL’s status in Week 15",
-          "url": "https://www.thebiglead.com/landon-jackson-buffalo-bills-injury-week-15/"
-        },
-        {
-          "title": "Bills injuries 2026: In-game updates vs. Bears..",
-          "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/148115/bills-injuries-2026-in-game-updates-vs-bears"
-        }
-      ],
-      "updatedAt": "2026-12-20T09:20:00+07:00"
-    },
-    {
-      "id": "m-t-o-fbbd2a52f3",
-      "title": "météo",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#météo"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "Météo. La météo du dimanche 20 décembre 2026 à Pertuis et ses environs",
-          "url": "https://www.ouest-france.fr/meteo/provence-alpes-cote-dazur/pertuis-84120/la-meteo-du-jour-a-pertuis-100e75bc-64c6-40f1-b09a-c528fef6d036"
-        },
-        {
-          "title": "Météo. Quel temps est-il prévu à Pertuis et ses environs le vendredi 18 décembre 2026 ?",
-          "url": "https://www.ouest-france.fr/meteo/provence-alpes-cote-dazur/pertuis-84120/la-meteo-du-jour-a-pertuis-51617db3-f2fc-4d67-b416-19596db7b610"
-        },
-        {
-          "title": "Météo. Les prévisions météorologiques du samedi 19 décembre 2026 à Pertuis et ses environs",
-          "url": "https://www.ouest-france.fr/meteo/provence-alpes-cote-dazur/pertuis-84120/la-meteo-du-jour-a-pertuis-87e1e99a-d3c8-4f37-bdb7-d750b58d77a1"
-        }
-      ],
-      "updatedAt": "2026-12-20T07:40:00+07:00"
-    },
-    {
-      "id": "nfl-cb29cb7fb4",
-      "title": "nfl",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#nfl"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "Bills edge Bears to clinch NFL playoff berth",
-          "url": "https://www.afp.com/en/bills-edge-bears-clinch-nfl-playoff-berth"
-        },
-        {
-          "title": "Bills clinch sixth AFC East title in seven years, are first AFC team to secure playoff berth",
-          "url": "https://www.nfl.com/news/bills-clinch-afc-east-playoff-berth-win-bears"
-        },
-        {
-          "title": "DJ Moore catches pair of touchdowns against Bears",
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-19/dj-moore-catches-pair-of-touchdowns-against-bears"
-        }
-      ],
-      "updatedAt": "2026-12-20T08:00:00+07:00"
-    },
-    {
-      "id": "wetter-0f67890823",
-      "title": "wetter",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#wetter"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "„Unsere Klimamodelle tendieren dazu, dass wir 2027 eher im wärmeren Drittel landen“",
-          "url": "https://www.welt.de/wissenschaft/plus6b225af59d5e4c6ef35aa450/wetter-unsere-klimamodelle-tendieren-dazu-dass-wir-2027-im-waermeren-drittel-landen.html"
-        },
-        {
-          "title": "Kein Schnee, kein Frost: Weihnachten 2026 bringt vier bis sechs Grad und ein bisschen Niederschlag",
-          "url": "https://www.kreiszeitung.de/lokales/rotenburg/rotenburg-ort120515/kein-schnee-kein-frost-weihnachten-2026-bringt-nur-vier-bis-sechs-grad-94646219.html"
-        },
-        {
-          "title": "Europa 2026: Fotos zeigen Wetterextreme von Polarsturm bis Rekordhitze",
-          "url": "https://de.euronews.com/2026/12/19/europa-2026-fotos-zeigen-wetterextreme-von-polarsturm-bis-rekordhitze"
-        }
-      ],
-      "updatedAt": "2026-12-20T08:50:00+07:00"
-    },
-    {
-      "id": "topic-c5dc66e61c",
-      "title": "กฎหมายสิทธิบัตรทอง",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#กฎหมายสิทธิบัตรทอง"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "ข้อสงสัยในพรรคส้ม",
-          "url": "https://www.thaipost.net/columnist-people/1131096/"
-        },
-        {
-          "title": "ภาคประชาชนผิดหวัง กมธ.สาธารณสุข ส.ส. ยกร่างแก้กฎหมายบัตรทองไร้ตัวแทนประชาชน ห่วงเปิดทางรักษาตามกำลังซื้อ",
-          "url": "https://thestandard.co/civic-groups-criticize-nhso-bill/"
-        },
-        {
-          "title": "ปชน. ค้านลดสัดส่วนประชาชนในบอร์ด สปสช. ชง 6 มาตรการอุ้มโรงพยาบาลขาดเงิน ไม่ต้องรอแก้พ.ร.บ.บัตรทอง",
-          "url": "https://www.thairath.co.th/news/politic/2979157"
-        }
-      ],
-      "updatedAt": "2026-12-20T06:50:00+07:00"
-    },
-    {
-      "id": "topic-fd16badeb4",
-      "title": "ทองคำ",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#ทองคำ"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "ราคาทองวันนี้ล่าสุด 20 ธันวาคม 69 เปิดตลาด คงที่ อัปเดตราคาทองล่าสุด",
-          "url": "https://www.sanook.com/money/963235/"
-        },
-        {
-          "title": "ราคา \"ทองคำ\" วันหยุด +250 บาท \"รูปพรรณ\" ขายออก 60,200 บาท",
-          "url": "https://www.thaipbs.or.th/news/content/574467"
-        },
-        {
-          "title": "“ทองนิวยอร์ก” ร่วง 57 เหรียญ เซ่นดอลลาร์แข็ง-บอนด์ยีลด์พุ่ง หวั่นเฟดขึ้นดอกเบี้ย",
-          "url": "https://today.line.me/th/v3/article/oqGkz3q"
-        }
-      ],
-      "updatedAt": "2026-12-20T12:30:00+07:00"
-    },
-    {
-      "id": "topic-7d5eb657d2",
-      "title": "นักเก็ตส์ พบ เลเกอส์",
+      "id": "sec-fbb785d969",
+      "title": "sec ปิด กิจการ",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -926,7 +700,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#นักเก็ตส์พบเลเกอส์"
+        "#secปิดกิจการ"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -935,28 +709,28 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "Lakers beat Nuggets 114-106 with late surge despite Jamal Murray’s 29",
-          "url": "https://www.sofascore.com/news/lakers-beat-nuggets-114-106-with-late-surge-despite-jamal-murrays-29"
+          "title": "ปิดโรงงาน ‘ซัมมิท อีเล็คโทรนิค’ ตระกูลจึงรุ่งเรืองกิจ 31 ธ.ค. 69 สิ้นสุดตำนาน 39 ปี",
+          "url": "https://www.thansettakij.com/economy/676232"
         },
         {
-          "title": "NBA Scores today: Nuggets vs Lakers, Mavericks vs Bulls, and other games",
-          "url": "https://www.gmanetwork.com/news/sports/basketball/1013196/nba-scores-today-nuggets-vs-lakers-mavericks-vs-bulls-and-other-games/story/"
+          "title": "บีบหัวใจ! พนักงานโรงงานกอดคอร่ำไห้ อำลาวันทำงานสุดท้าย",
+          "url": "https://www.amarintv.com/news/social/565691"
         },
         {
-          "title": "Lakers Nuggets Basketball",
-          "url": "https://www.idahostatejournal.com/sports/national/lakers-nuggets-basketball/image_78a8cb07-d2ff-5788-9f84-87ca156fcc2c.html"
+          "title": "ปิดฉาก39ปี ! “ซัมมิท อีเล็คโทรนิค คอมโพเน้นท์”ประกาศยุติกิจการสิ้นปีนี้ สวนทางยอดขอบีโอไอพุ่ง",
+          "url": "https://mgronline.com/business/detail/9690000119374"
         }
       ],
-      "updatedAt": "2026-12-20T09:30:00+07:00"
+      "updatedAt": "2026-12-20T18:10:00+07:00"
     },
     {
-      "id": "topic-4fd4b792a6",
-      "title": "บุนเดสลีกา",
+      "id": "vs-20821cac20",
+      "title": "คริสตัลพาเลซ vs ซันเดอร์แลนด์",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
       "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
       "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
       "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
       "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
@@ -964,7 +738,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#บุนเดสลีกา"
+        "#คริสตัลพาเลซvsซันเดอร์แล"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -973,19 +747,171 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "แฟนผีแดงเฮสิครับ! บาเยิร์น มิวนิก หวังปิดดีล “เซิร์กซี” กองหน้า แมนยู ใ",
-          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2979297"
+          "title": "วิเคราะห์บอล ซันเดอร์แลนด์ พบ คริสตัล พาเลซ 20 ธ.ค. 69 แมวดำวัดอีเกิลส์ตัดแต้มหนีตกชั้น",
+          "url": "https://www.siamsport.co.th/football-international/premierleague/113522/"
         },
         {
-          "title": "เสริมแนวรุก!! โคโม่ เตรียมยกระดับล่าตัว 'เซิร์กซี' ร่วมทัพในเดือน ม.ค.",
-          "url": "https://sport.trueid.net/detail/QDolbGnOWXNY"
+          "title": "\"พาเลซ\" มีลุ้นบุกแบ่งแต้ม \"แมวดำ\"",
+          "url": "https://www.dailynews.co.th/news/6451009/"
         },
         {
-          "title": "นักเตะคนแรกที่โปเช็ตติโน่กำลังจะเขี่ยออกจากแมนฯ ยูไนเต็ด",
-          "url": "https://www.vietnam.vn/th/cau-thu-dau-tien-sap-bi-pochettino-day-khoi-mu"
+          "title": "การทำนายผลการแข่งขันซันเดอร์แลนด์ vs คริสตัล พาเลซ: ความท้าทายของทีมเจ้าบ้าน",
+          "url": "https://www.vietnam.vn/th/nhan-dinh-sunderland-vs-crystal-palace-bai-toan-luc-luong-cua-chu-nha"
         }
       ],
-      "updatedAt": "2026-12-20T05:10:00+07:00"
+      "updatedAt": "2026-12-20T18:40:00+07:00"
+    },
+    {
+      "id": "topic-3510616f8a",
+      "title": "ดวงชะตา",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#ดวงชะตา"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "หมอช้าง เปิด 3 ราศี รับปีทองเสน่ห์แรง การเงินคล่อง ราศีมีเกณฑ์รับทรัพย์ใหญ่ ราศีวาจาพารุ่ง",
+          "url": "https://www.khaosod.co.th/horoscope/news_10507871"
+        },
+        {
+          "title": "หมอเค้ก Magic design เผย 6 ราศีราชรถมาเกย! ดวงพุ่งแรง รับทรัพย์ก้อนใหญ่",
+          "url": "https://www.thebangkokinsight.com/news/lifestyle/horoscope/1733107/"
+        },
+        {
+          "title": "เทวดาเปิดทางแล้ว 5 ราศีเตรียมรับข่าวดี สิ่งที่รอคอยมีลุ้นเป็นจริง | News In Thailand",
+          "url": "https://today.line.me/th/v3/article/2DJrya6"
+        }
+      ],
+      "updatedAt": "2026-12-20T18:00:00+07:00"
+    },
+    {
+      "id": "1-1f5eb83c3b",
+      "title": "ที 1",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#ที1"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "ผลบอลสด ระยอง พลิกชนะ แบงค็อก ทำแข้งเทพอดลุ้นขึ้นจ่าฝูง ไทยลีก 1",
+          "url": "https://www.thairath.co.th/sport/thaifootball/thaipremierleague/2979196"
+        },
+        {
+          "title": "โดนยิงท้ายเกม!! ทรู แบงค็อก บุกพ่าย ระยอง 1-2 ศึกไทยลีก",
+          "url": "https://sport.trueid.net/detail/zE1pzYrRgopZ"
+        },
+        {
+          "title": "วิเคราะห์บอล ไทยลีก 2026/27 ระยอง vs ทรู แบงค็อก (19-12-69)",
+          "url": "https://www.ballthai.com/%E0%B8%A7%E0%B8%B4%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AB%E0%B9%8C%E0%B8%9A%E0%B8%AD%E0%B8%A5-%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%A5%E0%B8%B5%E0%B8%81-2026-27-%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87-vs-%E0%B8%97%E0%B8%A3%E0%B8%B9-%E0%B9%81%E0%B8%9A%E0%B8%87%E0%B8%84%E0%B9%87%E0%B8%AD%E0%B8%81-19-12-69/"
+        }
+      ],
+      "updatedAt": "2026-12-20T19:40:00+07:00"
+    },
+    {
+      "id": "topic-153266c6a7",
+      "title": "ฟีออเรนตีนา พบ โบโลญญา",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#ฟีออเรนตีนาพบโบโลญญา"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "Fiorentina vs Bologna: Italian Serie A stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cwvg2d1qvq2mt"
+        },
+        {
+          "title": "Preview: Fiorentina vs Bologna - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-bologna-prediction-team-news-lineups_611461.html"
+        },
+        {
+          "title": "Palladino (DAZN): I left fond memories in Florence, I left…\"",
+          "url": "https://onefootball.com/en/news/palladino-dazn-i-left-fond-memories-in-florence-i-left-43996070"
+        }
+      ],
+      "updatedAt": "2026-12-20T18:10:00+07:00"
+    },
+    {
+      "id": "topic-3c320f24bd",
+      "title": "วอลเลย์บอล",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#วอลเลย์บอล"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "ออมสิน จัดไป 3 เสิร์ฟเอซ ช่วย ซอลต์เลกอพัด ออสติน ศึกวอลเลย์บอลลีกอเมริกา",
+          "url": "https://www.khaosod.co.th/sports/news_10508121"
+        },
+        {
+          "title": "เปิดศึกสาวไทย \"LOVB\" จัดแมตช์แรกนักตบลูกยางไทย ดวลกันเองที่สหรัฐฯ ชมฟรี",
+          "url": "https://www.thairath.co.th/sport/worldsport/volleyball/2978991"
+        },
+        {
+          "title": "ออมสิน จัดไป 3 เสิร์ฟเอซ ช่วย ซอลต์เลกอพัด ออสติน ศึกวอลเลย์บอลลีกอเมริกา | Khaosod",
+          "url": "https://today.line.me/th/v3/article/3NXqDqk"
+        }
+      ],
+      "updatedAt": "2026-12-20T18:30:00+07:00"
     },
     {
       "id": "topic-edc3906a60",
@@ -1014,6 +940,82 @@
       "updatedAt": "2026-12-17T18:03:53+07:00"
     },
     {
+      "id": "topic-0abca2dcb7",
+      "title": "หวยฮานอยวันนี้ออกอะไร",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#หวยฮานอยวันนี้ออกอะไร"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "หวยฮานอยวันนี้ 20/12/69 ผลหวยฮานอย ตรวจผลฮานอยล่าสุด 20 ธ.ค. 69",
+          "url": "https://www.tnews.co.th/lotto-horo-belief/666037"
+        },
+        {
+          "title": "\"สถิติหวยฮานอย\" 18 ธ.ค. 2569 หวยฮานอยวันนี้ ฮานอยย้อนหลัง 18/12/69",
+          "url": "https://www.komchadluek.net/lottery/lottery-statistics/626866"
+        },
+        {
+          "title": "\"ผลหวยฮานอยวันนี้\" 20/12/69 ตรวจหวยฮานอยสด ฮานอยวันนี้ แม่น ครบ",
+          "url": "https://www.tnews.co.th/lotto-horo-belief/665978"
+        }
+      ],
+      "updatedAt": "2026-12-20T18:40:00+07:00"
+    },
+    {
+      "id": "topic-292f2df257",
+      "title": "อเบอร์ดีน พบ เซลติก",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#อเบอร์ดีนพบเซลติก"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "Scottish Premiership LIVE! Celtic away to Aberdeen before Rangers host Hearts, live on Sky Sports",
+          "url": "https://www.skysports.com/football/live-blog/13625303/scottish-premiership-live-celtic-away-to-aberdeen-before-rangers-host-hearts-live-on-sky-sports"
+        },
+        {
+          "title": "Preview: Aberdeen vs Celtic - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/aberdeen/preview/aberdeen-vs-celtic-prediction-team-news-lineups_611443.html"
+        },
+        {
+          "title": "Team’s Up – No McGregor for Celtic’s trip to Pittodrie",
+          "url": "https://sports.yahoo.com/soccer/articles/team-no-mcgregor-celtic-trip-104800118.html"
+        }
+      ],
+      "updatedAt": "2026-12-20T19:40:00+07:00"
+    },
+    {
       "id": "11-2569-47e513fd94",
       "title": "เมื่อวันที่ 11 ธันวาคม 2569 นายสีหศักดิ์ พวงเกตุแก้ว รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการต่างประเทศ พบหารือกับนางมิลลิเซนต์ ครูซ-ปาเรเดส เอกอัครราชทูตสาธารณรัฐฟิ...",
       "sourceType": "news",
@@ -1040,6 +1042,44 @@
       "updatedAt": "2026-12-20T09:49:11+07:00"
     },
     {
+      "id": "topic-70fc83093b",
+      "title": "โตริโน่",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#โตริโน่"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "Torino vs Cagliari: Italian Serie A stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cm752pvde3l4t"
+        },
+        {
+          "title": "Preview: Torino vs Cagliari - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/torino/preview/torino-vs-cagliari-prediction-team-news-lineups_611477.html"
+        },
+        {
+          "title": "Torino vs Cagliari prediction, preview & betting tips – 20/12/2026",
+          "url": "https://footballwhispers.com/blog/torino-vs-cagliari-prediction-20-12-2026/"
+        }
+      ],
+      "updatedAt": "2026-12-20T18:40:00+07:00"
+    },
+    {
       "id": "art-middle-power-a9d70d2370",
       "title": "‘นายกฯ อนุทิน’ กระชับสัมพันธ์สหรัฐฯ เดินหน้าปิดดีล ART ดึงลงทุนเพิ่ม ชูไทย Middle Power พร้อมประสานทุกขั้วอำนาจ เพื่อประโยชน์การค้า-ความสัมพันธ์ ระหว่างประเทศ - พรรคภู...",
       "sourceType": "news",
@@ -1064,44 +1104,6 @@
         }
       ],
       "updatedAt": "2026-12-19T11:45:00+07:00"
-    },
-    {
-      "id": "topic-c2fce353cc",
-      "title": "날씨",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#날씨"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "[날씨] 휴일 흐리고 추위 이어져…강원·충청 이남 비나 눈",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261220132816Cuw"
-        },
-        {
-          "title": "속보 경북 포항·경주 동부에 대설주의보",
-          "url": "https://www.ytn.co.kr/_ln/0108_202612201217076713"
-        },
-        {
-          "title": "[날씨] 강원·경상 중심으로 많은 눈…밤부터 그칠 듯",
-          "url": "https://news.jtbc.co.kr/article/NB12333878"
-        }
-      ],
-      "updatedAt": "2026-12-20T06:30:00+07:00"
     },
     {
       "id": "3-3454acc3fa",
@@ -1265,15 +1267,53 @@
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GRkN6eVhTQ0RMa2JuNG1TVlowckpTMWNKZm9pWWZyTHZhQ3Y3Zk5MNVRXQU95Y1dGTzllZTdVaUtnMHFHV09GYUkyN1BZM1NqcWU5czdTYjFEaGdlNktB?oc=5"
         },
         {
-          "title": "banmuang.co.th",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JTlpVVzk3a3dTd3EyMFpzWGY4S1NXd1IyQzdsX0cxYkFfSU5HZ0cxNHRWdzBPUHFTYnZRZVpvTndCa1lLYnNicmQ3bXZKdkUwT3hmNC1wUWF5Zw?oc=5"
+          "title": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMixwdBVV95cUxONm9qenUzb0dvUjFGU1FsWTFhSWlPaEpsRFBLU2l5aHpvalhSeFJrZmJya3piWXY2YV9IaFBKYTk3alJhN3pCaTQ3dHNGOERkZGhSM3M0V3ZQWTlIS2I5YkhubEhYZ01SUXJJTk11QklraU5kbW9JcHBWV3VvMXQ4cXhEaHVyUTRLbnZtaDRoeTBPVTNJNFVzTWR2Z0h3blk3V0NSY1pxX01Ua2p3Sk42d1l6RGtZa29XLVhtV0tCTVVKeV9GajRBRXp3ZFN2ay1jMm1BSnFheTZ5bWNEemh0dDVnVFdtM2E1R2hrLUZwSmlRQkdWNE85Q3drTHVWSEN5OC1wN3ZVamxVUHlyX1NtMUtrQndkU2czS3ZIZWhfdzJ6QTduOENoQ25hclFoOWNPdDVWNzJZeWc5U2hacGhTeDJ5ZU9NMERaZk5iakNnazR2TG5ocTdILWFJTkNMMHRfc3J2dHBjeVA2QzZIS2dfc3lpU1hSTVNWckM1em1DdWM1QzZFQzh0cTNlWmxsaDd3eFdyVHM3NnU2ejBlc3BRMzE2MVJIR3d6ZXFsX0tYYTctdGltcGIyVU5QNUVGTlNsVVdFWHdWdzdTalRqR3NNLXpNakRRd285T2lVN3ZIT1dwbU9GU2oyMFZkUFBzMkVYT21mYW1qSExkMW5uNk0weF9kNFdaY1ZsbW80UmQ2TklubXFjVFFvb0hHMF9nVjN0ejNTdE9aVDhzN2NoWS00NG9NeWszNFZqaTJQV0QtUGdUTFpmQTM5V051cGJvVllTOUNwYzFLbHpTSUc3UWFaWEZCb041S1ZDc0NQaExWYlF3UmZMejdJMzREenl2Yk1ndGtMVVhsRTNKVzVGSkhYRmhlb3dqaWVwT0tlc0xremlmbEN3enZkcHBnNWJ2c1FIQjktVXMwTzV6OXY3dzQ5aDVfc3c4QWtnQ1F3X3ZrQVdmN1hrUEVpbkVDMW9hT1ViempCMlplbmp5OHFSVXRDTEhabjMzWWgyMC1fRUJQd0NoTWZleThaT0JGZFFzWFBZNF9oUUxTV1RHSzN4TUljb2lraWxicTJVemtaejVKZHVSa1VFME9xeVFZNGkyZFowSUFRaEdDTlNwZHBPM3BVYUhQWFlpeDZqNlVqemR2Y21ab3p2aGJZRk1QdUR4VlQ4M3ZmVldHRzJOSVFmaWZ5Ung3anBUb0xhcTZ1OEhEQ2NGb3NYdEtONkM5clk4a1FOWmE5QTFwbTV3VTEwdVAtbUgwWGNTVkxvc0ZscHBCWk5ya2k3dXhr?oc=5"
         },
         {
-          "title": "Thairath.co.th",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjQmkzaldUdklrUGVZbk9yYUZBOEhFNjhmMERLQm1nVjBYc2pWVkhjOHA3aThIeXFweVNKb2huQlUwSW5aX2w1d2xuWUxkTlZCeDBlcGUzeXlyYWhUMG9ybVdvVzVQbnM?oc=5"
+          "title": "kapook.com",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83eXFseVZQTk9MaEs4bFIwNGFIeDJ4U2o0U0l0YUlFWTJTc1lTUTBLLWhRcnNLdnJkNFp0UkJxQmhLenBOaUNjSTB4dW05Z2txd3JacDl1UDVQNUZTT2c?oc=5"
         }
       ],
       "updatedAt": "2026-12-14T14:04:58+07:00"
+    },
+    {
+      "id": "topic-92e4eb4e05",
+      "title": "โรคเมอร์สจีน",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "low",
+      "riskLevel": "high",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "ใช้เป็นข้อมูลเฝ้าระวังมากกว่าบรีฟโพสต์ หากต้องใช้ควรให้ทีม review ก่อน",
+      "promptIdea": "เรื่องนี้ควรเช็กข้อมูลก่อนแชร์ ทุกคนคิดว่าเราควรระวังอะไรบ้าง?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#โรคเมอร์สจีน"
+      ],
+      "riskNote": "High risk ควรให้ทีม review ก่อนนำไป brief Creator และไม่ควรชวนดราม่า",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "จีน พบ “ไวรัสเมอร์ส” ครั้งแรกในรอบ 11 ปี ติดเชื้อ 3 ราย เสียชีวิต 1 ราย ยังไม่ทราบต้นตอ",
+          "url": "https://today.line.me/th/v3/article/3NXqgGW"
+        },
+        {
+          "title": "จีนยืนยันพบผู้ป่วยโรคเมอร์สครั้งแรกในรอบ 11 ปี ดับแล้ว 1, เตือนการท่องเที่ยว",
+          "url": "https://mgronline.com/china/detail/9690000119335"
+        },
+        {
+          "title": "ไทยเสี่ยงต่ำโรคเมอร์ส หลังจีนพบผู้ป่วย 3 ราย ย้ำมีระบบรับมือ",
+          "url": "https://www.tnnthailand.com/health/255471/"
+        }
+      ],
+      "updatedAt": "2026-12-20T17:40:00+07:00"
     }
   ]
 }
