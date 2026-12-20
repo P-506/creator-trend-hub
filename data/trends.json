@@ -1,9 +1,7 @@
 {
-  "generatedAt": "2026-12-20T20:05:52.606753+07:00",
-  "dateRange": "2026-12-13 to 2026-12-20",
-  "sourceErrors": [
-    "gdelt: HTTP Error 429: Too Many Requests"
-  ],
+  "generatedAt": "2026-12-21T02:50:53.601307+07:00",
+  "dateRange": "2026-12-14 to 2026-12-21",
+  "sourceErrors": [],
   "topics": [
     {
       "id": "10-49b74817cc",
@@ -134,32 +132,6 @@
         }
       ],
       "updatedAt": "2026-12-18T11:12:56+07:00"
-    },
-    {
-      "id": "melissa-e369c49ef3",
-      "title": "Melissa ผสานศิลปะของสะสมเข้ากับแฟชั่น",
-      "sourceType": "news",
-      "category": "beauty",
-      "contentPotential": "high",
-      "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: แฟชั่น / source: ผู้จัดการออนไลน์ - Melissa ผสานศิลปะของสะสมเข้ากับแฟชั่น    ผู้จัดการออนไลน์",
-      "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
-      "creatorAngle": "ชวนแชร์สไตล์ ไอเท็ม หรือเทคนิคที่ใช้จริงโดยไม่ขายของแข็งเกินไป",
-      "promptIdea": "สไตล์นี้ถ้าแต่งในชีวิตจริงจะรอดไหม?",
-      "hashtags": [
-        "#BeautyTalk",
-        "#FashionTH",
-        "#ไอเดียแต่งตัว",
-        "#Melissaผสานศิลปะของสะสมเ"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "ผู้จัดการออนไลน์",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OMjlUa1lOVDBXbkhsYUdnRjdQVmZDTlBXUEktN3hlMGFvdEJLYV9UWTZsM2dMNkFOLXNoSS1uV3F1VE5FY1VVUWdoX1c5eEJQU0tRcUFGQ0JnTG44LXVZbWZIVm8?oc=5"
-        }
-      ],
-      "updatedAt": "2026-12-15T16:35:00+07:00"
     },
     {
       "id": "moye-cliff-coffee-b2b45c2bec",
@@ -396,32 +368,6 @@
       "updatedAt": "2026-12-16T20:24:06+07:00"
     },
     {
-      "id": "topic-7ba56d1331",
-      "title": "รีวิวซีรีส์",
-      "sourceType": "news",
-      "category": "entertainment",
-      "contentPotential": "high",
-      "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: ซีรีส์ / source: TrueID In-Trend - รีวิวซีรีส์ #ปณิธานเจิดจรัส Radiant Will (2026)    TrueID In-Trend",
-      "whyItMatters": "ช่วยให้ทีมรู้ว่าประเด็นไหนกำลังถูกพูดถึงก่อนเลือก brief Creator",
-      "creatorAngle": "เล่า reaction ส่วนตัวต่อกระแส แล้วเปิดคำถามให้คนคุยต่อ",
-      "promptIdea": "กระแสนี้ทุกคนอยู่ทีมไหน?",
-      "hashtags": [
-        "#EntertainmentTH",
-        "#คุยเรื่องบันเทิง",
-        "#กระแสวันนี้",
-        "#รีวิวซีรีส์"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "TrueID In-Trend",
-          "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxPT01CQi1oZTRwZE5ZQm5ZWWViX0kyUW5IMHFQZ1prZzdUcThnb2pQbzdtSlVSZDlxYVhRbVFiZl9qSXgwZkNOZWQ4aHRyakpJTVVzZ0VOZTV1X3pNekJEOUhPaGUzQnVJZlBrSTNsMVJKbTd1VmdfWU94U0tlc2VXRTFCRlFXTEpsU2Fidll0Nmd6VXM1U2tWU1pNV09ZYU5YVFZnOWlrYTg2d0RpVW9Xb1RIOGFhRm5iZFNQMEY2M0YtN0NVVUlRQmd5RkpXOVNCdFhQTWJ2OHNZbktVSlJ6NjEwTFJNNG9OYjQ1MldnZ3k4YXFoYzVQeWptTUFGSURrQkdSTENqNFJpeGg5dk1yaUJRdE5NTHdvMFVqQ1E5LXZCU2ZMSGxkQTVfUktoakxHdGNRTFhISHZvTHNQOFppTHFiMDJ4ZlpvY2s2Q2Z4cXZzSHBMdWVUVFhhQ3lyX1UxQjFqQlFjaUtxdlJzQjlNWk0zUlRGTm1SN3NIVHVJREw1dW5UVEJRWXAzNm5sSjR2dHpjTE9nS1FZb0pHb1gtQm8xM2tWZ2JPdm1ZaQ?oc=5"
-        }
-      ],
-      "updatedAt": "2026-12-17T10:09:39+07:00"
-    },
-    {
       "id": "19-4-7d0099b41e",
       "title": "ร้านอาหารญี่ปุ่นหดตัวครั้งแรกในรอบ 19 ปี แต่ทำไม 4 ยักษ์ใหญ่ถึงแห่ลุย ‘ราเมน’",
       "sourceType": "news",
@@ -474,13 +420,13 @@
       "updatedAt": "2026-12-17T10:49:39+07:00"
     },
     {
-      "id": "vogue-s-night-out-holiday-edition-2026-fd35db41f3",
-      "title": "เติมสีสันให้ค่ำคืนแห่งแฟชั่นและไลฟ์สไตล์รับฮอลิเดย์กับงาน ‘Vogue’s Night Out: Holiday Edition 2026’",
+      "id": "friend-of-lenskart-73e42e5207",
+      "title": "เติมความพิเศษให้คอลเลกชันไปกับ “ภูวินทร์” Friend of Lenskart",
       "sourceType": "news",
       "category": "beauty",
       "contentPotential": "high",
       "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: แฟชั่น / source: Vogue Thailand - เติมสีสันให้ค่ำคืนแห่งแฟชั่นและไลฟ์สไตล์รับฮอลิเดย์กับงาน ‘Vogue’s Night Out: Holiday Edition 2026’    Vogue Thailand",
+      "summary": "ข่าวจาก Google News keyword: แฟชั่น / source: workpointTODAY - เติมความพิเศษให้คอลเลกชันไปกับ “ภูวินทร์” Friend of Lenskart    workpointTODAY",
       "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
       "creatorAngle": "ชวนแชร์สไตล์ ไอเท็ม หรือเทคนิคที่ใช้จริงโดยไม่ขายของแข็งเกินไป",
       "promptIdea": "สไตล์นี้ถ้าแต่งในชีวิตจริงจะรอดไหม?",
@@ -488,16 +434,16 @@
         "#BeautyTalk",
         "#FashionTH",
         "#ไอเดียแต่งตัว",
-        "#เติมสีสันให้ค่ำคืนแห่งแฟ"
+        "#เติมความพิเศษให้คอลเลกชั"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
         {
-          "title": "Vogue Thailand",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MZC1DZmVCRU9kUXNXSmFjTDBLeUpxdjZ1RjF1MXJqTXYtMXU0SHN3T0N4Zy1FT1RSeDY1VnJTTGV2cjdMclc3OHpUX1ZaYXVfUjJLS2xaWExwUzhRNDNsVnZwQ1lQQWZHYWhCdQ?oc=5"
+          "title": "workpointTODAY",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tRmhvRDBIS2t4RDR2R1Z4Zk10ZnZUdGp2cGliQVJhX2RlSXRseU9oMklRb2NQaG5YTlR6SnhMTEVnalJObTg1a3Y2Y1V5TS0xTE1mVkZUMjRRbms?oc=5"
         }
       ],
-      "updatedAt": "2026-12-18T09:00:55+07:00"
+      "updatedAt": "2026-12-14T20:19:28+07:00"
     },
     {
       "id": "louis-vuitton-43581ec0e8",
@@ -526,13 +472,13 @@
       "updatedAt": "2026-12-15T13:09:41+07:00"
     },
     {
-      "id": "14-2569-domestic-power-14-c6aeef9101",
-      "title": "🔥ผลการแข่งขันวอลเลย์บอลยุวชน “แอร์เอเชีย” ประจำวันที่ 14 ธ.ค. 2569 🏐การแข่งขันวอลเลย์บอลยุวชน แอร์เอเชีย DOMESTIC POWER รุ่นอายุไม่เกิน 14 ปี ชิงชนะเลิศแห่งประเทศไทย ค...",
+      "id": "15-2569-domestic-power-14-d9f6998c49",
+      "title": "🔥ผลการแข่งขันวอลเลย์บอลยุวชน “แอร์เอเชีย” ประจำวันที่ 15 ธ.ค. 2569 🏐การแข่งขันวอลเลย์บอลยุวชน แอร์เอเชีย DOMESTIC POWER รุ่นอายุไม่เกิน 14 ปี ชิงชนะเลิศแห่งประเทศไทย ค...",
       "sourceType": "news",
       "category": "food",
       "contentPotential": "high",
       "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: วอลเลย์บอล / source: Facebook - 🔥ผลการแข่งขันวอลเลย์บอลยุวชน “แอร์เอเชีย” ประจำวันที่ 14 ธ.ค. 2569\n\n🏐การแข่งขันวอลเลย์บอลยุวชน แอร์เอเชีย DOMESTIC POWER รุ่นอายุไม่เกิน 14 ปี ชิงชนะเลิศแห่งประเทศไทย ครั้งที่ 10 (",
+      "summary": "ข่าวจาก Google News keyword: วอลเลย์บอล / source: Facebook - 🔥ผลการแข่งขันวอลเลย์บอลยุวชน “แอร์เอเชีย” ประจำวันที่ 15 ธ.ค. 2569\n\n🏐การแข่งขันวอลเลย์บอลยุวชน แอร์เอเชีย DOMESTIC POWER รุ่นอายุไม่เกิน 14 ปี ชิงชนะเลิศแห่งประเทศไทย ครั้งที่ 10 (",
       "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
       "creatorAngle": "ให้ Creator เล่าประสบการณ์ร้าน/เมนูที่อยากลอง แล้วถามคนอื่นว่าคิดเหมือนกันไหม",
       "promptIdea": "เห็นคนพูดถึงเมนูนี้เยอะมาก มีใครลองแล้วบ้าง?",
@@ -546,19 +492,19 @@
       "sources": [
         {
           "title": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMixgdBVV95cUxPdnY5MUVWeG53aWwzY09VVmJFbnE2LXRDZ1dsVkgwME9KSHFYNDJ2T3NzdDBwUU1lQkJWa1ZUM255WE9GaGlFVlRGVEdoei1IaTZEMHBPc2thSXBNbkh1ZE43ZkVzSlB4QkJkNWx3SkcyZUxnTXNUNmhhdFBjQ0tYVkhIY3M5Z0FoZGpuM1pTQVB5SVVWMnA4TjFGS3RqQnFyTGRQZGxPZmRyNXcyak1aQmV3ZzR5QXRVNjVpbUFQVWVKekowc1B6cGptWFlPbkdLbXBXSmVkQ0pHcnRCSGJCS3owTmJFc0pQcFZNakh0a21McWdoNHkwNWNlRlplZFNCRklOSlVrdlZUVnduWTE0eGV3Y3dpN0lzNXNWbjA4ZWNPTWN6UE5GRkN2Y0Q0UU0tZ0dWeHJVeEFPeWxpZ2lsZDZ0b0tXcHlLMXA5QkJ2TEpqbjNBUmxIU2VZVWRDcXJZMm1BVVdhVU9zemZVUUFHMG9mbmlOdWRWblNwSlhvbENvd19kZ0txRUhxLTJPNF9KU2E2TFhpOExBZGkwY2g4ZjlpRWc1Y0twQ1Q1M3MwOE1TcUtrMGZxRFRNNlczT1BUREVIdC1ZNW5yclZKQjZrTV9KYnl1ZE5JRkpCeFV0bWVRR3p1M01SNU9NTVp6b19xY0l1TTNKQ2pRSE02TTFJZWF3VW9OMElaREktTG9mMGxLcEdiSmw1T2FHVHdiaUdFR2tEZUZqZ0tncks5VDVoSHBraWY4cWNHbzg1MlEzZE4takxtYWNhOGxuaWp3MjlTRTY0YjhJM19YaWhMbjBFcUVkOWZiMnpPUU00cWFnWjFBbHliQTQ3RTlWQzdrTGJoSFl1TDBvNkh3SHhSTzhjdExURVZsV0Fhd3F2NHRJU2ZSX2l2Qy01bDdxTC1lbkZJM0p1cFZqSXFzNGl3RkMxVmo2a1Uxb29TZDdEcjVSZk0zaUZ6UW5vRjVwSDFYblltakh3NGJ4b1BWc3lrUUlJT0RyQVVGWXRiREktTGoxdmJZYnBFTVRpd1daWDI4WXE2M1F0Y1VJQ3RjWGlrcmdHVzNwdWU4S3M3Y2dkZV80bWdVRnE5SDZwczVmRU5BWi1Vekc0YmkxNUp4dlRKY3RSYjlrOFliOGd1a2MwdDdWdEFDY2g4bURBeXZDeGZHRi1tMmkzY1MyOE1lYlRzQnNVWEZUdkNjUWoxOTRIMEVmd0NSdHRvS2hCa0hIS3kzaXpOLXpDSEdyckFhMzE3OGJrQm1VcmxXZFphTWVmUUFvQ0JZVFN2cGc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYkxFd3NqTXdRRjJRVUFBRWdxMDJqcHJyU21NR1dhcUNyeFYxOFI5TFQzYUkxX0tMZWdPeXA5RUUtTzVvTnc5VWM3WVYwODNQUWZIYzMtNWNGQ1lQU1dwXzZCcjkxajF0cFZIVlZPcDFaMmJPNHNaS28tV1B1T1pYSmdQVXhXQQ?oc=5"
         }
       ],
-      "updatedAt": "2026-12-15T00:01:53+07:00"
+      "updatedAt": "2026-12-16T00:19:27+07:00"
     },
     {
-      "id": "16-2569-domestic-power-14-f6228e6de3",
-      "title": "🔥ผลการแข่งขันวอลเลย์บอลยุวชน “แอร์เอเชีย” ประจำวันที่ 16 ธ.ค. 2569 🏐การแข่งขันวอลเลย์บอลยุวชน แอร์เอเชีย DOMESTIC POWER รุ่นอายุไม่เกิน 14 ปี ชิงชนะเลิศแห่งประเทศไทย ค...",
+      "id": "18-2569-domestic-power-14-31ba95aa0c",
+      "title": "🔥ผลการแข่งขันวอลเลย์บอลยุวชน “แอร์เอเชีย” ประจำวันที่ 18 ธ.ค. 2569 🏐การแข่งขันวอลเลย์บอลยุวชน แอร์เอเชีย DOMESTIC POWER รุ่นอายุไม่เกิน 14 ปี ชิงชนะเลิศแห่งประเทศไทย ค...",
       "sourceType": "news",
       "category": "food",
       "contentPotential": "high",
       "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: วอลเลย์บอล / source: Facebook - 🔥ผลการแข่งขันวอลเลย์บอลยุวชน “แอร์เอเชีย” ประจำวันที่ 16 ธ.ค. 2569\n\n🏐การแข่งขันวอลเลย์บอลยุวชน แอร์เอเชีย DOMESTIC POWER รุ่นอายุไม่เกิน 14 ปี ชิงชนะเลิศแห่งประเทศไทย ครั้งที่ 10 (",
+      "summary": "ข่าวจาก Google News keyword: วอลเลย์บอล / source: Facebook - 🔥ผลการแข่งขันวอลเลย์บอลยุวชน “แอร์เอเชีย” ประจำวันที่ 18 ธ.ค. 2569\n\n🏐การแข่งขันวอลเลย์บอลยุวชน แอร์เอเชีย DOMESTIC POWER รุ่นอายุไม่เกิน 14 ปี ชิงชนะเลิศแห่งประเทศไทย ครั้งที่ 10 (",
       "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
       "creatorAngle": "ให้ Creator เล่าประสบการณ์ร้าน/เมนูที่อยากลอง แล้วถามคนอื่นว่าคิดเหมือนกันไหม",
       "promptIdea": "เห็นคนพูดถึงเมนูนี้เยอะมาก มีใครลองแล้วบ้าง?",
@@ -572,36 +518,10 @@
       "sources": [
         {
           "title": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMixgdBVV95cUxONUFoakh2anVpa05wTmNNS3FKUUtycE5VZTNRaXJLQzBZMmtaSWNvUnFySHc0VVowXy13V0FxeDZOLWRIdzBxaFUxQll1U1pDREJCWnVrNWFxb0JtSFRaaHhDOG1fTVQwczJpRGV6c0hXd1NQY2J3Nm15Z0JnVV9Rb1N1cDJDVjM2NURxSWpQTHJWV1RjT3RfbG1wNmxVTWx5Tm5MeG1Hd1ZvWXlwTjZmTXMtNTI4N2JYN2hOR3RJenNiMXl3M1V0Si0zUXMzNFBxYkg4cGdhNEs2dWhYcVdjRlhrcUMyY0t3MHpqd2ZkTkVDOFBxWEdCMmdnLWUwVENWdlZFWl9ZX1MySE1lUkFEazJpZll6cUh0RG1vTjhUYWZISkRIajMtZHhTZVdiVHRISWNtMnZIQmZMb2dTUklPbnpHVVQ2aUc2N2ZWVVBfdG10Z3ltZ21zZl94Q1ByUHBpRTcwTWNvbTl6VlctazJTS3pRSVRBM25iTEhCVjZNZ1ozRVlQWG5tcnVWd1h2Y1F2d0lTcVUxQ2pPZEhrSEVncTFMQWxlM2lhSFJITUw4UTFzS3lwYWpuQnh1Q0hBRW9DbXZQNUUzOW1uUWwzOGxReFFwNHhpVnZ3eGRnTXdTUzBRbUZmWEJJdlBBZlR2QkowS3BiOWx1UFlVSlV2ekpYRmthd25mWjBnLVR1RF93SnoxWHYtMDIwU1pXZjJxMFQ2Yjh1ZnlHVkhKWktveDVZNW5NUUhFVk1COFBDckgtOXlCcXB2UnFuLVBKZHBpRWlZZ0t6VXY2bmppUGthX1EwMTN5SjFpSUxyUVJPRm5BdFltNWhpZ3dBRDMwc3BRRGwxRFB0Rnc1ZUxIUURocW5tcDl1cDRaYU9uc1lEb2pGcEw2NFdVWGc4WkdSZ3VLMjZETVB6RXltOVNYMDVQZjZFMkVEUWIxcU9DV1g1Z1VEbjhtYjgtNnBrVGF2UktKRlE4QlNFdzNDa1RLOFl5ZmdJTDNra00yelRicjROc0g3bENya2NiNEY1XzlzV0hNZUFxWWFkMVhUVmdONzdCRzJQcWItb0wtaEF1aktER0UyZkV5TER4X3k5ekJOMVRwWVhzTnZIU0J6emktbFdLa1RRWjBNelFzV3BuSmctc2c2MlhhRVd6NTRwUDFULVI4T041RzdpV3pYanVYVkNDNzBRbklBU0NiUXpJQkZlblVYd21mYklJdGwxSlpjdm0ybVd4QzJsT213WjBOY3lHQ0d0VGs3Q1N1dEV3cEJMR0Rjdkx6MW1MRUE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPczhoS25zMjltVnhCTFRQNUxEekNPRmo1YWdsbXkzLXEyTllzRVVTRmV6bGxwWmc2ekR3VHVkOTExbDFOSTdtTlZPTXFCbHNGZGh2RzF0NUhHUlpzZFpaOGhWd0xNZXlQSXZOSS13RlJLTERCNXBfR056RWJTWi1ScnV6MGtRZw?oc=5"
         }
       ],
-      "updatedAt": "2026-12-17T00:39:22+07:00"
-    },
-    {
-      "id": "18-2569-domestic-power-14-62a93706ab",
-      "title": "🔥ผลการแข่งขันวอลเลย์บอลยุวชน “แอร์เอเชีย” ประจำวันที่ 18 ธ.ค. 2569 เปิดฉากภาคนครหลวง 🏐 การแข่งขันวอลเลย์บอลยุวชน แอร์เอเชียร์ DOMESTIC POWER รุ่นอายุไม่เกิน 14 ปี ชิงช...",
-      "sourceType": "news",
-      "category": "food",
-      "contentPotential": "high",
-      "riskLevel": "low",
-      "summary": "ข่าวจาก Google News keyword: วอลเลย์บอล / source: Facebook - 🔥ผลการแข่งขันวอลเลย์บอลยุวชน “แอร์เอเชีย” ประจำวันที่ 18 ธ.ค. 2569 เปิดฉากภาคนครหลวง\n\n🏐 การแข่งขันวอลเลย์บอลยุวชน \nแอร์เอเชียร์ DOMESTIC POWER รุ่นอายุไม่เกิน 14 ปี ชิงชนะเลิศแห่งป",
-      "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
-      "creatorAngle": "ให้ Creator เล่าประสบการณ์ร้าน/เมนูที่อยากลอง แล้วถามคนอื่นว่าคิดเหมือนกันไหม",
-      "promptIdea": "เห็นคนพูดถึงเมนูนี้เยอะมาก มีใครลองแล้วบ้าง?",
-      "hashtags": [
-        "#FoodTrend",
-        "#CafeTH",
-        "#รีวิวของกิน",
-        "#🔥ผลการแข่งขันวอลเลย์บอลย"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMixgdBVV95cUxOX05DY3NYTGlqVkdNdkpmTFltWGR3Y3p0V0JDTzVCYjZKc05sWWZ2eTFOaEZSazFMRHRRM1djNUNrWmEzS21IOVZnb2NZN1FzbkExYl9hWk10bGh1UV80RS1uejVINDZhbGhpYXhSbnM3X1NsZkZFWDJwSUVhWFRRRnlPa2RKVl9tX0RfSlR6X0JTSW9VTnhPNXdTanJaR0lRWm91ckRPOEtiMzk0aWxyeHdwYVNMNUlzZmQ1QlBGaXU1ekJzaWNlNWVhMDY5UGQyZFRwcW5kOXJHV3ViMm5keWVqTWdJbjE5TDJDTHVRUVpiZ1MxWXJuUEU4SXE0VTZuZmEwZ0FhZXFIRENIU2psdkZabjBvWlJoVHF5QmlXNVZaOExuNE5sMUZoUklBRDNvX0swRTZiQkxZQk5KM1ZrSjJQcWFNQjVBZU10cVMxSmZYTzZUbmdyaEhCRDJRMm9DbU1pRkJSWDJFNkVZcHp1b01YUlJOUTAyYjlxRUV5ckdGNGxkeEVodTlGbmhORExycUdXbk9fNmtpM3JLa2tlTTF1MUpGWndJVmExQWdTbUxmclQwNUcwNWpMRjhZZklSQ1JoOTZlUERqLUgtZmlkTUlpWTRoZnh2T3VINXdiV3phanBRRVNCcnZvNDB1dVlyWllJUlB4QjB0Tm5EQ1FGS2lrcml5ZGRDUWNielQxSDRRMFROTWxYcGYxemNkRk9uZzZhZ05YQ2ZqaUNneW9fNk11Y2VvZnZJUVo0RlV1QmxhZzg2b2RVMjZ2Z2JNUjc2Ylhwd2FDZXktdldBU1FsZXdDWHM0dEZYLVpRdlUzNUFzR3VMVzZ0X0VrR3hiRUxWUGh2SEFYaGxZVmZiVmIwVkxkSGJGX0YxWkFscWpfTS15RFQybmp1a1BtRVRVdGZBc1ZtWE5GcTFkMWFEYW5yLWczSHYzbEVwWkJYWk5hQ1hlTGNUWFhRTkZTR2hLckNIUk1oR0w1MWxXQlBiM0NYSXl5ZzlSY3l5WXFuME9iMElFbnFGejRVbGs3cDM0ZTRoMFhaaGFUbUl4QW85Nl9SVVFqR1pEb0FLQnUxQ1FWSll5NGJkWWdEc0pnU1AydjRpVGZlUnRlTDV0Z0xTeTRualJzQm1RemRiZUxrY3h0c0o0VzJ4bTR1bXNWU1g0bWpCRXR2R0paaV9RcFNKbFhvdFZURWRESW1rTks0c2l6THdyMEtXbk12QkRxMzB4ZDFmem5SUjR6R3BoMEdOTGl5VE9vVDNMZjFqNVA1Wm16NU1Mb0h1YVE?oc=5"
-        }
-      ],
-      "updatedAt": "2026-12-19T00:00:48+07:00"
+      "updatedAt": "2026-12-18T23:43:03+07:00"
     },
     {
       "id": "19-2569-domestic-power-14-afe2991d41",
@@ -660,6 +580,32 @@
       "updatedAt": "2026-12-16T15:27:02+07:00"
     },
     {
+      "id": "thailand-volleyball-association-bc3e249da1",
+      "title": "Thailand Volleyball Association สมาคมกีฬาวอลเลย์บอลแห่งประเทศไทย",
+      "sourceType": "news",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "ข่าวจาก Google News keyword: วอลเลย์บอล / source: Facebook - Thailand Volleyball Association สมาคมกีฬาวอลเลย์บอลแห่งประเทศไทย    Facebook",
+      "whyItMatters": "ช่วยให้ทีมรู้ว่าประเด็นไหนกำลังถูกพูดถึงก่อนเลือก brief Creator",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#ThailandVolleyballAssoci"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdDI3NDd6VWE3aDA4bVZVYUxQZlBodlhIdGJxY1JBbExBcnIwcFFJUEE5OFVpQTRELXdGYS0zSVFsSkg3SWdCbERXd2U1dXRjNlY3VjhpT2pMNHBPbHJiMUZ3WTVvRXVrN0pxNHpSZE4zWWgzWlJycjZlRmRQWExvY09zbUxVUQ?oc=5"
+        }
+      ],
+      "updatedAt": "2026-12-18T22:31:08+07:00"
+    },
+    {
       "id": "waiting-for-badmixy-3357e0b540",
       "title": "Waiting For จาก Badmixy ความสัมพันธ์แบบเล่นกับไฟ",
       "sourceType": "news",
@@ -686,13 +632,13 @@
       "updatedAt": "2026-12-14T15:34:16+07:00"
     },
     {
-      "id": "sec-fbb785d969",
-      "title": "sec ปิด กิจการ",
+      "id": "al-nassr-470c23fe2c",
+      "title": "al nassr",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
       "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
       "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
       "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
       "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
@@ -700,7 +646,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#secปิดกิจการ"
+        "#alnassr"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -709,23 +655,23 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "ปิดโรงงาน ‘ซัมมิท อีเล็คโทรนิค’ ตระกูลจึงรุ่งเรืองกิจ 31 ธ.ค. 69 สิ้นสุดตำนาน 39 ปี",
-          "url": "https://www.thansettakij.com/economy/676232"
+          "title": "How Mané and João Félix sparked Al-Nassr into the Saudi Super Cup final in Kuwait",
+          "url": "https://www.vavel.com/en-us/soccer/2026/12/20/1284594-al-nassr-vs-al-kholood-live-score-saudi-pro-league.html"
         },
         {
-          "title": "บีบหัวใจ! พนักงานโรงงานกอดคอร่ำไห้ อำลาวันทำงานสุดท้าย",
-          "url": "https://www.amarintv.com/news/social/565691"
+          "title": "Video: historic welcome as Ronaldo sends Kuwaiti fans wild before the Super Cup",
+          "url": "https://www.goal.com/en/news/video-historic-welcome-as-ronaldo-sends-kuwaiti-fans-wild-before-the-super-cup/blt4def1f0876916767"
         },
         {
-          "title": "ปิดฉาก39ปี ! “ซัมมิท อีเล็คโทรนิค คอมโพเน้นท์”ประกาศยุติกิจการสิ้นปีนี้ สวนทางยอดขอบีโอไอพุ่ง",
-          "url": "https://mgronline.com/business/detail/9690000119374"
+          "title": "Licensable picture: Al Kholood v Al Nassr - Saudi Super Cup",
+          "url": "https://www.reutersconnect.com/item/al-kholood-v-al-nassr-saudi-super-cup/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwOUpIVE01"
         }
       ],
-      "updatedAt": "2026-12-20T18:10:00+07:00"
+      "updatedAt": "2026-12-21T00:40:00+07:00"
     },
     {
-      "id": "vs-20821cac20",
-      "title": "คริสตัลพาเลซ vs ซันเดอร์แลนด์",
+      "id": "topic-5c49f56ef4",
+      "title": "กีฬา",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -738,7 +684,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#คริสตัลพาเลซvsซันเดอร์แล"
+        "#กีฬา"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -747,23 +693,61 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "วิเคราะห์บอล ซันเดอร์แลนด์ พบ คริสตัล พาเลซ 20 ธ.ค. 69 แมวดำวัดอีเกิลส์ตัดแต้มหนีตกชั้น",
-          "url": "https://www.siamsport.co.th/football-international/premierleague/113522/"
+          "title": "Think Curve แท็กทีม Big One Group เดินหน้าโปรเจคต์ Dream Stadium",
+          "url": "https://www.thairath.co.th/sport/others/2979368"
         },
         {
-          "title": "\"พาเลซ\" มีลุ้นบุกแบ่งแต้ม \"แมวดำ\"",
-          "url": "https://www.dailynews.co.th/news/6451009/"
+          "title": "มอบลานกีฬาธีม ‘ปังปอนด์’ ที่หมู่บ้านอมรชัย 3",
+          "url": "https://www.dailynews.co.th/news/6452427/"
         },
         {
-          "title": "การทำนายผลการแข่งขันซันเดอร์แลนด์ vs คริสตัล พาเลซ: ความท้าทายของทีมเจ้าบ้าน",
-          "url": "https://www.vietnam.vn/th/nhan-dinh-sunderland-vs-crystal-palace-bai-toan-luc-luong-cua-chu-nha"
+          "title": "Dream Stadium เดินหน้าสานต่อ! ดึง ปังปอนด์ พลิกโฉมลานกีฬาหมู่บ้านอมรชัย 3",
+          "url": "https://www.matichon.co.th/sport/news_6020534"
         }
       ],
-      "updatedAt": "2026-12-20T18:40:00+07:00"
+      "updatedAt": "2026-12-21T01:20:00+07:00"
     },
     {
-      "id": "topic-3510616f8a",
-      "title": "ดวงชะตา",
+      "id": "topic-1448251854",
+      "title": "ตารางบอลพรีเมียร์ลีก",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#ตารางบอลพรีเมียร์ลีก"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "ลิเวอร์พูลขึ้นแท่นคู่แข่งอาร์เซน่อล! ลุ้นแชมป์พรีเมียร์ลีกเต็มตัว",
+          "url": "https://www.siamsport.co.th/football-international/premierleague/113534/"
+        },
+        {
+          "title": "ดูบอลสด ลิเวอร์พูล พบ สเปอร์ส ฟุตบอลพรีเมียร์ลีก อังกฤษ คืนนี้ เวลา 00.30 น.",
+          "url": "https://www.sanook.com/sport/1674397/"
+        },
+        {
+          "title": "\"ฟาน เฮคเคอ\" สุดทน ลั่นจังหวะ \"อูโดกี\" โดนสะกิด ถ้าเป็นแข้ง \"หงส์แดง\" เปาคงเป่าจุดโทษ",
+          "url": "https://www.dailynews.co.th/news/6451924/"
+        }
+      ],
+      "updatedAt": "2026-12-21T01:50:00+07:00"
+    },
+    {
+      "id": "topic-1f7a667ae0",
+      "title": "ปิเอโร อิงกาปิเอ",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -776,7 +760,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#ดวงชะตา"
+        "#ปิเอโรอิงกาปิเอ"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -785,28 +769,24 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "หมอช้าง เปิด 3 ราศี รับปีทองเสน่ห์แรง การเงินคล่อง ราศีมีเกณฑ์รับทรัพย์ใหญ่ ราศีวาจาพารุ่ง",
-          "url": "https://www.khaosod.co.th/horoscope/news_10507871"
+          "title": "Britain Premier League Soccer",
+          "url": "https://www.wvnews.com/sports/pro/britain-premier-league-soccer/image_2e9af9ac-dfeb-54d7-b112-b35d1527c471.html"
         },
         {
-          "title": "หมอเค้ก Magic design เผย 6 ราศีราชรถมาเกย! ดวงพุ่งแรง รับทรัพย์ก้อนใหญ่",
-          "url": "https://www.thebangkokinsight.com/news/lifestyle/horoscope/1733107/"
-        },
-        {
-          "title": "เทวดาเปิดทางแล้ว 5 ราศีเตรียมรับข่าวดี สิ่งที่รอคอยมีลุ้นเป็นจริง | News In Thailand",
-          "url": "https://today.line.me/th/v3/article/2DJrya6"
+          "title": "Manchester United vs Arsenal: P. Hincapié scores for Arsenal 2-0 32",
+          "url": "https://www.unitedinfocus.com/talkingpoints/manchester-united-vs-arsenal-premier-league-261220/1557517-goal-127817-1/"
         }
       ],
-      "updatedAt": "2026-12-20T18:00:00+07:00"
+      "updatedAt": "2026-12-21T00:00:00+07:00"
     },
     {
-      "id": "1-1f5eb83c3b",
-      "title": "ที 1",
+      "id": "topic-426fd1c7bd",
+      "title": "พีเอสวี ไอนด์โฮเฟ่น",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
       "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
       "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
       "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
       "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
@@ -814,7 +794,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#ที1"
+        "#พีเอสวีไอนด์โฮเฟ่น"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -823,28 +803,28 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "ผลบอลสด ระยอง พลิกชนะ แบงค็อก ทำแข้งเทพอดลุ้นขึ้นจ่าฝูง ไทยลีก 1",
-          "url": "https://www.thairath.co.th/sport/thaifootball/thaipremierleague/2979196"
+          "title": "PSV vs PEC Zwolle Prediction, Betting Tips, Lineups & Odds | 20 Dec 2026",
+          "url": "https://www.sportsgambler.com/betting-tips/football/psv-vs-pec-zwolle-prediction-lineups-odds-2026-12-20/"
         },
         {
-          "title": "โดนยิงท้ายเกม!! ทรู แบงค็อก บุกพ่าย ระยอง 1-2 ศึกไทยลีก",
-          "url": "https://sport.trueid.net/detail/zE1pzYrRgopZ"
+          "title": "Preview: PSV Eindhoven vs PEC Zwolle - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/psv-eindhoven/preview/psv-vs-pec-zwolle-prediction-team-news-lineups_611502.html"
         },
         {
-          "title": "วิเคราะห์บอล ไทยลีก 2026/27 ระยอง vs ทรู แบงค็อก (19-12-69)",
-          "url": "https://www.ballthai.com/%E0%B8%A7%E0%B8%B4%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AB%E0%B9%8C%E0%B8%9A%E0%B8%AD%E0%B8%A5-%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%A5%E0%B8%B5%E0%B8%81-2026-27-%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%AD%E0%B8%87-vs-%E0%B8%97%E0%B8%A3%E0%B8%B9-%E0%B9%81%E0%B8%9A%E0%B8%87%E0%B8%84%E0%B9%87%E0%B8%AD%E0%B8%81-19-12-69/"
+          "title": "PSV-PEC Zwolle, Sunday: PSV come in with five absences",
+          "url": "https://www.tufutbolero.com/en/news/psv-pec-zwolle-sunday-psv-come-in-with-five-absences-2549af"
         }
       ],
-      "updatedAt": "2026-12-20T19:40:00+07:00"
+      "updatedAt": "2026-12-21T01:30:00+07:00"
     },
     {
-      "id": "topic-153266c6a7",
-      "title": "ฟีออเรนตีนา พบ โบโลญญา",
+      "id": "topic-7cf479a349",
+      "title": "มาร์คัส แรชฟอร์ด",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
       "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
       "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
       "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
       "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
@@ -852,7 +832,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#ฟีออเรนตีนาพบโบโลญญา"
+        "#มาร์คัสแรชฟอร์ด"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -861,57 +841,19 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "Fiorentina vs Bologna: Italian Serie A stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cwvg2d1qvq2mt"
+          "title": "โปเช็ตติโน่ เรียก แรชฟอร์ด คุยเปิดใจเรื่องวินัย ยันภาพเที่ยวไนต์คลับไม่ผิดกฎ",
+          "url": "https://www.siamsport.co.th/football-international/premierleague/113495/"
         },
         {
-          "title": "Preview: Fiorentina vs Bologna - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-bologna-prediction-team-news-lineups_611461.html"
+          "title": "\"พอช\" จับเข่าคุย \"แรชฟอร์ด\" หลังโผล่เที่ยวไนท์คลับยันหว่าง",
+          "url": "https://www.dailynews.co.th/news/6448922/"
         },
         {
-          "title": "Palladino (DAZN): I left fond memories in Florence, I left…\"",
-          "url": "https://onefootball.com/en/news/palladino-dazn-i-left-fond-memories-in-florence-i-left-43996070"
+          "title": "แรชฟอร์ดถูกโปเช็ตติโน่ตำหนิเรื่องที่ไปปาร์ตี้ทั้งคืน",
+          "url": "https://www.vietnam.vn/th/rashford-bi-pochettino-chinh-don-vi-tiec-tung-thau-dem"
         }
       ],
-      "updatedAt": "2026-12-20T18:10:00+07:00"
-    },
-    {
-      "id": "topic-3c320f24bd",
-      "title": "วอลเลย์บอล",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#วอลเลย์บอล"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "ออมสิน จัดไป 3 เสิร์ฟเอซ ช่วย ซอลต์เลกอพัด ออสติน ศึกวอลเลย์บอลลีกอเมริกา",
-          "url": "https://www.khaosod.co.th/sports/news_10508121"
-        },
-        {
-          "title": "เปิดศึกสาวไทย \"LOVB\" จัดแมตช์แรกนักตบลูกยางไทย ดวลกันเองที่สหรัฐฯ ชมฟรี",
-          "url": "https://www.thairath.co.th/sport/worldsport/volleyball/2978991"
-        },
-        {
-          "title": "ออมสิน จัดไป 3 เสิร์ฟเอซ ช่วย ซอลต์เลกอพัด ออสติน ศึกวอลเลย์บอลลีกอเมริกา | Khaosod",
-          "url": "https://today.line.me/th/v3/article/3NXqDqk"
-        }
-      ],
-      "updatedAt": "2026-12-20T18:30:00+07:00"
+      "updatedAt": "2026-12-21T01:00:00+07:00"
     },
     {
       "id": "topic-edc3906a60",
@@ -940,13 +882,13 @@
       "updatedAt": "2026-12-17T18:03:53+07:00"
     },
     {
-      "id": "topic-0abca2dcb7",
-      "title": "หวยฮานอยวันนี้ออกอะไร",
+      "id": "topic-e6dc527294",
+      "title": "สโมสรฟุตบอลแมนเชสเตอร์ยูไนเต็ด",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
       "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
       "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
       "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
       "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
@@ -954,7 +896,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#หวยฮานอยวันนี้ออกอะไร"
+        "#สโมสรฟุตบอลแมนเชสเตอร์ยู"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -963,23 +905,61 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "หวยฮานอยวันนี้ 20/12/69 ผลหวยฮานอย ตรวจผลฮานอยล่าสุด 20 ธ.ค. 69",
-          "url": "https://www.tnews.co.th/lotto-horo-belief/666037"
+          "title": "ทำไมแฟนแมนยูยอมให้ทีมตกชั้น? เบื้องหลังความหวังขับไล่เกลเซอร์",
+          "url": "https://www.siamsport.co.th/football-international/premierleague/113496/"
         },
         {
-          "title": "\"สถิติหวยฮานอย\" 18 ธ.ค. 2569 หวยฮานอยวันนี้ ฮานอยย้อนหลัง 18/12/69",
-          "url": "https://www.komchadluek.net/lottery/lottery-statistics/626866"
+          "title": "จะเกิดอะไรขึ้นบ้าง..!? ถ้าหาก’ผีแดง’ ร่วงตกชั้นสู่ลีกรองจริงๆ",
+          "url": "https://www.dailynews.co.th/articles/6450123/"
         },
         {
-          "title": "\"ผลหวยฮานอยวันนี้\" 20/12/69 ตรวจหวยฮานอยสด ฮานอยวันนี้ แม่น ครบ",
-          "url": "https://www.tnews.co.th/lotto-horo-belief/665978"
+          "title": "อาร์เซนอล ลิเวอร์พูล และเชลซี จะส่งกำลังเสริมไปช่วยแมนเชสเตอร์ ยูไนเต็ด ในเดือนมกราคมหรือไม่?",
+          "url": "https://www.vietnam.vn/th/arsenal-liverpool-chelsea-se-gui-vien-binh-cuu-mu-trong-thang-1"
         }
       ],
-      "updatedAt": "2026-12-20T18:40:00+07:00"
+      "updatedAt": "2026-12-21T00:30:00+07:00"
     },
     {
-      "id": "topic-292f2df257",
-      "title": "อเบอร์ดีน พบ เซลติก",
+      "id": "topic-dfc3e56f93",
+      "title": "เดปอร์ตีโบเดลาโกรูญา พบ เรอัลมาดริด",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#เดปอร์ตีโบเดลาโกรูญาพบเร"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "Deportivo de A Coruna vs. Real Madrid Predictions: Why History Is on Mourinho’s Side",
+          "url": "https://www.si.com/soccer/deportivo-de-a-coruna-vs-real-madrid-predictions-la-liga-12-20-26"
+        },
+        {
+          "title": "Real Madrid announce squad for La Liga match against Deportivo",
+          "url": "https://www.managingmadrid.com/116896/real-madrid-announce-squad-for-la-liga-match-against-deportivo"
+        },
+        {
+          "title": "CONFIRMED lineups: Deportivo vs Real Madrid, 2026 La Liga",
+          "url": "https://sports.yahoo.com/soccer/articles/confirmed-lineups-deportivo-vs-real-190922335.html"
+        }
+      ],
+      "updatedAt": "2026-12-21T02:10:00+07:00"
+    },
+    {
+      "id": "topic-4a112694c4",
+      "title": "เบซิคตัส",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -992,7 +972,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#อเบอร์ดีนพบเซลติก"
+        "#เบซิคตัส"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -1001,19 +981,19 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "Scottish Premiership LIVE! Celtic away to Aberdeen before Rangers host Hearts, live on Sky Sports",
-          "url": "https://www.skysports.com/football/live-blog/13625303/scottish-premiership-live-celtic-away-to-aberdeen-before-rangers-host-hearts-live-on-sky-sports"
+          "title": "Besiktas vs Rizespor prediction and betting tips 20 December 2026",
+          "url": "https://dailysports.net/predictions/can-besiktas-hold-on-to-a-place-in-the-super-lig-top-three-besiktas-vs-rizespor-match-prediction/"
         },
         {
-          "title": "Preview: Aberdeen vs Celtic - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/aberdeen/preview/aberdeen-vs-celtic-prediction-team-news-lineups_611443.html"
+          "title": "The point gap at the top is melting! Beşiktaş completed 2026 with a victory.",
+          "url": "https://en.haberler.com/the-point-gap-at-the-top-is-melting-besiktas-2362220/"
         },
         {
-          "title": "Team’s Up – No McGregor for Celtic’s trip to Pittodrie",
-          "url": "https://sports.yahoo.com/soccer/articles/team-no-mcgregor-celtic-trip-104800118.html"
+          "title": "Beşiktaş vs Rizespor: Turkish Süper Lig stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cm4gn1982j1dt"
         }
       ],
-      "updatedAt": "2026-12-20T19:40:00+07:00"
+      "updatedAt": "2026-12-21T00:40:00+07:00"
     },
     {
       "id": "11-2569-47e513fd94",
@@ -1042,8 +1022,8 @@
       "updatedAt": "2026-12-20T09:49:11+07:00"
     },
     {
-      "id": "topic-70fc83093b",
-      "title": "โตริโน่",
+      "id": "topic-3c9ccba59d",
+      "title": "แมนยู ตารางคะแนน",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -1056,7 +1036,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#โตริโน่"
+        "#แมนยูตารางคะแนน"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -1065,19 +1045,19 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "Torino vs Cagliari: Italian Serie A stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cm752pvde3l4t"
+          "title": "แมนยู งานเข้า สรุปตารางคะแนนพรีเมียร์ลีก 2026 หลังจบ 4 คู่แรก วันที่ 20 ธ.ค. 69",
+          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2979376"
         },
         {
-          "title": "Preview: Torino vs Cagliari - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/torino/preview/torino-vs-cagliari-prediction-team-news-lineups_611477.html"
+          "title": "สรุปตารางคะแนนพรีเมียร์ลีกล่าสุด หลัง แมนยู พ่าย อาร์เซน่อล ตารางคะแนน",
+          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2979380"
         },
         {
-          "title": "Torino vs Cagliari prediction, preview & betting tips – 20/12/2026",
-          "url": "https://footballwhispers.com/blog/torino-vs-cagliari-prediction-20-12-2026/"
+          "title": "โกลเหนียวจน ลิเวอร์พูล เจาะไม่เข้า! ทีมยอดเยี่ยม พรีเมียร์ลีก นัดที่ 15 แจ็คสัน แฮตทริก",
+          "url": "https://www.siamsport.co.th/football-international/premierleague/113340/"
         }
       ],
-      "updatedAt": "2026-12-20T18:40:00+07:00"
+      "updatedAt": "2026-12-21T00:10:00+07:00"
     },
     {
       "id": "art-middle-power-a9d70d2370",
@@ -1106,30 +1086,56 @@
       "updatedAt": "2026-12-19T11:45:00+07:00"
     },
     {
-      "id": "3-3454acc3fa",
-      "title": "เอาแล้ว! ผู้จัดซีรีส์ โต้ดราม่า \"เบส คำสิงห์\" กับ \"จินเจียหยู\" เผยความจริงอีกมุม 3 ข้อ",
+      "id": "l-l-14-69-e735f42289",
+      "title": "ดราม่า “วิปครีมหลอด” ขนมฮิตหน้าโรงเรียน! l ข่าวเช้าเวิร์คพอยท์ออนไลน์ l 14 ธ.ค.69",
       "sourceType": "news",
-      "category": "entertainment",
+      "category": "lifestyle",
       "contentPotential": "high",
       "riskLevel": "medium",
-      "summary": "ข่าวจาก Google News keyword: ดราม่า / source: komchadluek - เอาแล้ว! ผู้จัดซีรีส์ โต้ดราม่า \"เบส คำสิงห์\" กับ \"จินเจียหยู\" เผยความจริงอีกมุม 3 ข้อ    komchadluek",
-      "whyItMatters": "ช่วยให้ทีมรู้ว่าประเด็นไหนกำลังถูกพูดถึงก่อนเลือก brief Creator",
-      "creatorAngle": "เล่า reaction ส่วนตัวต่อกระแส แล้วเปิดคำถามให้คนคุยต่อ",
-      "promptIdea": "กระแสนี้ทุกคนอยู่ทีมไหน?",
+      "summary": "ข่าวจาก Google News keyword: ดราม่า / source: Workpoint TV - ดราม่า “วิปครีมหลอด” ขนมฮิตหน้าโรงเรียน! l ข่าวเช้าเวิร์คพอยท์ออนไลน์ l 14 ธ.ค.69    Workpoint TV",
+      "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
+      "creatorAngle": "โยงกับชีวิตประจำวันของ Creator และถามประสบการณ์คนในคอมมูนิตี้",
+      "promptIdea": "ช่วงนี้มีใครเจอเรื่องแบบนี้เหมือนกันไหม?",
       "hashtags": [
-        "#EntertainmentTH",
-        "#คุยเรื่องบันเทิง",
-        "#กระแสวันนี้",
-        "#เอาแล้ว!ผู้จัดซีรีส์โต้ด"
+        "#LifestyleTH",
+        "#ชีวิตประจำวัน",
+        "#แชร์ประสบการณ์",
+        "#ดราม่า“วิปครีมหลอด”ขนมฮิ"
       ],
       "riskNote": "Medium risk ควรเลี่ยงการพาดพิงบุคคลจริงและใช้คำถามเชิงสร้างสรรค์",
       "sources": [
         {
-          "title": "komchadluek",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KM2NNZEE4Vk02MDltNnl1OVJvTEIzMnFXYi0xSGVUbXl6MFVRS2xCdzduU2hMNXBocUdkXzV3d2N2b2xlXy05bkxFdmRrYzRscXptSzdFVzRmNEFF?oc=5"
+          "title": "Workpoint TV",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05cGZ1eXlWd0lkaVJjZHZoMlZiYjdNSDhIRFNZSW9fU3VDSGVncjY4QzZ2RWFHaHJ5d1duMkM5Z3NmVkpSX1k0TmFTNVZodHF2RFJvTEFTNA?oc=5"
         }
       ],
-      "updatedAt": "2026-12-19T12:21:00+07:00"
+      "updatedAt": "2026-12-14T12:11:01+07:00"
+    },
+    {
+      "id": "isha-ambani-mati-res-f-cales-b558007922",
+      "title": "ดราม่าแฟชั่น! เมื่อมหาเศรษฐีหญิง 'Isha Ambani' สวมชุดจากคอลเล็กชั่นวิพากษ์คนรวยของ Matières Fécales",
+      "sourceType": "news",
+      "category": "beauty",
+      "contentPotential": "high",
+      "riskLevel": "medium",
+      "summary": "ข่าวจาก Google News keyword: แฟชั่น / source: Vogue Thailand - ดราม่าแฟชั่น! เมื่อมหาเศรษฐีหญิง 'Isha Ambani' สวมชุดจากคอลเล็กชั่นวิพากษ์คนรวยของ Matières Fécales    Vogue Thailand",
+      "whyItMatters": "เป็นข่าวหรือหัวข้อที่ต่อยอดเป็นประสบการณ์ส่วนตัวและโพสต์ชวนคุยได้",
+      "creatorAngle": "ชวนแชร์สไตล์ ไอเท็ม หรือเทคนิคที่ใช้จริงโดยไม่ขายของแข็งเกินไป",
+      "promptIdea": "สไตล์นี้ถ้าแต่งในชีวิตจริงจะรอดไหม?",
+      "hashtags": [
+        "#BeautyTalk",
+        "#FashionTH",
+        "#ไอเดียแต่งตัว",
+        "#ดราม่าแฟชั่น!เมื่อมหาเศร"
+      ],
+      "riskNote": "Medium risk ควรเลี่ยงการพาดพิงบุคคลจริงและใช้คำถามเชิงสร้างสรรค์",
+      "sources": [
+        {
+          "title": "Vogue Thailand",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ndTZMUnEzcWhLTVJ4a1cxSVlZTEh5R0loMFhpNmtneENHMEtYdUU4RTRpWk4tQVNYYXVxWll0UUdpWFJXVDViVGc0WEJaQlNoLUF1RllXUnpSblFqenAwZUVwMldsTVU?oc=5"
+        }
+      ],
+      "updatedAt": "2026-12-18T03:46:39+07:00"
     },
     {
       "id": "topic-7b2aba2d5f",
@@ -1259,12 +1265,12 @@
           "url": "https://news.google.com/rss/articles/CBMiogdBVV95cUxQTlItYl9NeXpNUlJwbXYxaEx4dktjOG9oYUlXT2hRcFR3cUl5d2JoWVAwazBDcnFBZUR5bmZ4TmQzWVdUSV9xdDJSOFBvMGNvemZPcFZtZnB3WmVBa2c3ZDdQaWlDMEhfUUVScVU5MU1Benk2S3FPU0k5Ri0ySEdSNU9nVUs1S1dXSGg5NjZIQTdSYTN0Unh1Rkw1RTRHLUh5T1ZvOG9Ba3ZrdDNabFhTdkdZbV9HOGV5ZDluYWFHMzlMVFh4X1M4eVhMZDB0QVRHMnRBWlMyQklydFhhelFGdnZtSG94Z0MxX3RfNWhjMkRPT1FOZmJ3TkVJckgzY0NReWVWTWY0T1JpcUkxbnNJbDRIVWZIN29OeE1xR2t0LTFYRy13S0FuV25TeWJFSUMyMUN6MnNKQ2RRZjVBQXFLdk16TGxmVDRGUm5CdU92N1Znb1lRQVBESzF3aWhQS09kbml6SG5SQmdSYlU5dEpXdVB2X3Iwc1d0UGhuRjNlQmZrMkZCY185UHZ4WW8zUVM3ZVZ6b01jazdIbF9RVjhiNzkzMjZhNHFRM2VBeHhuWmMyR3hmV1lCZjNuVEJCTmYwdVBhemllV3RtektmQ2l0dmZwSm0zNkRfb1hrSklzMEJkNHlLbXJrNHF2VHZqWXY5WnYzUURCWUxuSl94VS1xdjF5OFB4QlJHNFpIVzBtejREa2ZZVFZGRTRBOFBUZ2dLSXpGNWxDaExCV0hrNmVtZm96Rk9OTlRLY0NUWFBJWDFuTzRxeVppYlE5REgxa29mZVEwREhTUEZGLTAxOTBuYzBmZzB4cXRHWXp2V3MycDFPbnphSGZTZzd0QkYxN0JRZmZkV1RqckxZOUVQMG9BaC1yUkFsdlRvTnZXWTI5b3RkRmk3a25leW9raUNVekhsNXZqS1dOcTRaUXVmc1lpN3YzS1FIVmtkZmdGcjdXZ0JaSldjczYyXy1vNHBnZjRJSzMxQjNyM3hoRF82QVJzV0xyOUpERGVJUFNxZGVZemJfNzhleW1XcUZBTFFFWHJ3dHRNT1plR3AzWFIycjJLanlHUVNXNDM3YmFzcDBKLXFhVmdJMG5aSlRDWFNNRmV0aEtGVDBUYTFtWmF4STVFMVBZdWJreVFyajl1ZEV1MF9kR2oydE1hSndMWWVNcTUtVHM1aUFqU0NOUEpfSWhvdGt3bzJLVGpISEtCcmlzR1h0SXRMVFowY19aTnB0OHRvdFE?oc=5"
         },
         {
-          "title": "มติชนออนไลน์",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xekdmQnhJOG5JRmFtQVVmZHV4Q2hEb09KNllZZ3dpc2piX0lkUmNVSTRYZUxrSUVDcWFOSmNBb2J0M1liZlluX1VpazIwR0psRkh3UG5Hb0NDUm9yTTdycXFmZGc?oc=5"
-        },
-        {
           "title": "posttoday",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GRkN6eVhTQ0RMa2JuNG1TVlowckpTMWNKZm9pWWZyTHZhQ3Y3Zk5MNVRXQU95Y1dGTzllZTdVaUtnMHFHV09GYUkyN1BZM1NqcWU5czdTYjFEaGdlNktB?oc=5"
+        },
+        {
+          "title": "มติชนออนไลน์",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxWjNGeW5JS0pNdmk2RmZ4OTctd0Y1N09aNkhkclM3WkMzMmQxamJXYjMtM2syRGZLNVhLMkktelNIRTctdElMbFpXTVY3VE4tTUMxNnNuajNObTZaT0MyVS1IQWlURFQtRWlYVWd5NGc0Z2Rv?oc=5"
         },
         {
           "title": "Facebook",
@@ -1278,42 +1284,30 @@
       "updatedAt": "2026-12-14T14:04:58+07:00"
     },
     {
-      "id": "topic-92e4eb4e05",
-      "title": "โรคเมอร์สจีน",
-      "sourceType": "trends",
-      "category": "social_topic",
+      "id": "26-87c330f496",
+      "title": "ช็อกวงการบันเทิงจีน! \"จ้าวจ่าวเอ๋อร์\" เทพธิดาซีรีส์สั้น เสียชีวิตในวัย 26 ปี ครอบครัวยังไม่เผยสาเหตุ",
+      "sourceType": "news",
+      "category": "entertainment",
       "contentPotential": "low",
       "riskLevel": "high",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "summary": "ข่าวจาก Google News keyword: ซีรีส์ / source: ผู้จัดการออนไลน์ - ช็อกวงการบันเทิงจีน! \"จ้าวจ่าวเอ๋อร์\" เทพธิดาซีรีส์สั้น เสียชีวิตในวัย 26 ปี ครอบครัวยังไม่เผยสาเหตุ    ผู้จัดการออนไลน์",
+      "whyItMatters": "ช่วยให้ทีมรู้ว่าประเด็นไหนกำลังถูกพูดถึงก่อนเลือก brief Creator",
       "creatorAngle": "ใช้เป็นข้อมูลเฝ้าระวังมากกว่าบรีฟโพสต์ หากต้องใช้ควรให้ทีม review ก่อน",
       "promptIdea": "เรื่องนี้ควรเช็กข้อมูลก่อนแชร์ ทุกคนคิดว่าเราควรระวังอะไรบ้าง?",
       "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#โรคเมอร์สจีน"
+        "#EntertainmentTH",
+        "#คุยเรื่องบันเทิง",
+        "#กระแสวันนี้",
+        "#ช็อกวงการบันเทิงจีน!\"จ้า"
       ],
       "riskNote": "High risk ควรให้ทีม review ก่อนนำไป brief Creator และไม่ควรชวนดราม่า",
       "sources": [
         {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "จีน พบ “ไวรัสเมอร์ส” ครั้งแรกในรอบ 11 ปี ติดเชื้อ 3 ราย เสียชีวิต 1 ราย ยังไม่ทราบต้นตอ",
-          "url": "https://today.line.me/th/v3/article/3NXqgGW"
-        },
-        {
-          "title": "จีนยืนยันพบผู้ป่วยโรคเมอร์สครั้งแรกในรอบ 11 ปี ดับแล้ว 1, เตือนการท่องเที่ยว",
-          "url": "https://mgronline.com/china/detail/9690000119335"
-        },
-        {
-          "title": "ไทยเสี่ยงต่ำโรคเมอร์ส หลังจีนพบผู้ป่วย 3 ราย ย้ำมีระบบรับมือ",
-          "url": "https://www.tnnthailand.com/health/255471/"
+          "title": "ผู้จัดการออนไลน์",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOZC1CbEpUYUZfTlI4eE1ua2dIQW1ZcWtQOW80bUVnUGs3dnVvQ2w4bVJEUEliMWxXQV90amR3S2xOZ2IzY21nX2s0c3RCS0YxR1dzdVV1ZjF3UFZORmhTYjMyMmZzTmc?oc=5"
         }
       ],
-      "updatedAt": "2026-12-20T17:40:00+07:00"
+      "updatedAt": "2026-12-15T14:39:00+07:00"
     }
   ]
 }
