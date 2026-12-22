@@ -1,7 +1,10 @@
 {
-  "generatedAt": "2026-12-21T23:46:48.112061+07:00",
-  "dateRange": "2026-12-14 to 2026-12-21",
-  "sourceErrors": [],
+  "generatedAt": "2026-12-22T14:22:53.551523+07:00",
+  "dateRange": "2026-12-15 to 2026-12-22",
+  "sourceErrors": [
+    "google_trends: HTTP Error 429: Too Many Requests",
+    "google_news: HTTP Error 429: Too Many Requests"
+  ],
   "topics": [
     {
       "id": "10-google-trends-2026-e6fe016dc8",
