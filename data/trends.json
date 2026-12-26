@@ -1,7 +1,9 @@
 {
-  "generatedAt": "2026-12-26T00:06:55.956302+07:00",
+  "generatedAt": "2026-12-26T14:01:23.327448+07:00",
   "dateRange": "2026-12-19 to 2026-12-26",
-  "sourceErrors": [],
+  "sourceErrors": [
+    "google_news: HTTP Error 429: Too Many Requests"
+  ],
   "topics": [
     {
       "id": "ch7hd-69c6180256",
@@ -368,44 +370,6 @@
       "updatedAt": "2026-12-24T15:23:13+07:00"
     },
     {
-      "id": "topic-21e4c0f384",
-      "title": "อุ๋งอิ๋ง เพชรบ้านแพง",
-      "sourceType": "trends",
-      "category": "lifestyle",
-      "contentPotential": "high",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "โยงกับชีวิตประจำวันของ Creator และถามประสบการณ์คนในคอมมูนิตี้",
-      "promptIdea": "ช่วงนี้มีใครเจอเรื่องแบบนี้เหมือนกันไหม?",
-      "hashtags": [
-        "#LifestyleTH",
-        "#ชีวิตประจำวัน",
-        "#แชร์ประสบการณ์",
-        "#อุ๋งอิ๋งเพชรบ้านแพง"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "“อุ๋งอิ๋ง เพชรบ้านแพง” ร่ำไห้ช็อก! เงินถูกโยกออกจากบัญชี พวงมาลัยเงิน - ทองคำหายเกลี้ยง มูลค่ากว่า 100 ล้าน!",
-          "url": "https://mgronline.com/entertainment/detail/9690000121204"
-        },
-        {
-          "title": "ช็อกวงการหมอลำ! “อุ๋งอิ๋ง เพชรบ้านแพง” ปล่อยโฮ เงินมาลัย-ทองคำ หายเกลี้ยง",
-          "url": "https://www.thairath.co.th/entertain/news/2980333"
-        },
-        {
-          "title": "“บอสโจ” ลั่นหลักฐานชัด ไม่ต้องถึง DSI ก็รู้ว่าใครขโมยเงิน “อุ๋งอิ๋ง”",
-          "url": "https://www.amarintv.com/news/entertain/566245"
-        }
-      ],
-      "updatedAt": "2026-12-25T21:20:00+07:00"
-    },
-    {
       "id": "club-21-holiday-2026-129aed6ded",
       "title": "เติมเต็มทุกช่วงเวลาแห่งการเฉลิมฉลองส่งท้ายปีไปกับ CLUB 21 HOLIDAY 2026",
       "sourceType": "news",
@@ -588,8 +552,8 @@
       "updatedAt": "2026-12-22T10:13:12+07:00"
     },
     {
-      "id": "emily-in-paris-8a7b18bee9",
-      "title": "emily in paris",
+      "id": "cuba-c4e7ac099d",
+      "title": "cuba",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -602,7 +566,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#emilyinparis"
+        "#cuba"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -611,163 +575,23 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "Emily in Paris final season review – watching this is an absolute chore",
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix"
+          "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html"
         },
         {
-          "title": "‘Emily in Paris’ Says Au Revoir",
-          "url": "https://www.nytimes.com/2026/12/24/arts/television/emily-in-paris-final-season.html"
+          "title": "US warship spotted off Cuban coast as fears of strike grow",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
         },
         {
-          "title": "52 Burning Questions I Had After Watching The First Episode Of The Final Season Of ‘Emily In Paris’",
-          "url": "https://www.vogue.co.uk/article/emily-in-paris-season-6-episode-1-recap"
+          "title": "Trump downplays immediate Cuba operation",
+          "url": "https://www.politico.com/news/2026/12/22/trump-downplays-immediate-cuba-operation-01225535"
         }
       ],
-      "updatedAt": "2026-12-25T22:00:00+07:00"
+      "updatedAt": "2026-12-26T13:40:00+07:00"
     },
     {
-      "id": "epic-game-16a717febc",
-      "title": "epic game",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#epicgame"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "2026 Christmas Eve mystery free game on Epic Games Store happens to be an acclaimed RPG",
-          "url": "https://www.notebookcheck.net/2026-Christmas-Eve-mystery-free-game-on-Epic-Games-Store-happens-to-be-an-acclaimed-RPG.1488030.0.html"
-        },
-        {
-          "title": "Sea of Stars: Sunset Edition is free to claim on Epic Games Store today",
-          "url": "https://www.neowin.net/news/sea-of-stars-sunset-edition-is-free-to-claim-on-epic-games-store-today/"
-        },
-        {
-          "title": "DEATHLOOP Is Free on Epic Games Store Until December 26",
-          "url": "https://shiftdelete.net/en/deathloop-free-epic-games-store"
-        }
-      ],
-      "updatedAt": "2026-12-25T23:40:00+07:00"
-    },
-    {
-      "id": "m-t-o-demain-bf498af298",
-      "title": "météo demain",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 200+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#météodemain"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "Météo demain : un samedi dans la grisaille et la douceur avant le changement...",
-          "url": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-24/meteo-demain-un-samedi-au-calme-et-dans-la-douceur-95488"
-        },
-        {
-          "title": "Météo de Noël 2026 : un réveillon au calme, jusqu'à 22 °C le 25 décembre",
-          "url": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-20/noel-la-meteo-de-votre-reveillon-95360"
-        },
-        {
-          "title": "\"La veste est restée dans la voiture\" : un Noël sous plus de 20 degrés dans les Pyrénées-Orientales",
-          "url": "https://www.franceinfo.fr/decouverte/noel/la-veste-est-restee-dans-la-voiture-un-noel-sous-plus-de-20-degres-dans-les-pyrenees-orientales_8344403.html"
-        }
-      ],
-      "updatedAt": "2026-12-25T20:40:00+07:00"
-    },
-    {
-      "id": "weather-tomorrow-2ec893127f",
-      "title": "weather tomorrow",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 5000+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#weathertomorrow"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "UAE weather warning: Rain in northern emirates, high winds to cause sharp drop in temperature",
-          "url": "https://www.thenationalnews.com/news/uae/2026/12/20/uae-weather-warning-rain-in-northern-emirates-high-winds-to-cause-sharp-drop-in-temperature/"
-        },
-        {
-          "title": "NCM forecasts fair to partly cloudy skies, chance of light rain on Saturday",
-          "url": "https://www.wam.ae/en/article/c3xhben-ncm-forecasts-fair-partly-cloudy-skies-chance"
-        },
-        {
-          "title": "Winter in UAE to officially start on December 22",
-          "url": "https://www.dubaieye1038.com/news/local/winter-in-uae-to-officially-start-on-december-22/"
-        }
-      ],
-      "updatedAt": "2026-12-25T20:40:00+07:00"
-    },
-    {
-      "id": "wetter-morgen-bc51460a24",
-      "title": "wetter morgen",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#wettermorgen"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        }
-      ],
-      "updatedAt": "2026-12-25T20:40:00+07:00"
-    },
-    {
-      "id": "topic-6c4c0a1946",
-      "title": "погода завтра",
+      "id": "gmmtv-c1a6d574c8",
+      "title": "gmmtv",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -780,7 +604,159 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#погодазавтра"
+        "#gmmtv"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "เปิด ‘เมนู’ ที่เหล่าพ่อพ่อ-แม่แม่ อยากทำขาย โดยได้แรงบันดาลใจจากหลาน ๆ ‘GMMTV Fandom Characters’",
+          "url": "https://www.bangkokbiznews.com/lifestyle/entertainment/1266377"
+        },
+        {
+          "title": "รพ.หัวเฉียว ส่งต่อพลังแห่งการให้ บริจาคโลหิตส่งท้ายปีเก่า ต้อนรับปีใหม่",
+          "url": "https://mgronline.com/qol/detail/9690000120704"
+        },
+        {
+          "title": "NEWSROOM",
+          "url": "https://www.gmmgrammy.com/newsroom/news-single.php?id=10509"
+        }
+      ],
+      "updatedAt": "2026-12-26T13:20:00+07:00"
+    },
+    {
+      "id": "seahawks-vs-rams-46d54189e8",
+      "title": "seahawks vs rams",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#seahawksvsrams"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "McVay doesn’t mince words: ‘There’s no excuse’ after 4th-down play call in Rams’ loss to Seahawks",
+          "url": "https://infonews.ca/news/8018583/mcvay-doesnt-mince-words-theres-no-excuse-after-4th-down-play-call-in-rams-loss-to-seahawks/"
+        },
+        {
+          "title": "Jaxon Smith-Njigba, Seahawks emerge with key victory over Rams",
+          "url": "https://www.thesportsleader.com/2026/12/25/jaxon-smith-njigba-seahawks-emerge-with-key-victory-over-rams/"
+        },
+        {
+          "title": "‘Black Isn’t Even One of Their Colors,’ ‘Genuinely Awful’ — NFL Fans Rip Rams’ Rivalries Uniforms During Christmas Day Showdown vs. Seahawks",
+          "url": "https://sports.yahoo.com/nfl/articles/black-isn-t-even-one-034253469.html"
+        }
+      ],
+      "updatedAt": "2026-12-26T10:10:00+07:00"
+    },
+    {
+      "id": "v-der-dec3ce8a9e",
+      "title": "väder",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#väder"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "Väderprognos för idag, 26 december: Norra Vietnam kommer att uppleva intensiv kyla, med risk för frost i bergsområden.",
+          "url": "https://www.vietnam.vn/sv/thoi-tiet-hom-nay-26-12-bac-bo-ret-dam-vung-nui-cao-de-phong-bang-gia"
+        },
+        {
+          "title": "Den kalla luftmassan rör sig ner till centrala och södra Vietnam, vilket sänker temperaturen imorgon bitti.",
+          "url": "https://www.vietnam.vn/sv/khong-khi-lanh-di-chuyen-xuong-trung-bo-nam-bo-se-giam-nhiet-vao-sang-mai"
+        },
+        {
+          "title": "[Video] Väderprognos för 26 december 2026: Soligt i norr men fortfarande mycket kallt, höga bergsområden bör se upp för frost.",
+          "url": "https://www.vietnam.vn/sv/video-du-bao-thoi-tiet-ngay-26-12-2026-mien-bac-co-nang-van-ret-dam-vung-nui-cao-de-phong-bang-gia"
+        }
+      ],
+      "updatedAt": "2026-12-26T08:50:00+07:00"
+    },
+    {
+      "id": "topic-82b2008359",
+      "title": "погода",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#погода"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "Прогноз погоды в Воронеже на субботу, 26 декабря",
+          "url": "https://moe-online.ru/news/weather/1276254"
+        },
+        {
+          "title": "Синоптики рассказали о погоде в Воронеже в новогоднюю ночь",
+          "url": "https://tv-gubernia.ru/novosti/obwestvo/sinoptiki-rasskazali-o-pogode-v-voronezhe-v-novogodnyuyu-noch-2/"
+        },
+        {
+          "title": "Погода объявила туманный бунт в Воронеже",
+          "url": "https://bloknot-voronezh.ru/news/pogoda-obyavila-tumannyy-bunt-v-voronezhe-2037871"
+        }
+      ],
+      "updatedAt": "2026-12-26T08:20:00+07:00"
+    },
+    {
+      "id": "merry-christmas-3fcabd74bd",
+      "title": "คริสต์มาส merry christmas",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#คริสต์มาสmerrychristmas"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -789,11 +765,11 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         }
       ],
-      "updatedAt": "2026-12-25T20:40:00+07:00"
+      "updatedAt": "2026-12-26T09:50:00+07:00"
     },
     {
-      "id": "topic-417468a70c",
-      "title": "กันจอมพลังอายุ",
+      "id": "topic-8716d37bc6",
+      "title": "ความหนาวเย็น",
       "sourceType": "trends",
       "category": "social_topic",
       "contentPotential": "medium",
@@ -806,7 +782,7 @@
         "#SocialTopic",
         "#คุยกันวันนี้",
         "#TrendTH",
-        "#กันจอมพลังอายุ"
+        "#ความหนาวเย็น"
       ],
       "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
       "sources": [
@@ -815,19 +791,57 @@
           "url": "https://trends.google.com/trending/rss?geo=TH"
         },
         {
-          "title": "“ซานต้าตั้ม-เสือดุสิต” บุกหน้าเรือนจำ หอบขัน-ช้อน-สบู่ ฝาก “กัน จอมพลัง” แซวรอดประกัน 2 คดี “โคตรเทพแล้ว”",
-          "url": "https://today.line.me/th/v3/article/rmY9vG0"
+          "title": "หนาวส่งท้ายปี! อุตุฯ เตือน 26-29 ธ.ค. ยอดดอยหนาวจัด 2 องศาเซลเซียส",
+          "url": "https://www.thaipbs.or.th/news/content/574825"
         },
         {
-          "title": "เปิดเหตุผล ศาลอาญาไม่ให้ประกัน “กัน จอมพลัง” พร้อมพวก ชี้พฤติการณ์เป็นเรื่องร้ายแรง",
-          "url": "https://www.thairath.co.th/news/crime/2980396"
+          "title": "พยากรณ์อากาศ วันที่ 25 ธันวาคม 2569 กรุงเทพและปริมณฑล มีหมอกบางในตอนเช้า และอุณหภูมิจะสูงขึ้นเล็กน้อย",
+          "url": "https://today.line.me/th/v3/article/MLGv6oD?referral=Newscentral"
         },
         {
-          "title": "ทนายตั้ม ตะโกนส่งน้องกัน บอกจากนี้บูลลี่คนอื่นขี้คุกไม่ได้แล้วนะ",
-          "url": "https://www.amarintv.com/video/short-clip/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B8%AD%E0%B8%A1%E0%B8%A3%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%8C/561226"
+          "title": "เตรียมหนาวสุดขั้ว! มวลอากาศเย็นจากจีนถึงคืนนี้ เตือน \"อีสาน\" รับมืออุณหภูมิจะลดลง 3-5 องศาฯ",
+          "url": "https://www.dailynews.co.th/news/6466064/"
         }
       ],
-      "updatedAt": "2026-12-25T20:30:00+07:00"
+      "updatedAt": "2026-12-26T12:00:00+07:00"
+    },
+    {
+      "id": "topic-5830b796a6",
+      "title": "ทหาร",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#ทหาร"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "ญี่ปุ่นเพิ่มงบสนับสนุนทหารสหรัฐฯ เป็นประวัติการณ์ 1.66 ล้านล้านเยน หนุนประจำการ 5 ปี",
+          "url": "https://www.thairath.co.th/news/foreign/2980284"
+        },
+        {
+          "title": "ญี่ปุ่น “เพิ่มเงินสมทบ” กว่า 3 แสนล้านหนุนทัพสหรัฐในประเทศ-สูงเป็นประวัติการณ์",
+          "url": "https://www.khaosod.co.th/around-the-world-news/news_10513128"
+        },
+        {
+          "title": "ญี่ปุ่นทุ่มงบฯ สูงเป็นสถิติใหม่ เอาใจกองทัพสหรัฐฯ",
+          "url": "https://www.ch7.com/th/news/213065/"
+        }
+      ],
+      "updatedAt": "2026-12-26T11:30:00+07:00"
     },
     {
       "id": "24-69-cc54e7ac7e",
@@ -908,6 +922,44 @@
       "updatedAt": "2026-12-23T15:07:37+07:00"
     },
     {
+      "id": "topic-c15b7620dc",
+      "title": "วอร์ริเออส์ พบ นักเก็ตส์",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 1000+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#วอร์ริเออส์พบนักเก็ตส์"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "WATCH GSW vs DEN Live Free Score Updates, Stats and NBA Play-by-Play 2026",
+          "url": "https://steady.page/en/nflgamepass/posts/ed93e254-c93c-441d-a578-054755e3058a"
+        },
+        {
+          "title": "Nuggets vs. Warriors",
+          "url": "https://cryptorank.io/prediction-markets/nba-den-gsw-2026-12-25/nba-den-gsw-2026-12-25"
+        },
+        {
+          "title": "Nikola Jokić records 205th triple-double as Denver beats Golden State and sets a new franchise appearance record",
+          "url": "https://karlobag.eu/en/sports/nikola-jokic-records-205th-triple-double-as-denver-beats-golden-state-and-sets-a-uzock/"
+        }
+      ],
+      "updatedAt": "2026-12-26T10:50:00+07:00"
+    },
+    {
       "id": "fivb-volleyball-world-2027-060a9825ce",
       "title": "สมาคมกีฬาวอลเลย์บอลแห่งประเทศไทย – สหพันธ์วอลเลย์บอลนานาชาติ (FIVB) และ Volleyball World ยืนยันประเทศไทยเป็นเจ้าภาพจัด “วอลเลย์บอลเนชั่นส์ลีก 2027” รอบชิงชนะเลิศ",
       "sourceType": "news",
@@ -960,6 +1012,44 @@
       "updatedAt": "2026-12-23T19:15:39+07:00"
     },
     {
+      "id": "topic-38c4298460",
+      "title": "เปรมชัยกรรณสูต",
+      "sourceType": "trends",
+      "category": "social_topic",
+      "contentPotential": "medium",
+      "riskLevel": "low",
+      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 500+ searches",
+      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
+      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
+      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
+      "hashtags": [
+        "#SocialTopic",
+        "#คุยกันวันนี้",
+        "#TrendTH",
+        "#เปรมชัยกรรณสูต"
+      ],
+      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
+      "sources": [
+        {
+          "title": "Google Trends",
+          "url": "https://trends.google.com/trending/rss?geo=TH"
+        },
+        {
+          "title": "ศาลสั่ง 'เปรมชัย' เป็นคนไร้ความสามารถ ตั้งภรรยา-ลูกเป็นผู้อนุบาล",
+          "url": "https://www.thaipost.net/general-news/1135806/"
+        },
+        {
+          "title": "”เปรมชัย“ป่วยติดเตียง ศาลสั่งภริยา-ลูกอนุบาลร่วม จับตาอำนาจเหนือหุ้น ITD",
+          "url": "https://mgronline.com/stockmarket/detail/9690000121254"
+        },
+        {
+          "title": "ราชกิจจาฯ เผยแพร่คำสั่ง ‘เปรมชัย กรรณสูต’ เป็นบุคคลไร้ความสามารถ",
+          "url": "https://www.dailynews.co.th/news/6466292/"
+        }
+      ],
+      "updatedAt": "2026-12-26T12:20:00+07:00"
+    },
+    {
       "id": "topic-79b67b4fd5",
       "title": "เมื่อทริปต่างประเทศกลายเป็นบทสอบความสัมพันธ์ ไม่ว่าจะเพื่อนหรือแฟนก็เลิกกันได้",
       "sourceType": "news",
@@ -986,44 +1076,6 @@
       "updatedAt": "2026-12-24T19:54:04+07:00"
     },
     {
-      "id": "topic-d2bad2b1aa",
-      "title": "แชมป์ ราชรี",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#แชมป์ราชรี"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "ประวัติ “แชมป์ ราชบุรี” นักปราศรัยรุ่นใหม่ เสียชีวิตกะทันหัน สุดเศร้าเพิ่งขอแฟนแต่งงาน",
-          "url": "https://www.sanook.com/news/9916622/"
-        },
-        {
-          "title": "\"ณัฐวุฒิ\" อาลัย \"แชมป์ ราชบุรี\" จากไปกะทันหัน ยกเป็นลูกศิษย์",
-          "url": "https://www.amarintv.com/news/politic/566256"
-        },
-        {
-          "title": "เปิดประวัติ “แชมป์ ราชบุรี” นักปราศรัยรุ่นใหม่ ก่อนจากไปกะทันหัน",
-          "url": "https://www.tnnthailand.com/tnnexclusive/255930/"
-        }
-      ],
-      "updatedAt": "2026-12-25T20:40:00+07:00"
-    },
-    {
       "id": "topic-8ab5cf4798",
       "title": "โค้ชยะขอแรงหนุน! ยกระดับวอลเลย์บอลไทยสู่เวทีโลก",
       "sourceType": "news",
@@ -1048,44 +1100,6 @@
         }
       ],
       "updatedAt": "2026-12-23T03:24:19+07:00"
-    },
-    {
-      "id": "topic-623e0ff024",
-      "title": "내일 날씨",
-      "sourceType": "trends",
-      "category": "social_topic",
-      "contentPotential": "medium",
-      "riskLevel": "low",
-      "summary": "กำลังถูกค้นหาใน Google Trends Thailand ประมาณ 100+ searches",
-      "whyItMatters": "เป็นสัญญาณว่าคนกำลังค้นหาและสนใจเรื่องนี้ในช่วงล่าสุด",
-      "creatorAngle": "เล่าแบบ personal take และชวนคอมเมนต์ด้วยคำถามปลายเปิด",
-      "promptIdea": "ทุกคนคิดยังไงกับเรื่องนี้?",
-      "hashtags": [
-        "#SocialTopic",
-        "#คุยกันวันนี้",
-        "#TrendTH",
-        "#내일날씨"
-      ],
-      "riskNote": "Low risk ใช้เป็นไอเดียโพสต์ได้ แต่ยังควรตรวจรูปและที่มา",
-      "sources": [
-        {
-          "title": "Google Trends",
-          "url": "https://trends.google.com/trending/rss?geo=TH"
-        },
-        {
-          "title": "서울시, 성탄절 첫 한파주의보에 24시간 비상근무…",
-          "url": "http://www.policenews24.co.kr/news/articleView.html?idxno=24257"
-        },
-        {
-          "title": "[날씨] 충북, 순간풍속 55km/h 강풍· · ·오늘과 내일 비 또는 눈",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793196"
-        },
-        {
-          "title": "전북자치도, 대설주의보 발효에 비상 1단계 가동",
-          "url": "https://www.wooriilbo.com/news/article.html?no=103931"
-        }
-      ],
-      "updatedAt": "2026-12-25T21:00:00+07:00"
     },
     {
       "id": "d-gerrard-t-pop-419e4c068a",
